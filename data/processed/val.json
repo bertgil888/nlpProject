@@ -1,0 +1,5210 @@
+[
+    {
+        "id": "1209",
+        "text": "Outstanding Bagels, but you get what you pay for.",
+        "aspects": [
+            {
+                "term": "Bagels",
+                "polarity": "positive",
+                "from": 12,
+                "to": 18
+            }
+        ]
+    },
+    {
+        "id": "1474",
+        "text": "Yes, they use fancy ingredients, but even fancy ingredients don't make for good pizza unless someone knows how to get the crust right.",
+        "aspects": [
+            {
+                "term": "ingredients",
+                "polarity": "positive",
+                "from": 20,
+                "to": 31
+            },
+            {
+                "term": "ingredients",
+                "polarity": "positive",
+                "from": 48,
+                "to": 59
+            },
+            {
+                "term": "pizza",
+                "polarity": "negative",
+                "from": 80,
+                "to": 85
+            },
+            {
+                "term": "crust",
+                "polarity": "neutral",
+                "from": 122,
+                "to": 127
+            }
+        ]
+    },
+    {
+        "id": "1481",
+        "text": "The ingredients taste fresher, the crust is thinner and crispier, the slice is less oily, and it's never burnt like it occasionally is at Joe's.",
+        "aspects": [
+            {
+                "term": "ingredients",
+                "polarity": "positive",
+                "from": 4,
+                "to": 15
+            },
+            {
+                "term": "crust",
+                "polarity": "positive",
+                "from": 35,
+                "to": 40
+            },
+            {
+                "term": "slice",
+                "polarity": "positive",
+                "from": 70,
+                "to": 75
+            }
+        ]
+    },
+    {
+        "id": "2686",
+        "text": "The place is small and intimate and you may feel a little crowded, but the service is excellent and it's great for friends out, a romantic date, or a special occassion.",
+        "aspects": [
+            {
+                "term": "service",
+                "polarity": "positive",
+                "from": 75,
+                "to": 82
+            },
+            {
+                "term": "place",
+                "polarity": "negative",
+                "from": 4,
+                "to": 9
+            }
+        ]
+    },
+    {
+        "id": "305",
+        "text": "The sushi is also great!",
+        "aspects": [
+            {
+                "term": "sushi",
+                "polarity": "positive",
+                "from": 4,
+                "to": 9
+            }
+        ]
+    },
+    {
+        "id": "2932",
+        "text": "First, the waiter who served us neglected to fill us in on the specials, which I would have chosen had I known about them.",
+        "aspects": [
+            {
+                "term": "waiter",
+                "polarity": "negative",
+                "from": 11,
+                "to": 17
+            },
+            {
+                "term": "specials",
+                "polarity": "positive",
+                "from": 63,
+                "to": 71
+            },
+            {
+                "term": "served",
+                "polarity": "negative",
+                "from": 22,
+                "to": 28
+            }
+        ]
+    },
+    {
+        "id": "3494",
+        "text": "Went to Ottimo and was expecting outstanding pizza (as I love La Pizza Fresca).",
+        "aspects": [
+            {
+                "term": "pizza",
+                "polarity": "neutral",
+                "from": 45,
+                "to": 50
+            }
+        ]
+    },
+    {
+        "id": "2240",
+        "text": "The service was fast and friendly and the food was very tasty and they had the best hot sauce to add to your meals.",
+        "aspects": [
+            {
+                "term": "service",
+                "polarity": "positive",
+                "from": 4,
+                "to": 11
+            },
+            {
+                "term": "food",
+                "polarity": "positive",
+                "from": 42,
+                "to": 46
+            },
+            {
+                "term": "hot sauce",
+                "polarity": "positive",
+                "from": 84,
+                "to": 93
+            },
+            {
+                "term": "meals",
+                "polarity": "neutral",
+                "from": 109,
+                "to": 114
+            }
+        ]
+    },
+    {
+        "id": "1158",
+        "text": "Good food at the restaurant (a bit expensive, but great if you want to impress your date).",
+        "aspects": [
+            {
+                "term": "food",
+                "polarity": "positive",
+                "from": 5,
+                "to": 9
+            }
+        ]
+    },
+    {
+        "id": "414",
+        "text": "Average to good Thai food, but terrible delivery.",
+        "aspects": [
+            {
+                "term": "Thai food",
+                "polarity": "positive",
+                "from": 16,
+                "to": 25
+            },
+            {
+                "term": "delivery",
+                "polarity": "negative",
+                "from": 40,
+                "to": 48
+            }
+        ]
+    },
+    {
+        "id": "547",
+        "text": "I've had to wait only a few times during lunch but this place is definitely worth the wait.",
+        "aspects": [
+            {
+                "term": "lunch",
+                "polarity": "neutral",
+                "from": 41,
+                "to": 46
+            },
+            {
+                "term": "wait",
+                "polarity": "positive",
+                "from": 86,
+                "to": 90
+            }
+        ]
+    },
+    {
+        "id": "1972",
+        "text": "I could have drank 4 glasses of water and still been parched - so watch out.",
+        "aspects": [
+            {
+                "term": "glasses of water",
+                "polarity": "neutral",
+                "from": 21,
+                "to": 37
+            }
+        ]
+    },
+    {
+        "id": "3381",
+        "text": "In fact, two people could really share one plate.",
+        "aspects": [
+            {
+                "term": "plate",
+                "polarity": "positive",
+                "from": 43,
+                "to": 48
+            }
+        ]
+    },
+    {
+        "id": "3506",
+        "text": "For years, I thought Tuscan cuisine was the best, but Salvatore converted me to the hearty Neapolitan fare on my first visit.",
+        "aspects": [
+            {
+                "term": "Neapolitan fare",
+                "polarity": "positive",
+                "from": 91,
+                "to": 106
+            }
+        ]
+    },
+    {
+        "id": "708",
+        "text": "This place has the best interior I have seen anywhere in the northside of W'burg, and will impress whoever you bring there.",
+        "aspects": [
+            {
+                "term": "interior",
+                "polarity": "positive",
+                "from": 24,
+                "to": 32
+            },
+            {
+                "term": "place",
+                "polarity": "positive",
+                "from": 5,
+                "to": 10
+            }
+        ]
+    },
+    {
+        "id": "1022",
+        "text": "The waitress remembers me and is very friendly, she knows what my regular is and that's the fried mini buns with the condensed milk and the assorted fruits on beancurd.",
+        "aspects": [
+            {
+                "term": "waitress",
+                "polarity": "positive",
+                "from": 4,
+                "to": 12
+            },
+            {
+                "term": "fried mini buns with the condensed milk and the assorted fruits on beancurd",
+                "polarity": "positive",
+                "from": 92,
+                "to": 167
+            }
+        ]
+    },
+    {
+        "id": "722",
+        "text": "I like the ambience, it's very dark and original.",
+        "aspects": [
+            {
+                "term": "ambience",
+                "polarity": "positive",
+                "from": 11,
+                "to": 19
+            }
+        ]
+    },
+    {
+        "id": "1192",
+        "text": "They sell special sushi, everything have a topping, sauce and etc.",
+        "aspects": [
+            {
+                "term": "sushi",
+                "polarity": "positive",
+                "from": 18,
+                "to": 23
+            },
+            {
+                "term": "sauce",
+                "polarity": "positive",
+                "from": 52,
+                "to": 57
+            },
+            {
+                "term": "topping",
+                "polarity": "positive",
+                "from": 43,
+                "to": 50
+            }
+        ]
+    },
+    {
+        "id": "687",
+        "text": "I'd highly recommend it for a special occasion -- it provides and intimate setting and nice service.",
+        "aspects": [
+            {
+                "term": "setting",
+                "polarity": "positive",
+                "from": 75,
+                "to": 82
+            },
+            {
+                "term": "service",
+                "polarity": "positive",
+                "from": 92,
+                "to": 99
+            }
+        ]
+    },
+    {
+        "id": "1930",
+        "text": "When my dessert came, there was a candle in it - not because anyone asked for one - but because the waiter must have seen me opening my birthday card and gift, and said he knew it was a special occassion of some sort.",
+        "aspects": [
+            {
+                "term": "dessert",
+                "polarity": "neutral",
+                "from": 8,
+                "to": 15
+            },
+            {
+                "term": "waiter",
+                "polarity": "positive",
+                "from": 100,
+                "to": 106
+            }
+        ]
+    },
+    {
+        "id": "2595",
+        "text": "THe back garden sitting area is very pleasant, where you can see their personal herb garden.",
+        "aspects": [
+            {
+                "term": "back garden sitting area",
+                "polarity": "positive",
+                "from": 4,
+                "to": 28
+            },
+            {
+                "term": "personal herb garden",
+                "polarity": "positive",
+                "from": 71,
+                "to": 91
+            }
+        ]
+    },
+    {
+        "id": "814",
+        "text": "The food was absolutely amazing!!",
+        "aspects": [
+            {
+                "term": "food",
+                "polarity": "positive",
+                "from": 4,
+                "to": 8
+            }
+        ]
+    },
+    {
+        "id": "981",
+        "text": "Nha Trang, while being notorious for utter lack of comfort and decor, horribly slow wait staff and horribly quick meals, is one of the best vietnamese restaurants i've ever been to. the pho is delicious and comes with very fresh vegtables.",
+        "aspects": [
+            {
+                "term": "comfort",
+                "polarity": "negative",
+                "from": 51,
+                "to": 58
+            },
+            {
+                "term": "decor",
+                "polarity": "negative",
+                "from": 63,
+                "to": 68
+            },
+            {
+                "term": "wait staff",
+                "polarity": "negative",
+                "from": 84,
+                "to": 94
+            },
+            {
+                "term": "meals",
+                "polarity": "negative",
+                "from": 114,
+                "to": 119
+            },
+            {
+                "term": "pho",
+                "polarity": "positive",
+                "from": 186,
+                "to": 189
+            },
+            {
+                "term": "vegtables",
+                "polarity": "positive",
+                "from": 229,
+                "to": 238
+            }
+        ]
+    },
+    {
+        "id": "198",
+        "text": "Odd for Ave B, not just odd, The place attracts an eclectic crowd to say the least.",
+        "aspects": [
+            {
+                "term": "place",
+                "polarity": "positive",
+                "from": 33,
+                "to": 38
+            }
+        ]
+    },
+    {
+        "id": "1755",
+        "text": "The pizza was pretty good and huge.",
+        "aspects": [
+            {
+                "term": "pizza",
+                "polarity": "positive",
+                "from": 4,
+                "to": 9
+            }
+        ]
+    },
+    {
+        "id": "1000",
+        "text": "The food is good, especially their more basic dishes, and the drinks are delicious.",
+        "aspects": [
+            {
+                "term": "food",
+                "polarity": "positive",
+                "from": 4,
+                "to": 8
+            },
+            {
+                "term": "dishes",
+                "polarity": "positive",
+                "from": 46,
+                "to": 52
+            },
+            {
+                "term": "drinks",
+                "polarity": "positive",
+                "from": 62,
+                "to": 68
+            }
+        ]
+    },
+    {
+        "id": "3146",
+        "text": "Based on the reviews for dinner, this is a place I would reconsider revisiting for that, but definitely not for Dim Sum again.",
+        "aspects": [
+            {
+                "term": "Dim Sum",
+                "polarity": "negative",
+                "from": 112,
+                "to": 119
+            },
+            {
+                "term": "dinner",
+                "polarity": "positive",
+                "from": 25,
+                "to": 31
+            }
+        ]
+    },
+    {
+        "id": "2700",
+        "text": "I went here with a friend on a whim, we went someplace else first and couldn't get a table.",
+        "aspects": [
+            {
+                "term": "table",
+                "polarity": "negative",
+                "from": 85,
+                "to": 90
+            }
+        ]
+    },
+    {
+        "id": "2988",
+        "text": "Last time I went here, the waitress didn't come back after taking our order.",
+        "aspects": [
+            {
+                "term": "waitress",
+                "polarity": "negative",
+                "from": 27,
+                "to": 35
+            }
+        ]
+    },
+    {
+        "id": "2387",
+        "text": "Several of the dim sum orders had about 6-8 pieces.",
+        "aspects": [
+            {
+                "term": "dim sum orders",
+                "polarity": "neutral",
+                "from": 15,
+                "to": 29
+            }
+        ]
+    },
+    {
+        "id": "2042",
+        "text": "Not worth the prices.",
+        "aspects": [
+            {
+                "term": "prices",
+                "polarity": "negative",
+                "from": 14,
+                "to": 20
+            }
+        ]
+    },
+    {
+        "id": "2968",
+        "text": "Nice ambiance, nice little bar, good bartender, Francois, and good service.",
+        "aspects": [
+            {
+                "term": "bar",
+                "polarity": "positive",
+                "from": 27,
+                "to": 30
+            },
+            {
+                "term": "bartender",
+                "polarity": "positive",
+                "from": 37,
+                "to": 46
+            },
+            {
+                "term": "service",
+                "polarity": "positive",
+                "from": 67,
+                "to": 74
+            },
+            {
+                "term": "ambiance",
+                "polarity": "positive",
+                "from": 5,
+                "to": 13
+            }
+        ]
+    },
+    {
+        "id": "1326",
+        "text": "They treated us well and the food was extremely fresh and well-prepared.",
+        "aspects": [
+            {
+                "term": "food",
+                "polarity": "positive",
+                "from": 29,
+                "to": 33
+            }
+        ]
+    },
+    {
+        "id": "842",
+        "text": "Service was decent, but not as smooth as I would expect from a place with these prices and reputation.",
+        "aspects": [
+            {
+                "term": "prices",
+                "polarity": "negative",
+                "from": 80,
+                "to": 86
+            },
+            {
+                "term": "reputation",
+                "polarity": "positive",
+                "from": 91,
+                "to": 101
+            }
+        ]
+    },
+    {
+        "id": "2320",
+        "text": "Service was slow, but the people were friendly.",
+        "aspects": [
+            {
+                "term": "Service",
+                "polarity": "negative",
+                "from": 0,
+                "to": 7
+            },
+            {
+                "term": "people",
+                "polarity": "positive",
+                "from": 26,
+                "to": 32
+            }
+        ]
+    },
+    {
+        "id": "562",
+        "text": "Our tiny table for two (dinner plates hung over edge) was right in the middle of one of the lanes of waiter traffic.",
+        "aspects": [
+            {
+                "term": "table",
+                "polarity": "negative",
+                "from": 9,
+                "to": 14
+            },
+            {
+                "term": "waiter traffic",
+                "polarity": "negative",
+                "from": 101,
+                "to": 115
+            },
+            {
+                "term": "dinner plates",
+                "polarity": "negative",
+                "from": 24,
+                "to": 37
+            }
+        ]
+    },
+    {
+        "id": "2936",
+        "text": "The strong scents coming from the left and right of me negatively affected my taste buds.",
+        "aspects": [
+            {
+                "term": "scents",
+                "polarity": "negative",
+                "from": 11,
+                "to": 17
+            }
+        ]
+    },
+    {
+        "id": "3588",
+        "text": "people are rude bit again it's new york!",
+        "aspects": [
+            {
+                "term": "people",
+                "polarity": "negative",
+                "from": 0,
+                "to": 6
+            }
+        ]
+    },
+    {
+        "id": "2356",
+        "text": "And the fried clams had just enough kick to them to make 'em worth eating.",
+        "aspects": [
+            {
+                "term": "fried clams",
+                "polarity": "positive",
+                "from": 8,
+                "to": 19
+            }
+        ]
+    },
+    {
+        "id": "2350",
+        "text": "My boyfriend ate tuna and it was cooked perfectly!",
+        "aspects": [
+            {
+                "term": "tuna",
+                "polarity": "positive",
+                "from": 17,
+                "to": 21
+            }
+        ]
+    },
+    {
+        "id": "3421",
+        "text": "Probably much busier for lunch, it's seldom crowded for dinner (too close to downtown).",
+        "aspects": [
+            {
+                "term": "lunch",
+                "polarity": "neutral",
+                "from": 25,
+                "to": 30
+            },
+            {
+                "term": "dinner",
+                "polarity": "neutral",
+                "from": 56,
+                "to": 62
+            }
+        ]
+    },
+    {
+        "id": "1303",
+        "text": "There are much better places in NY with better prices.",
+        "aspects": [
+            {
+                "term": "prices",
+                "polarity": "negative",
+                "from": 47,
+                "to": 53
+            }
+        ]
+    },
+    {
+        "id": "2289",
+        "text": "The service is good and the resturant is clean.",
+        "aspects": [
+            {
+                "term": "service",
+                "polarity": "positive",
+                "from": 4,
+                "to": 11
+            }
+        ]
+    },
+    {
+        "id": "158",
+        "text": "We were fast to order the appetizer platter since we were very hungry.",
+        "aspects": [
+            {
+                "term": "appetizer platter",
+                "polarity": "neutral",
+                "from": 26,
+                "to": 43
+            }
+        ]
+    },
+    {
+        "id": "2773",
+        "text": "Slightly above average wines start at $70+ with only one selection listed at $30+.",
+        "aspects": [
+            {
+                "term": "wines",
+                "polarity": "negative",
+                "from": 23,
+                "to": 28
+            }
+        ]
+    },
+    {
+        "id": "272",
+        "text": "Pair you food with the excellent beers on tap or their well priced wine list.",
+        "aspects": [
+            {
+                "term": "food",
+                "polarity": "neutral",
+                "from": 9,
+                "to": 13
+            },
+            {
+                "term": "beers on tap",
+                "polarity": "positive",
+                "from": 33,
+                "to": 45
+            },
+            {
+                "term": "wine list",
+                "polarity": "positive",
+                "from": 67,
+                "to": 76
+            },
+            {
+                "term": "priced",
+                "polarity": "positive",
+                "from": 60,
+                "to": 66
+            }
+        ]
+    },
+    {
+        "id": "2089",
+        "text": "Excellent dumplings served amid clean, chic decor.",
+        "aspects": [
+            {
+                "term": "dumplings",
+                "polarity": "positive",
+                "from": 10,
+                "to": 19
+            },
+            {
+                "term": "decor",
+                "polarity": "positive",
+                "from": 44,
+                "to": 49
+            }
+        ]
+    },
+    {
+        "id": "1617",
+        "text": "Two people in our party felt like something else, and Volare immediately obliged with two great dishes that were not in their regular menu.",
+        "aspects": [
+            {
+                "term": "dishes",
+                "polarity": "positive",
+                "from": 96,
+                "to": 102
+            },
+            {
+                "term": "menu",
+                "polarity": "neutral",
+                "from": 134,
+                "to": 138
+            }
+        ]
+    },
+    {
+        "id": "2209",
+        "text": "This place is really trendi but they have forgotten about the most important part of a  restaurant, the food.",
+        "aspects": [
+            {
+                "term": "food",
+                "polarity": "negative",
+                "from": 104,
+                "to": 108
+            }
+        ]
+    },
+    {
+        "id": "3639",
+        "text": "We also had shared a house salad that was fresh.",
+        "aspects": [
+            {
+                "term": "house salad",
+                "polarity": "positive",
+                "from": 21,
+                "to": 32
+            }
+        ]
+    },
+    {
+        "id": "186",
+        "text": "The ambience is pretty and nice for conversation, so a casual lunch here would probably be best.",
+        "aspects": [
+            {
+                "term": "ambience",
+                "polarity": "positive",
+                "from": 4,
+                "to": 12
+            },
+            {
+                "term": "lunch",
+                "polarity": "positive",
+                "from": 62,
+                "to": 67
+            }
+        ]
+    },
+    {
+        "id": "812",
+        "text": "The food was delicious and the waiter was incredibly helpful and attentive (considering we were the only ones there for the first hour).",
+        "aspects": [
+            {
+                "term": "food",
+                "polarity": "positive",
+                "from": 4,
+                "to": 8
+            },
+            {
+                "term": "waiter",
+                "polarity": "positive",
+                "from": 31,
+                "to": 37
+            }
+        ]
+    },
+    {
+        "id": "2431",
+        "text": "The parathas and kebabs are made when ordered ensuring a level of freshness that is unsurpassed.",
+        "aspects": [
+            {
+                "term": "parathas",
+                "polarity": "positive",
+                "from": 4,
+                "to": 12
+            },
+            {
+                "term": "kebabs",
+                "polarity": "positive",
+                "from": 17,
+                "to": 23
+            }
+        ]
+    },
+    {
+        "id": "3676",
+        "text": "The wine is always good, the tapas are always yummy, especially with the warm pita bread.",
+        "aspects": [
+            {
+                "term": "wine",
+                "polarity": "positive",
+                "from": 4,
+                "to": 8
+            },
+            {
+                "term": "tapas",
+                "polarity": "positive",
+                "from": 29,
+                "to": 34
+            },
+            {
+                "term": "pita bread",
+                "polarity": "positive",
+                "from": 78,
+                "to": 88
+            }
+        ]
+    },
+    {
+        "id": "2165",
+        "text": "The bagel was huge.",
+        "aspects": [
+            {
+                "term": "bagel",
+                "polarity": "neutral",
+                "from": 4,
+                "to": 9
+            }
+        ]
+    },
+    {
+        "id": "131",
+        "text": "Big Wong gets big Ups for a fine establishment.",
+        "aspects": [
+            {
+                "term": "establishment",
+                "polarity": "positive",
+                "from": 33,
+                "to": 46
+            }
+        ]
+    },
+    {
+        "id": "2721",
+        "text": "It's simply the best meal in NYC.",
+        "aspects": [
+            {
+                "term": "meal",
+                "polarity": "positive",
+                "from": 21,
+                "to": 25
+            }
+        ]
+    },
+    {
+        "id": "2307",
+        "text": "Personal pans are the perfect size for those hungry nights.",
+        "aspects": [
+            {
+                "term": "Personal pans",
+                "polarity": "positive",
+                "from": 0,
+                "to": 13
+            }
+        ]
+    },
+    {
+        "id": "563",
+        "text": "I was back-to-back with the diner at the table behind me and wait staff had to hoist trays over our heads as they squeezed past us again and again.",
+        "aspects": [
+            {
+                "term": "diner",
+                "polarity": "neutral",
+                "from": 28,
+                "to": 33
+            },
+            {
+                "term": "wait staff",
+                "polarity": "negative",
+                "from": 61,
+                "to": 71
+            },
+            {
+                "term": "table",
+                "polarity": "negative",
+                "from": 41,
+                "to": 46
+            }
+        ]
+    },
+    {
+        "id": "2124",
+        "text": "Staff is very accomodating.",
+        "aspects": [
+            {
+                "term": "Staff",
+                "polarity": "positive",
+                "from": 0,
+                "to": 5
+            }
+        ]
+    },
+    {
+        "id": "2012",
+        "text": "While we thoroughly enjoyed the food, it was annoying to scream across the table for conversation.",
+        "aspects": [
+            {
+                "term": "food",
+                "polarity": "positive",
+                "from": 32,
+                "to": 36
+            }
+        ]
+    },
+    {
+        "id": "574",
+        "text": "Moderate prices.",
+        "aspects": [
+            {
+                "term": "prices",
+                "polarity": "neutral",
+                "from": 9,
+                "to": 15
+            }
+        ]
+    },
+    {
+        "id": "3511",
+        "text": "A gentleman, maybe the manager, came to our table, and without so much as a smile or greeting asked for our order.",
+        "aspects": [
+            {
+                "term": "manager",
+                "polarity": "negative",
+                "from": 23,
+                "to": 30
+            },
+            {
+                "term": "table",
+                "polarity": "neutral",
+                "from": 44,
+                "to": 49
+            }
+        ]
+    },
+    {
+        "id": "835",
+        "text": "The food was very expensive (we spent $160 for lunch for two) but extremely tasty.",
+        "aspects": [
+            {
+                "term": "lunch",
+                "polarity": "negative",
+                "from": 47,
+                "to": 52
+            }
+        ]
+    },
+    {
+        "id": "2080",
+        "text": "We even had a visit from the Manager who wanted to make sure we were enjoying ourselves.",
+        "aspects": [
+            {
+                "term": "Manager",
+                "polarity": "positive",
+                "from": 29,
+                "to": 36
+            }
+        ]
+    },
+    {
+        "id": "2718",
+        "text": "The first time I went, and was completely taken by the live jazz band and atmosphere, I ordered the Lobster Cobb Salad.",
+        "aspects": [
+            {
+                "term": "live jazz band",
+                "polarity": "positive",
+                "from": 55,
+                "to": 69
+            },
+            {
+                "term": "atmosphere",
+                "polarity": "positive",
+                "from": 74,
+                "to": 84
+            },
+            {
+                "term": "Lobster Cobb Salad",
+                "polarity": "neutral",
+                "from": 100,
+                "to": 118
+            }
+        ]
+    },
+    {
+        "id": "2171",
+        "text": "The food options rule.",
+        "aspects": [
+            {
+                "term": "food options",
+                "polarity": "positive",
+                "from": 4,
+                "to": 16
+            }
+        ]
+    },
+    {
+        "id": "1532",
+        "text": "Made my dining experience uncomfortable.",
+        "aspects": [
+            {
+                "term": "dining experience",
+                "polarity": "negative",
+                "from": 8,
+                "to": 25
+            }
+        ]
+    },
+    {
+        "id": "340",
+        "text": "The rice was poor quality and was cooked so badly it was hard.",
+        "aspects": [
+            {
+                "term": "rice",
+                "polarity": "negative",
+                "from": 4,
+                "to": 8
+            },
+            {
+                "term": "quality",
+                "polarity": "negative",
+                "from": 18,
+                "to": 25
+            },
+            {
+                "term": "cooked",
+                "polarity": "negative",
+                "from": 34,
+                "to": 40
+            }
+        ]
+    },
+    {
+        "id": "3423",
+        "text": "We had the lobster sandwich and it was FANTASTIC.",
+        "aspects": [
+            {
+                "term": "lobster sandwich",
+                "polarity": "positive",
+                "from": 11,
+                "to": 27
+            }
+        ]
+    },
+    {
+        "id": "885",
+        "text": "While this is a pretty place in that overly cute French way, the food was insultingly horrible.",
+        "aspects": [
+            {
+                "term": "place",
+                "polarity": "positive",
+                "from": 23,
+                "to": 28
+            },
+            {
+                "term": "food",
+                "polarity": "negative",
+                "from": 65,
+                "to": 69
+            }
+        ]
+    },
+    {
+        "id": "572",
+        "text": "I had the best ravioli ever.",
+        "aspects": [
+            {
+                "term": "ravioli",
+                "polarity": "positive",
+                "from": 15,
+                "to": 22
+            }
+        ]
+    },
+    {
+        "id": "896",
+        "text": "Ummm...the beer was cold.",
+        "aspects": [
+            {
+                "term": "beer",
+                "polarity": "positive",
+                "from": 11,
+                "to": 15
+            }
+        ]
+    },
+    {
+        "id": "800",
+        "text": "My fiance took me to Scopa last week for my birthday and I couldn't believe the food.",
+        "aspects": [
+            {
+                "term": "food",
+                "polarity": "positive",
+                "from": 80,
+                "to": 84
+            }
+        ]
+    },
+    {
+        "id": "3044",
+        "text": "I've had the chicken with garlic sauce, chicken with black bean sauce, and hunan chicken.",
+        "aspects": [
+            {
+                "term": "chicken with garlic sauce",
+                "polarity": "neutral",
+                "from": 13,
+                "to": 38
+            },
+            {
+                "term": "chicken with black bean sauce",
+                "polarity": "neutral",
+                "from": 40,
+                "to": 69
+            },
+            {
+                "term": "hunan chicken",
+                "polarity": "neutral",
+                "from": 75,
+                "to": 88
+            }
+        ]
+    },
+    {
+        "id": "2062",
+        "text": "just got back from lunch at Tamarind and it was excellent.",
+        "aspects": [
+            {
+                "term": "lunch",
+                "polarity": "positive",
+                "from": 19,
+                "to": 24
+            }
+        ]
+    },
+    {
+        "id": "3047",
+        "text": "We, there were four of us, arrived at noon - the place was empty - and the staff acted like we were imposing on them and they were very rude.",
+        "aspects": [
+            {
+                "term": "staff",
+                "polarity": "negative",
+                "from": 75,
+                "to": 80
+            }
+        ]
+    },
+    {
+        "id": "466",
+        "text": "The bruscetta is a bit soggy, but the salads were fresh, included a nice mix of greens (not iceberg) all dishes are served piping hot from the kitchen.",
+        "aspects": [
+            {
+                "term": "bruscetta",
+                "polarity": "negative",
+                "from": 4,
+                "to": 13
+            },
+            {
+                "term": "salads",
+                "polarity": "positive",
+                "from": 38,
+                "to": 44
+            },
+            {
+                "term": "dishes",
+                "polarity": "positive",
+                "from": 105,
+                "to": 111
+            },
+            {
+                "term": "mix of greens",
+                "polarity": "positive",
+                "from": 73,
+                "to": 86
+            },
+            {
+                "term": "iceberg",
+                "polarity": "neutral",
+                "from": 92,
+                "to": 99
+            },
+            {
+                "term": "served",
+                "polarity": "positive",
+                "from": 116,
+                "to": 122
+            }
+        ]
+    },
+    {
+        "id": "2261",
+        "text": "Their sake list was extensive, but we were looking for Purple Haze, which wasn't listed but made for us upon request!",
+        "aspects": [
+            {
+                "term": "sake list",
+                "polarity": "positive",
+                "from": 6,
+                "to": 15
+            }
+        ]
+    },
+    {
+        "id": "937",
+        "text": "INCREDIBLY POOR SERVICE AN FOOD QUALITY AT EXORBITANT PRICES.",
+        "aspects": [
+            {
+                "term": "SERVICE",
+                "polarity": "negative",
+                "from": 16,
+                "to": 23
+            },
+            {
+                "term": "FOOD QUALITY",
+                "polarity": "negative",
+                "from": 27,
+                "to": 39
+            },
+            {
+                "term": "PRICES",
+                "polarity": "negative",
+                "from": 54,
+                "to": 60
+            }
+        ]
+    },
+    {
+        "id": "520",
+        "text": "Did I mention the wine?",
+        "aspects": [
+            {
+                "term": "wine",
+                "polarity": "neutral",
+                "from": 18,
+                "to": 22
+            }
+        ]
+    },
+    {
+        "id": "941",
+        "text": "The service was excellent - friendly and attentive.",
+        "aspects": [
+            {
+                "term": "service",
+                "polarity": "positive",
+                "from": 4,
+                "to": 11
+            }
+        ]
+    },
+    {
+        "id": "1415",
+        "text": "Disappointing food, lousy service.",
+        "aspects": [
+            {
+                "term": "food",
+                "polarity": "negative",
+                "from": 14,
+                "to": 18
+            },
+            {
+                "term": "service",
+                "polarity": "negative",
+                "from": 26,
+                "to": 33
+            }
+        ]
+    },
+    {
+        "id": "779",
+        "text": "Make reservations but expect to be delayed 15-20 minutes as the hosting staff was having difficulty seating guests who arrived with a reservation because they probably had a lot of walk ins being so close to Time Square.",
+        "aspects": [
+            {
+                "term": "hosting staff",
+                "polarity": "negative",
+                "from": 64,
+                "to": 77
+            },
+            {
+                "term": "reservations",
+                "polarity": "negative",
+                "from": 5,
+                "to": 17
+            },
+            {
+                "term": "reservation",
+                "polarity": "neutral",
+                "from": 134,
+                "to": 145
+            },
+            {
+                "term": "seating",
+                "polarity": "negative",
+                "from": 100,
+                "to": 107
+            }
+        ]
+    },
+    {
+        "id": "464",
+        "text": "The ambiance is minimal the food is not phenomenal, but some dishes are quite good, such as the eggplant parmesan, veal in carozza chicken saltimbocca.",
+        "aspects": [
+            {
+                "term": "ambiance",
+                "polarity": "positive",
+                "from": 4,
+                "to": 12
+            },
+            {
+                "term": "food",
+                "polarity": "negative",
+                "from": 28,
+                "to": 32
+            },
+            {
+                "term": "dishes",
+                "polarity": "positive",
+                "from": 61,
+                "to": 67
+            },
+            {
+                "term": "eggplant parmesan",
+                "polarity": "positive",
+                "from": 96,
+                "to": 113
+            },
+            {
+                "term": "veal in carozza chicken saltimbocca",
+                "polarity": "positive",
+                "from": 115,
+                "to": 150
+            }
+        ]
+    },
+    {
+        "id": "1911",
+        "text": "I had a terrific meal, and our server guided us toward a very nice wine in our price range, instead of allowing us to purchase a similarly priced wine that wasn't as good.",
+        "aspects": [
+            {
+                "term": "meal",
+                "polarity": "positive",
+                "from": 17,
+                "to": 21
+            },
+            {
+                "term": "server",
+                "polarity": "positive",
+                "from": 31,
+                "to": 37
+            },
+            {
+                "term": "wine",
+                "polarity": "positive",
+                "from": 67,
+                "to": 71
+            },
+            {
+                "term": "wine",
+                "polarity": "negative",
+                "from": 146,
+                "to": 150
+            },
+            {
+                "term": "price range",
+                "polarity": "positive",
+                "from": 79,
+                "to": 90
+            },
+            {
+                "term": "priced",
+                "polarity": "neutral",
+                "from": 139,
+                "to": 145
+            }
+        ]
+    },
+    {
+        "id": "1925",
+        "text": "Very excited to hear that short-term Chef Jason Narone has moved on, he truly was a low point of their Sterling track record.",
+        "aspects": [
+            {
+                "term": "Chef",
+                "polarity": "negative",
+                "from": 37,
+                "to": 41
+            }
+        ]
+    },
+    {
+        "id": "891",
+        "text": "The food itself was just ok - nothing spectacular - but the service was awful.",
+        "aspects": [
+            {
+                "term": "food",
+                "polarity": "neutral",
+                "from": 4,
+                "to": 8
+            },
+            {
+                "term": "service",
+                "polarity": "negative",
+                "from": 60,
+                "to": 67
+            }
+        ]
+    },
+    {
+        "id": "2616",
+        "text": "I have never had cheescake like this.",
+        "aspects": [
+            {
+                "term": "cheescake",
+                "polarity": "positive",
+                "from": 17,
+                "to": 26
+            }
+        ]
+    },
+    {
+        "id": "1846",
+        "text": "The highlight of the night was the mayonaisse for my side of fries I received from one of the food runners, which is not good considering the bill was nearly $100.",
+        "aspects": [
+            {
+                "term": "mayonaisse",
+                "polarity": "negative",
+                "from": 35,
+                "to": 45
+            },
+            {
+                "term": "food runners",
+                "polarity": "neutral",
+                "from": 94,
+                "to": 106
+            },
+            {
+                "term": "bill",
+                "polarity": "negative",
+                "from": 142,
+                "to": 146
+            },
+            {
+                "term": "fries",
+                "polarity": "negative",
+                "from": 61,
+                "to": 66
+            }
+        ]
+    },
+    {
+        "id": "2497",
+        "text": "The Pad Thai is excellent here, as well.",
+        "aspects": [
+            {
+                "term": "Pad Thai",
+                "polarity": "positive",
+                "from": 4,
+                "to": 12
+            }
+        ]
+    },
+    {
+        "id": "2156",
+        "text": "The bagels are also reasonably priced for NYC.",
+        "aspects": [
+            {
+                "term": "bagels",
+                "polarity": "positive",
+                "from": 4,
+                "to": 10
+            },
+            {
+                "term": "priced",
+                "polarity": "positive",
+                "from": 31,
+                "to": 37
+            }
+        ]
+    },
+    {
+        "id": "3475",
+        "text": "It takes forever to get a drink and they almost always forget to bring something (although they dont forget to charge you for it.",
+        "aspects": [
+            {
+                "term": "drink",
+                "polarity": "neutral",
+                "from": 26,
+                "to": 31
+            }
+        ]
+    },
+    {
+        "id": "2348",
+        "text": "We made early dinner reservations and were thoroughly impressed, reminds me of my grandfather, its old school Italian scenery with lots of fun stuff to admire.",
+        "aspects": [
+            {
+                "term": "scenery",
+                "polarity": "positive",
+                "from": 118,
+                "to": 125
+            },
+            {
+                "term": "dinner reservations",
+                "polarity": "positive",
+                "from": 14,
+                "to": 33
+            }
+        ]
+    },
+    {
+        "id": "2263",
+        "text": "We went around 9:30 on a Friday and it had died down a bit by then so the service was great!",
+        "aspects": [
+            {
+                "term": "service",
+                "polarity": "positive",
+                "from": 74,
+                "to": 81
+            }
+        ]
+    },
+    {
+        "id": "3520",
+        "text": "There is actually space to breathe and the decor sets the tone for an intimate dinner.",
+        "aspects": [
+            {
+                "term": "space",
+                "polarity": "positive",
+                "from": 18,
+                "to": 23
+            },
+            {
+                "term": "decor",
+                "polarity": "positive",
+                "from": 43,
+                "to": 48
+            },
+            {
+                "term": "dinner",
+                "polarity": "neutral",
+                "from": 79,
+                "to": 85
+            }
+        ]
+    },
+    {
+        "id": "379",
+        "text": "Acceptable prices.",
+        "aspects": [
+            {
+                "term": "prices",
+                "polarity": "positive",
+                "from": 11,
+                "to": 17
+            }
+        ]
+    },
+    {
+        "id": "450",
+        "text": "Their eggplant is so delicate, sweet tender!",
+        "aspects": [
+            {
+                "term": "eggplant",
+                "polarity": "positive",
+                "from": 6,
+                "to": 14
+            }
+        ]
+    },
+    {
+        "id": "2555",
+        "text": "Service is friendly, prices are good - delivery time was a little slow, but for the way this pizza tastes, I'm willing to overlook it.",
+        "aspects": [
+            {
+                "term": "Service",
+                "polarity": "positive",
+                "from": 0,
+                "to": 7
+            },
+            {
+                "term": "prices",
+                "polarity": "positive",
+                "from": 21,
+                "to": 27
+            },
+            {
+                "term": "delivery time",
+                "polarity": "negative",
+                "from": 39,
+                "to": 52
+            },
+            {
+                "term": "pizza",
+                "polarity": "positive",
+                "from": 93,
+                "to": 98
+            }
+        ]
+    },
+    {
+        "id": "3647",
+        "text": "We were seated and ignored by waitstaff.",
+        "aspects": [
+            {
+                "term": "waitstaff",
+                "polarity": "negative",
+                "from": 30,
+                "to": 39
+            }
+        ]
+    },
+    {
+        "id": "1948",
+        "text": "We've been following chef Lyle's food around New York for 15 years and while remaining classic, his innovations with bistro fare have made us return and return.",
+        "aspects": [
+            {
+                "term": "bistro fare",
+                "polarity": "positive",
+                "from": 117,
+                "to": 128
+            },
+            {
+                "term": "chef",
+                "polarity": "positive",
+                "from": 21,
+                "to": 25
+            },
+            {
+                "term": "food",
+                "polarity": "positive",
+                "from": 33,
+                "to": 37
+            }
+        ]
+    },
+    {
+        "id": "3322",
+        "text": "He offers subpar service and has no personality.",
+        "aspects": [
+            {
+                "term": "service",
+                "polarity": "negative",
+                "from": 17,
+                "to": 24
+            }
+        ]
+    },
+    {
+        "id": "2026",
+        "text": "Butter was melted, white wine warm, cheese oozing everywhere.",
+        "aspects": [
+            {
+                "term": "Butter",
+                "polarity": "negative",
+                "from": 0,
+                "to": 6
+            },
+            {
+                "term": "white wine",
+                "polarity": "negative",
+                "from": 19,
+                "to": 29
+            },
+            {
+                "term": "cheese",
+                "polarity": "negative",
+                "from": 36,
+                "to": 42
+            }
+        ]
+    },
+    {
+        "id": "930",
+        "text": "Try the Times Square cocktail -- ginger lemonade with vodka (also available without vodka.)",
+        "aspects": [
+            {
+                "term": "Times Square cocktail",
+                "polarity": "positive",
+                "from": 8,
+                "to": 29
+            },
+            {
+                "term": "ginger lemonade with vodka",
+                "polarity": "positive",
+                "from": 33,
+                "to": 59
+            }
+        ]
+    },
+    {
+        "id": "1908",
+        "text": "The restaraurant is very small so reservations are a must.",
+        "aspects": [
+            {
+                "term": "reservations",
+                "polarity": "neutral",
+                "from": 34,
+                "to": 46
+            }
+        ]
+    },
+    {
+        "id": "1381",
+        "text": "Tried the pad see ew on the recommendation of the last reviewer since it's one of my favorite dishes.",
+        "aspects": [
+            {
+                "term": "pad see ew",
+                "polarity": "neutral",
+                "from": 10,
+                "to": 20
+            },
+            {
+                "term": "dishes",
+                "polarity": "positive",
+                "from": 94,
+                "to": 100
+            }
+        ]
+    },
+    {
+        "id": "1986",
+        "text": "If presentation and service is your thing, then this magic show works.",
+        "aspects": [
+            {
+                "term": "service",
+                "polarity": "positive",
+                "from": 20,
+                "to": 27
+            }
+        ]
+    },
+    {
+        "id": "2604",
+        "text": "Right off the L in Brooklyn this is a nice cozy place with good pizza.",
+        "aspects": [
+            {
+                "term": "pizza",
+                "polarity": "positive",
+                "from": 64,
+                "to": 69
+            },
+            {
+                "term": "place",
+                "polarity": "positive",
+                "from": 48,
+                "to": 53
+            }
+        ]
+    },
+    {
+        "id": "2938",
+        "text": "they didn't disappoint, service from the second i arrived at the door was extremely pleasant and attentive with almost one server per table.",
+        "aspects": [
+            {
+                "term": "service",
+                "polarity": "positive",
+                "from": 24,
+                "to": 31
+            },
+            {
+                "term": "server",
+                "polarity": "positive",
+                "from": 123,
+                "to": 129
+            },
+            {
+                "term": "table",
+                "polarity": "neutral",
+                "from": 134,
+                "to": 139
+            }
+        ]
+    },
+    {
+        "id": "1785",
+        "text": "It costs $2 extra to turn a regular roll into an inside-out roll, but the roll more than triples in size, and that's not just from the rice.",
+        "aspects": [
+            {
+                "term": "roll",
+                "polarity": "negative",
+                "from": 36,
+                "to": 40
+            },
+            {
+                "term": "roll",
+                "polarity": "negative",
+                "from": 60,
+                "to": 64
+            },
+            {
+                "term": "roll",
+                "polarity": "negative",
+                "from": 74,
+                "to": 78
+            },
+            {
+                "term": "rice",
+                "polarity": "neutral",
+                "from": 135,
+                "to": 139
+            }
+        ]
+    },
+    {
+        "id": "766",
+        "text": "The dim sum however was very good.",
+        "aspects": [
+            {
+                "term": "dim sum",
+                "polarity": "positive",
+                "from": 4,
+                "to": 11
+            }
+        ]
+    },
+    {
+        "id": "1140",
+        "text": "Anyways, if you're in the neighborhood to eat good food, I wouldn't waste my time trying to find something, rather go across the street to Tamari.",
+        "aspects": [
+            {
+                "term": "food",
+                "polarity": "positive",
+                "from": 51,
+                "to": 55
+            }
+        ]
+    },
+    {
+        "id": "1951",
+        "text": "Even though the restaurant was packed, we were seated promptly and even asked for a table upstairs with no problems.",
+        "aspects": [
+            {
+                "term": "table",
+                "polarity": "positive",
+                "from": 84,
+                "to": 89
+            },
+            {
+                "term": "seated",
+                "polarity": "positive",
+                "from": 47,
+                "to": 53
+            }
+        ]
+    },
+    {
+        "id": "2599",
+        "text": "The place is so cool and the service is prompt and curtious.",
+        "aspects": [
+            {
+                "term": "service",
+                "polarity": "positive",
+                "from": 29,
+                "to": 36
+            },
+            {
+                "term": "place",
+                "polarity": "positive",
+                "from": 4,
+                "to": 9
+            }
+        ]
+    },
+    {
+        "id": "36",
+        "text": "This was the worst dining experience I've ever had.",
+        "aspects": [
+            {
+                "term": "dining experience",
+                "polarity": "negative",
+                "from": 19,
+                "to": 36
+            }
+        ]
+    },
+    {
+        "id": "869",
+        "text": "The ambience is authentic and relaxing and we have always received attentive and prompt service.",
+        "aspects": [
+            {
+                "term": "ambience",
+                "polarity": "positive",
+                "from": 4,
+                "to": 12
+            },
+            {
+                "term": "service",
+                "polarity": "positive",
+                "from": 88,
+                "to": 95
+            }
+        ]
+    },
+    {
+        "id": "2394",
+        "text": "Until you realize that their five minutes is meaningless and your wait may be anywhere from two to twenty minutes it may be frustrating.",
+        "aspects": [
+            {
+                "term": "wait",
+                "polarity": "negative",
+                "from": 66,
+                "to": 70
+            }
+        ]
+    },
+    {
+        "id": "693",
+        "text": "Everything is always cooked to perfection, the service is excellent, the decor cool and understated.",
+        "aspects": [
+            {
+                "term": "service",
+                "polarity": "positive",
+                "from": 47,
+                "to": 54
+            },
+            {
+                "term": "decor",
+                "polarity": "positive",
+                "from": 73,
+                "to": 78
+            }
+        ]
+    },
+    {
+        "id": "1496",
+        "text": "Turned out there was full service upstairs and sat down.",
+        "aspects": [
+            {
+                "term": "service",
+                "polarity": "positive",
+                "from": 26,
+                "to": 33
+            }
+        ]
+    },
+    {
+        "id": "1078",
+        "text": "The fillings may be unconventional but the dosa batter is definitely authentic and the combinations very tasty.",
+        "aspects": [
+            {
+                "term": "fillings",
+                "polarity": "neutral",
+                "from": 4,
+                "to": 12
+            },
+            {
+                "term": "dosa batter",
+                "polarity": "positive",
+                "from": 43,
+                "to": 54
+            }
+        ]
+    },
+    {
+        "id": "2709",
+        "text": "The desserts are more appealing then stuffy overpriced French restaurants.",
+        "aspects": [
+            {
+                "term": "desserts",
+                "polarity": "positive",
+                "from": 4,
+                "to": 12
+            }
+        ]
+    },
+    {
+        "id": "3467",
+        "text": "No you're going to go back because the food was good.",
+        "aspects": [
+            {
+                "term": "food",
+                "polarity": "positive",
+                "from": 39,
+                "to": 43
+            }
+        ]
+    },
+    {
+        "id": "1711",
+        "text": "Diner food at bistro prices is a bummer....",
+        "aspects": [
+            {
+                "term": "food",
+                "polarity": "negative",
+                "from": 6,
+                "to": 10
+            },
+            {
+                "term": "prices",
+                "polarity": "negative",
+                "from": 21,
+                "to": 27
+            }
+        ]
+    },
+    {
+        "id": "3417",
+        "text": "While the new restaurant still features much of the same classical furniture that made Tiffin so attractive, the menu has been overhauled.",
+        "aspects": [
+            {
+                "term": "classical furniture",
+                "polarity": "positive",
+                "from": 57,
+                "to": 76
+            },
+            {
+                "term": "menu",
+                "polarity": "negative",
+                "from": 113,
+                "to": 117
+            }
+        ]
+    },
+    {
+        "id": "731",
+        "text": "Try the mediterranean salad, it is a true experience for your taste buds!!",
+        "aspects": [
+            {
+                "term": "mediterranean salad",
+                "polarity": "positive",
+                "from": 8,
+                "to": 27
+            }
+        ]
+    },
+    {
+        "id": "3039",
+        "text": "I do not recommend lunch specials just because it tasts the same with other regular chinese restaurant.",
+        "aspects": [
+            {
+                "term": "lunch specials",
+                "polarity": "negative",
+                "from": 19,
+                "to": 33
+            }
+        ]
+    },
+    {
+        "id": "1530",
+        "text": "I've overheard comments from him to his employees that should not have been delivered in the dining area and I've been sitting there while he lectured another customer.",
+        "aspects": [
+            {
+                "term": "employees",
+                "polarity": "negative",
+                "from": 40,
+                "to": 49
+            },
+            {
+                "term": "dining area",
+                "polarity": "neutral",
+                "from": 93,
+                "to": 104
+            }
+        ]
+    },
+    {
+        "id": "3393",
+        "text": "For many people, this may not seem like Aunthentic Thai food because most places in NYC arent quite authentic.",
+        "aspects": [
+            {
+                "term": "Thai food",
+                "polarity": "negative",
+                "from": 51,
+                "to": 60
+            }
+        ]
+    },
+    {
+        "id": "840",
+        "text": "Food was OK - fish was cooked well.",
+        "aspects": [
+            {
+                "term": "Food",
+                "polarity": "neutral",
+                "from": 0,
+                "to": 4
+            },
+            {
+                "term": "fish",
+                "polarity": "positive",
+                "from": 14,
+                "to": 18
+            }
+        ]
+    },
+    {
+        "id": "3516",
+        "text": "The prices are about $9 for an entree for dinner and even less for lunch.",
+        "aspects": [
+            {
+                "term": "prices",
+                "polarity": "positive",
+                "from": 4,
+                "to": 10
+            },
+            {
+                "term": "entree",
+                "polarity": "positive",
+                "from": 31,
+                "to": 37
+            },
+            {
+                "term": "dinner",
+                "polarity": "neutral",
+                "from": 42,
+                "to": 48
+            },
+            {
+                "term": "lunch",
+                "polarity": "positive",
+                "from": 67,
+                "to": 72
+            }
+        ]
+    },
+    {
+        "id": "1483",
+        "text": "They're also friendlier here, especially the owner, Kenny.",
+        "aspects": [
+            {
+                "term": "owner",
+                "polarity": "positive",
+                "from": 45,
+                "to": 50
+            }
+        ]
+    },
+    {
+        "id": "709",
+        "text": "What is even better, is that the prices are very affordable as well, and the food is really good.",
+        "aspects": [
+            {
+                "term": "prices",
+                "polarity": "positive",
+                "from": 33,
+                "to": 39
+            },
+            {
+                "term": "food",
+                "polarity": "positive",
+                "from": 77,
+                "to": 81
+            }
+        ]
+    },
+    {
+        "id": "1447",
+        "text": "He was terribly thirsty after the meal too.",
+        "aspects": [
+            {
+                "term": "meal",
+                "polarity": "negative",
+                "from": 34,
+                "to": 38
+            }
+        ]
+    },
+    {
+        "id": "685",
+        "text": "Not sure where the previous reviewer, lonk, dined, but Saul is in a great neighborhood and has great food!",
+        "aspects": [
+            {
+                "term": "neighborhood",
+                "polarity": "positive",
+                "from": 74,
+                "to": 86
+            },
+            {
+                "term": "food",
+                "polarity": "positive",
+                "from": 101,
+                "to": 105
+            }
+        ]
+    },
+    {
+        "id": "410",
+        "text": "We were fans of the half-price Saturday night option until some inedible squid during a recent visit.",
+        "aspects": [
+            {
+                "term": "squid",
+                "polarity": "negative",
+                "from": 73,
+                "to": 78
+            },
+            {
+                "term": "half-price Saturday night option",
+                "polarity": "positive",
+                "from": 20,
+                "to": 52
+            }
+        ]
+    },
+    {
+        "id": "2841",
+        "text": "I'm no food critic, but I'd like to think I have a tiny bit of experience under my belt having lived in NY for the last 11 years.",
+        "aspects": [
+            {
+                "term": "food",
+                "polarity": "neutral",
+                "from": 7,
+                "to": 11
+            }
+        ]
+    },
+    {
+        "id": "1830",
+        "text": "Even after getting pushed out by the no-class Famous Ray's, Sal has risen again to carry on his father's uncle's legacies with a smile, true love for his community, and let's not forget the Outstanding Pizza!",
+        "aspects": [
+            {
+                "term": "Pizza",
+                "polarity": "positive",
+                "from": 202,
+                "to": 207
+            }
+        ]
+    },
+    {
+        "id": "14",
+        "text": "The whole set up is truly unprofessional and I wish Cafe Noir would get some good staff, because despite the current one this is a great place.",
+        "aspects": [
+            {
+                "term": "staff",
+                "polarity": "negative",
+                "from": 82,
+                "to": 87
+            }
+        ]
+    },
+    {
+        "id": "3098",
+        "text": "go here for the drinks!",
+        "aspects": [
+            {
+                "term": "drinks",
+                "polarity": "positive",
+                "from": 16,
+                "to": 22
+            }
+        ]
+    },
+    {
+        "id": "3696",
+        "text": "Unlike other places in NYC where the sandwiches you want only come as a triple-decker, here you can get what you want in a reasonably-sized portion (and price).",
+        "aspects": [
+            {
+                "term": "sandwiches",
+                "polarity": "negative",
+                "from": 37,
+                "to": 47
+            },
+            {
+                "term": "price",
+                "polarity": "positive",
+                "from": 153,
+                "to": 158
+            },
+            {
+                "term": "portion",
+                "polarity": "positive",
+                "from": 140,
+                "to": 147
+            }
+        ]
+    },
+    {
+        "id": "3169",
+        "text": "Also a little more expensive than your average bagel place.",
+        "aspects": [
+            {
+                "term": "bagel",
+                "polarity": "neutral",
+                "from": 47,
+                "to": 52
+            }
+        ]
+    },
+    {
+        "id": "2101",
+        "text": "They were such a rip-off ($8.95 for four small meat patties in steamed buns) and not worth trying.",
+        "aspects": [
+            {
+                "term": "meat patties in steamed buns",
+                "polarity": "negative",
+                "from": 47,
+                "to": 75
+            }
+        ]
+    },
+    {
+        "id": "1040",
+        "text": "So, for good food i'd recommend it, but not for a fun night out.",
+        "aspects": [
+            {
+                "term": "food",
+                "polarity": "positive",
+                "from": 13,
+                "to": 17
+            }
+        ]
+    },
+    {
+        "id": "759",
+        "text": "For great chinese food nearby, you have Wu Liang Ye and Grand Sichuan just a block away.",
+        "aspects": [
+            {
+                "term": "chinese food",
+                "polarity": "positive",
+                "from": 10,
+                "to": 22
+            }
+        ]
+    },
+    {
+        "id": "610",
+        "text": "We had a great tiem watching the shows and characters and ar food was just what we were looking for.",
+        "aspects": [
+            {
+                "term": "shows",
+                "polarity": "positive",
+                "from": 33,
+                "to": 38
+            },
+            {
+                "term": "food",
+                "polarity": "positive",
+                "from": 61,
+                "to": 65
+            },
+            {
+                "term": "characters",
+                "polarity": "positive",
+                "from": 43,
+                "to": 53
+            }
+        ]
+    },
+    {
+        "id": "378",
+        "text": "My fish was delicious in an incredible curry sauce.",
+        "aspects": [
+            {
+                "term": "fish",
+                "polarity": "positive",
+                "from": 3,
+                "to": 7
+            },
+            {
+                "term": "curry sauce",
+                "polarity": "positive",
+                "from": 39,
+                "to": 50
+            }
+        ]
+    },
+    {
+        "id": "3250",
+        "text": "They are still living in the dark ages and do not have an answering machine, so if you want to make a reservation you are limited.",
+        "aspects": [
+            {
+                "term": "reservation",
+                "polarity": "negative",
+                "from": 102,
+                "to": 113
+            }
+        ]
+    },
+    {
+        "id": "116",
+        "text": "I have known about this secret for the last 13 years, Emilio(the Godfather) has continued to serve food and wine for the gods at mortal prices.",
+        "aspects": [
+            {
+                "term": "food",
+                "polarity": "positive",
+                "from": 99,
+                "to": 103
+            },
+            {
+                "term": "wine",
+                "polarity": "positive",
+                "from": 108,
+                "to": 112
+            },
+            {
+                "term": "prices",
+                "polarity": "positive",
+                "from": 136,
+                "to": 142
+            }
+        ]
+    },
+    {
+        "id": "2451",
+        "text": "The prices were fantastic.",
+        "aspects": [
+            {
+                "term": "prices",
+                "polarity": "positive",
+                "from": 4,
+                "to": 10
+            }
+        ]
+    },
+    {
+        "id": "1718",
+        "text": "Great food, great decor, great service.",
+        "aspects": [
+            {
+                "term": "food",
+                "polarity": "positive",
+                "from": 6,
+                "to": 10
+            },
+            {
+                "term": "decor",
+                "polarity": "positive",
+                "from": 18,
+                "to": 23
+            },
+            {
+                "term": "service",
+                "polarity": "positive",
+                "from": 31,
+                "to": 38
+            }
+        ]
+    },
+    {
+        "id": "1096",
+        "text": "This is definitely an  excellent date spot because of the ambiance and on the weekends the  night scene is more than alive.",
+        "aspects": [
+            {
+                "term": "ambiance",
+                "polarity": "positive",
+                "from": 58,
+                "to": 66
+            },
+            {
+                "term": "night scene",
+                "polarity": "positive",
+                "from": 92,
+                "to": 103
+            },
+            {
+                "term": "spot",
+                "polarity": "positive",
+                "from": 38,
+                "to": 42
+            }
+        ]
+    },
+    {
+        "id": "1538",
+        "text": "We ordered a tuna melt - it came with out cheese which just made it a tuna sandwich.",
+        "aspects": [
+            {
+                "term": "tuna melt",
+                "polarity": "negative",
+                "from": 13,
+                "to": 22
+            },
+            {
+                "term": "cheese",
+                "polarity": "neutral",
+                "from": 42,
+                "to": 48
+            },
+            {
+                "term": "tuna sandwich",
+                "polarity": "negative",
+                "from": 70,
+                "to": 83
+            }
+        ]
+    },
+    {
+        "id": "3060",
+        "text": "Worse of all, $60 was erroneously added to our $80 bill.",
+        "aspects": [
+            {
+                "term": "bill",
+                "polarity": "negative",
+                "from": 51,
+                "to": 55
+            }
+        ]
+    },
+    {
+        "id": "601",
+        "text": "We went to eat at the Jekyll and Hyde restaurant on Friday night and really enjoyed the fun atmosphere and good food.",
+        "aspects": [
+            {
+                "term": "atmosphere",
+                "polarity": "positive",
+                "from": 92,
+                "to": 102
+            },
+            {
+                "term": "food",
+                "polarity": "positive",
+                "from": 112,
+                "to": 116
+            }
+        ]
+    },
+    {
+        "id": "490",
+        "text": "If you are in search of the most authentic NYC deli experience look no further than the famous and historic Katz's Deli down on the Lower East Side.",
+        "aspects": [
+            {
+                "term": "deli",
+                "polarity": "positive",
+                "from": 47,
+                "to": 51
+            }
+        ]
+    },
+    {
+        "id": "3048",
+        "text": "They never brought us complimentary noodles, ignored repeated requests for sugar, and threw our dishes on the table.",
+        "aspects": [
+            {
+                "term": "noodles",
+                "polarity": "negative",
+                "from": 36,
+                "to": 43
+            },
+            {
+                "term": "sugar",
+                "polarity": "negative",
+                "from": 75,
+                "to": 80
+            },
+            {
+                "term": "dishes",
+                "polarity": "negative",
+                "from": 96,
+                "to": 102
+            }
+        ]
+    },
+    {
+        "id": "1385",
+        "text": "Service is extraordinary, yet not overbearing, and the decor brings a taste of trendy SoHo into Queens.",
+        "aspects": [
+            {
+                "term": "Service",
+                "polarity": "positive",
+                "from": 0,
+                "to": 7
+            },
+            {
+                "term": "decor",
+                "polarity": "positive",
+                "from": 55,
+                "to": 60
+            }
+        ]
+    },
+    {
+        "id": "512",
+        "text": "Took my mom for Mother's Day, and the maitre d' was pretty rude.",
+        "aspects": [
+            {
+                "term": "maitre d'",
+                "polarity": "negative",
+                "from": 38,
+                "to": 47
+            }
+        ]
+    },
+    {
+        "id": "785",
+        "text": "Here you get the zen feel without feeling rigid.",
+        "aspects": [
+            {
+                "term": "zen feel",
+                "polarity": "positive",
+                "from": 17,
+                "to": 25
+            }
+        ]
+    },
+    {
+        "id": "382",
+        "text": "The calamari comes with an incredible sauce, and the duck noodles are yummy as well.",
+        "aspects": [
+            {
+                "term": "calamari",
+                "polarity": "positive",
+                "from": 4,
+                "to": 12
+            },
+            {
+                "term": "sauce",
+                "polarity": "positive",
+                "from": 38,
+                "to": 43
+            },
+            {
+                "term": "duck noodles",
+                "polarity": "positive",
+                "from": 53,
+                "to": 65
+            }
+        ]
+    },
+    {
+        "id": "2436",
+        "text": "Delicate spices, onions, eggs and a kick-ass roti.",
+        "aspects": [
+            {
+                "term": "spices",
+                "polarity": "positive",
+                "from": 9,
+                "to": 15
+            },
+            {
+                "term": "onions",
+                "polarity": "positive",
+                "from": 17,
+                "to": 23
+            },
+            {
+                "term": "eggs",
+                "polarity": "positive",
+                "from": 25,
+                "to": 29
+            },
+            {
+                "term": "roti",
+                "polarity": "positive",
+                "from": 45,
+                "to": 49
+            }
+        ]
+    },
+    {
+        "id": "2784",
+        "text": "All the pastas are fantastic and the homemade lasagna is some of the best that I have had in the City.",
+        "aspects": [
+            {
+                "term": "pastas",
+                "polarity": "positive",
+                "from": 8,
+                "to": 14
+            },
+            {
+                "term": "homemade lasagna",
+                "polarity": "positive",
+                "from": 37,
+                "to": 53
+            }
+        ]
+    },
+    {
+        "id": "2909",
+        "text": "skip dessert.",
+        "aspects": [
+            {
+                "term": "dessert",
+                "polarity": "negative",
+                "from": 5,
+                "to": 12
+            }
+        ]
+    },
+    {
+        "id": "811",
+        "text": "The place was real empty but that was because this was the first Sunday they ever opened.",
+        "aspects": [
+            {
+                "term": "place",
+                "polarity": "negative",
+                "from": 4,
+                "to": 9
+            }
+        ]
+    },
+    {
+        "id": "1341",
+        "text": "Service was very friendly.",
+        "aspects": [
+            {
+                "term": "Service",
+                "polarity": "positive",
+                "from": 0,
+                "to": 7
+            }
+        ]
+    },
+    {
+        "id": "2116",
+        "text": "then we ordered a dinosaur rolls and white tuna sashimi.",
+        "aspects": [
+            {
+                "term": "dinosaur rolls",
+                "polarity": "neutral",
+                "from": 18,
+                "to": 32
+            },
+            {
+                "term": "white tuna sashimi",
+                "polarity": "neutral",
+                "from": 37,
+                "to": 55
+            }
+        ]
+    },
+    {
+        "id": "426",
+        "text": "Toons has recently been redone, so it's now a very attractive space.",
+        "aspects": [
+            {
+                "term": "space",
+                "polarity": "positive",
+                "from": 62,
+                "to": 67
+            }
+        ]
+    },
+    {
+        "id": "2649",
+        "text": "This is a nice restaurant if you are looking for a good place to host an intimate dinner meeting with business associates.",
+        "aspects": [
+            {
+                "term": "dinner meeting",
+                "polarity": "neutral",
+                "from": 82,
+                "to": 96
+            }
+        ]
+    },
+    {
+        "id": "3318",
+        "text": "I would highly recommand requesting a table by the window.",
+        "aspects": [
+            {
+                "term": "table by the window",
+                "polarity": "positive",
+                "from": 38,
+                "to": 57
+            }
+        ]
+    },
+    {
+        "id": "78",
+        "text": "Over the years the host, Vittorio, and his crew, have always treated me as family--although with all the business this not-so-little gem does, it amazing he's even able to remember a consistent but not-so-frequent visitor.",
+        "aspects": [
+            {
+                "term": "crew",
+                "polarity": "positive",
+                "from": 43,
+                "to": 47
+            },
+            {
+                "term": "host",
+                "polarity": "positive",
+                "from": 19,
+                "to": 23
+            }
+        ]
+    },
+    {
+        "id": "2959",
+        "text": "They also have a back garden open in the summer - cute and French with outdoor seating - what more could you ask for?",
+        "aspects": [
+            {
+                "term": "back garden",
+                "polarity": "positive",
+                "from": 17,
+                "to": 28
+            },
+            {
+                "term": "outdoor seating",
+                "polarity": "positive",
+                "from": 71,
+                "to": 86
+            }
+        ]
+    },
+    {
+        "id": "314",
+        "text": "All I can say is $2 pints during happy hour and the some of the cheapest oysters you'll find in the city, though the quality is some of the best.",
+        "aspects": [
+            {
+                "term": "oysters",
+                "polarity": "positive",
+                "from": 73,
+                "to": 80
+            },
+            {
+                "term": "quality",
+                "polarity": "positive",
+                "from": 117,
+                "to": 124
+            }
+        ]
+    },
+    {
+        "id": "2133",
+        "text": "During our meal, the management came over and checked on us and even bought us a round of drinks.",
+        "aspects": [
+            {
+                "term": "management",
+                "polarity": "positive",
+                "from": 21,
+                "to": 31
+            },
+            {
+                "term": "meal",
+                "polarity": "neutral",
+                "from": 11,
+                "to": 15
+            },
+            {
+                "term": "round of drinks",
+                "polarity": "neutral",
+                "from": 81,
+                "to": 96
+            }
+        ]
+    },
+    {
+        "id": "2309",
+        "text": "There is a downside if you're ordering in -- the delivery guys have MAJOR attitude.",
+        "aspects": [
+            {
+                "term": "delivery guys",
+                "polarity": "negative",
+                "from": 49,
+                "to": 62
+            }
+        ]
+    },
+    {
+        "id": "3345",
+        "text": "not only does make the best pizza in NY , maybe anywhere.",
+        "aspects": [
+            {
+                "term": "pizza",
+                "polarity": "positive",
+                "from": 28,
+                "to": 33
+            }
+        ]
+    },
+    {
+        "id": "2657",
+        "text": "Last memorial day, I tried to make reservations but was told they were closed that weekend (interesting, but...).",
+        "aspects": [
+            {
+                "term": "reservations",
+                "polarity": "negative",
+                "from": 35,
+                "to": 47
+            }
+        ]
+    },
+    {
+        "id": "2770",
+        "text": "First of all, this place is *not* romantic, as claimed by Citysearch's editorial review.",
+        "aspects": [
+            {
+                "term": "place",
+                "polarity": "negative",
+                "from": 19,
+                "to": 24
+            }
+        ]
+    },
+    {
+        "id": "3362",
+        "text": "Kenny the owner is always there and he treats my family like we are part of his family.",
+        "aspects": [
+            {
+                "term": "owner",
+                "polarity": "positive",
+                "from": 10,
+                "to": 15
+            }
+        ]
+    },
+    {
+        "id": "3694",
+        "text": "black white shakes came out good also.",
+        "aspects": [
+            {
+                "term": "black white shakes",
+                "polarity": "positive",
+                "from": 0,
+                "to": 18
+            }
+        ]
+    },
+    {
+        "id": "665",
+        "text": "I would recommend putting your name down and then getting a drink at a local bar first though because of the wait time.",
+        "aspects": [
+            {
+                "term": "drink",
+                "polarity": "neutral",
+                "from": 60,
+                "to": 65
+            },
+            {
+                "term": "bar",
+                "polarity": "neutral",
+                "from": 77,
+                "to": 80
+            },
+            {
+                "term": "wait time",
+                "polarity": "negative",
+                "from": 109,
+                "to": 118
+            }
+        ]
+    },
+    {
+        "id": "2445",
+        "text": "The bill is approximately $25 for 2 at lunch without drinks.",
+        "aspects": [
+            {
+                "term": "bill",
+                "polarity": "neutral",
+                "from": 4,
+                "to": 8
+            },
+            {
+                "term": "lunch",
+                "polarity": "neutral",
+                "from": 39,
+                "to": 44
+            },
+            {
+                "term": "drinks",
+                "polarity": "neutral",
+                "from": 53,
+                "to": 59
+            }
+        ]
+    },
+    {
+        "id": "2768",
+        "text": "Although the tables may be closely situated, the candle-light, food-quality and service overcompensate.",
+        "aspects": [
+            {
+                "term": "candle-light",
+                "polarity": "positive",
+                "from": 49,
+                "to": 61
+            },
+            {
+                "term": "food-quality",
+                "polarity": "positive",
+                "from": 63,
+                "to": 75
+            },
+            {
+                "term": "service",
+                "polarity": "positive",
+                "from": 80,
+                "to": 87
+            },
+            {
+                "term": "tables",
+                "polarity": "negative",
+                "from": 13,
+                "to": 19
+            }
+        ]
+    },
+    {
+        "id": "2550",
+        "text": "Once they ran out of Gnochi and made it for me from scratch!",
+        "aspects": [
+            {
+                "term": "Gnochi",
+                "polarity": "neutral",
+                "from": 21,
+                "to": 27
+            }
+        ]
+    },
+    {
+        "id": "3688",
+        "text": "It is far more popular as a bar than as a restaurant, with only a few tables and the waiter being the bartender, but we greatly enjoyed the unobtrusive atmosphere.",
+        "aspects": [
+            {
+                "term": "bar",
+                "polarity": "positive",
+                "from": 28,
+                "to": 31
+            },
+            {
+                "term": "tables",
+                "polarity": "negative",
+                "from": 70,
+                "to": 76
+            },
+            {
+                "term": "waiter",
+                "polarity": "neutral",
+                "from": 85,
+                "to": 91
+            },
+            {
+                "term": "bartender",
+                "polarity": "neutral",
+                "from": 102,
+                "to": 111
+            },
+            {
+                "term": "atmosphere",
+                "polarity": "positive",
+                "from": 152,
+                "to": 162
+            }
+        ]
+    },
+    {
+        "id": "425",
+        "text": "The price is reasonable although the service is poor.",
+        "aspects": [
+            {
+                "term": "price",
+                "polarity": "positive",
+                "from": 4,
+                "to": 9
+            },
+            {
+                "term": "service",
+                "polarity": "negative",
+                "from": 37,
+                "to": 44
+            }
+        ]
+    },
+    {
+        "id": "2211",
+        "text": "And the Tom Kha soup was pathetic.",
+        "aspects": [
+            {
+                "term": "Tom Kha soup",
+                "polarity": "negative",
+                "from": 8,
+                "to": 20
+            }
+        ]
+    },
+    {
+        "id": "3083",
+        "text": "The wait staff is friendly, and the food has gotten better and better!",
+        "aspects": [
+            {
+                "term": "wait staff",
+                "polarity": "positive",
+                "from": 4,
+                "to": 14
+            },
+            {
+                "term": "food",
+                "polarity": "positive",
+                "from": 36,
+                "to": 40
+            }
+        ]
+    },
+    {
+        "id": "2016",
+        "text": "We began with the cheese fondue (the artisanal blend) and added apples and kielbasa to dip.",
+        "aspects": [
+            {
+                "term": "cheese fondue",
+                "polarity": "neutral",
+                "from": 18,
+                "to": 31
+            },
+            {
+                "term": "kielbasa",
+                "polarity": "neutral",
+                "from": 75,
+                "to": 83
+            },
+            {
+                "term": "apples",
+                "polarity": "neutral",
+                "from": 64,
+                "to": 70
+            }
+        ]
+    },
+    {
+        "id": "984",
+        "text": "i've been back to nha trang literally a hundred times for the beef cubes - they're that good.",
+        "aspects": [
+            {
+                "term": "beef cubes",
+                "polarity": "positive",
+                "from": 62,
+                "to": 72
+            }
+        ]
+    },
+    {
+        "id": "2253",
+        "text": "Try the green curry!!!",
+        "aspects": [
+            {
+                "term": "green curry",
+                "polarity": "positive",
+                "from": 8,
+                "to": 19
+            }
+        ]
+    },
+    {
+        "id": "2041",
+        "text": "The best thing I tasted were the lambchops.",
+        "aspects": [
+            {
+                "term": "lambchops",
+                "polarity": "positive",
+                "from": 33,
+                "to": 42
+            }
+        ]
+    },
+    {
+        "id": "3443",
+        "text": "service was efficient courteous.",
+        "aspects": [
+            {
+                "term": "service",
+                "polarity": "positive",
+                "from": 0,
+                "to": 7
+            }
+        ]
+    },
+    {
+        "id": "637",
+        "text": "Warm, comfortable surroundings, nice appointments (witness the etched glass and brickwork separating the dining rooms).",
+        "aspects": [
+            {
+                "term": "surroundings",
+                "polarity": "positive",
+                "from": 18,
+                "to": 30
+            },
+            {
+                "term": "dining rooms",
+                "polarity": "neutral",
+                "from": 105,
+                "to": 117
+            }
+        ]
+    },
+    {
+        "id": "1457",
+        "text": "My wife and I will usually only order one primi and one secondi and split them, as they tend to offer large portions.",
+        "aspects": [
+            {
+                "term": "primi",
+                "polarity": "positive",
+                "from": 42,
+                "to": 47
+            },
+            {
+                "term": "secondi",
+                "polarity": "positive",
+                "from": 56,
+                "to": 63
+            },
+            {
+                "term": "portions",
+                "polarity": "positive",
+                "from": 108,
+                "to": 116
+            }
+        ]
+    },
+    {
+        "id": "2779",
+        "text": "My host asked for appetizers for the group and the waiter gave us not only what we ordered, but some other items that were not ordered.",
+        "aspects": [
+            {
+                "term": "host",
+                "polarity": "neutral",
+                "from": 3,
+                "to": 7
+            },
+            {
+                "term": "appetizers",
+                "polarity": "neutral",
+                "from": 18,
+                "to": 28
+            },
+            {
+                "term": "waiter",
+                "polarity": "neutral",
+                "from": 51,
+                "to": 57
+            }
+        ]
+    },
+    {
+        "id": "1487",
+        "text": "The sauce on the pizza is sooo good with garlic and fresh tomatoes and they don't skimp.",
+        "aspects": [
+            {
+                "term": "garlic",
+                "polarity": "positive",
+                "from": 41,
+                "to": 47
+            },
+            {
+                "term": "fresh tomatoes",
+                "polarity": "positive",
+                "from": 52,
+                "to": 66
+            },
+            {
+                "term": "sauce on the pizza",
+                "polarity": "positive",
+                "from": 4,
+                "to": 22
+            }
+        ]
+    },
+    {
+        "id": "667",
+        "text": "Prices are in line.",
+        "aspects": [
+            {
+                "term": "Prices",
+                "polarity": "neutral",
+                "from": 0,
+                "to": 6
+            }
+        ]
+    },
+    {
+        "id": "951",
+        "text": "One would think we'd get an apology or complimentary drinks - instead, we got a snobby waiter wouldn't even take our order for 15 minutes and gave us lip when we asked him to do so.",
+        "aspects": [
+            {
+                "term": "waiter",
+                "polarity": "negative",
+                "from": 87,
+                "to": 93
+            },
+            {
+                "term": "drinks",
+                "polarity": "neutral",
+                "from": 53,
+                "to": 59
+            }
+        ]
+    },
+    {
+        "id": "3456",
+        "text": "The staff was knowledgeable and full of personality.",
+        "aspects": [
+            {
+                "term": "staff",
+                "polarity": "positive",
+                "from": 4,
+                "to": 9
+            }
+        ]
+    },
+    {
+        "id": "3650",
+        "text": "When he finally did, he was unable to make a gin and tonic -- couldn't find tonic.",
+        "aspects": [
+            {
+                "term": "gin and tonic",
+                "polarity": "neutral",
+                "from": 45,
+                "to": 58
+            },
+            {
+                "term": "tonic",
+                "polarity": "neutral",
+                "from": 76,
+                "to": 81
+            }
+        ]
+    },
+    {
+        "id": "2278",
+        "text": "The menu choices are similar but the taste lacked more flavor than it looked.",
+        "aspects": [
+            {
+                "term": "taste",
+                "polarity": "negative",
+                "from": 37,
+                "to": 42
+            },
+            {
+                "term": "menu choices",
+                "polarity": "neutral",
+                "from": 4,
+                "to": 16
+            },
+            {
+                "term": "flavor",
+                "polarity": "negative",
+                "from": 55,
+                "to": 61
+            }
+        ]
+    },
+    {
+        "id": "2059",
+        "text": "and yes Dal Bukhara is so dam good and so are all the kababs.",
+        "aspects": [
+            {
+                "term": "kababs",
+                "polarity": "positive",
+                "from": 54,
+                "to": 60
+            },
+            {
+                "term": "Dal Bukhara",
+                "polarity": "positive",
+                "from": 8,
+                "to": 19
+            }
+        ]
+    },
+    {
+        "id": "2933",
+        "text": "When we notified him that he didn't mention the specials, he didn't apologize but let us know that we made a very good decision regardless.",
+        "aspects": [
+            {
+                "term": "specials",
+                "polarity": "neutral",
+                "from": 48,
+                "to": 56
+            }
+        ]
+    },
+    {
+        "id": "2197",
+        "text": "They need a kick out of it but until then the sushi is pretty good and the place is consistent.",
+        "aspects": [
+            {
+                "term": "sushi",
+                "polarity": "positive",
+                "from": 46,
+                "to": 51
+            },
+            {
+                "term": "place",
+                "polarity": "positive",
+                "from": 75,
+                "to": 80
+            }
+        ]
+    },
+    {
+        "id": "1006",
+        "text": "I've been to several places for Dim Sum and this has got to be the WORST.",
+        "aspects": [
+            {
+                "term": "Dim Sum",
+                "polarity": "negative",
+                "from": 32,
+                "to": 39
+            }
+        ]
+    },
+    {
+        "id": "3513",
+        "text": "The service was poor, restaurant poorly lit, staff not very attentive and I would have rather eaten at a Mcdonald's than this joint.",
+        "aspects": [
+            {
+                "term": "service",
+                "polarity": "negative",
+                "from": 4,
+                "to": 11
+            },
+            {
+                "term": "staff",
+                "polarity": "negative",
+                "from": 45,
+                "to": 50
+            }
+        ]
+    },
+    {
+        "id": "2797",
+        "text": "it's the only place you can get yummy authentic japanese comfort food.",
+        "aspects": [
+            {
+                "term": "japanese comfort food",
+                "polarity": "positive",
+                "from": 48,
+                "to": 69
+            }
+        ]
+    },
+    {
+        "id": "588",
+        "text": "The service was excellent, the food was excellent, but the entire experience was very cool.",
+        "aspects": [
+            {
+                "term": "service",
+                "polarity": "positive",
+                "from": 4,
+                "to": 11
+            },
+            {
+                "term": "food",
+                "polarity": "positive",
+                "from": 31,
+                "to": 35
+            }
+        ]
+    },
+    {
+        "id": "1616",
+        "text": "We didn't even see a menu, as our waiter described both the specials and the main dishes.",
+        "aspects": [
+            {
+                "term": "menu",
+                "polarity": "neutral",
+                "from": 21,
+                "to": 25
+            },
+            {
+                "term": "main dishes",
+                "polarity": "neutral",
+                "from": 77,
+                "to": 88
+            },
+            {
+                "term": "waiter",
+                "polarity": "positive",
+                "from": 34,
+                "to": 40
+            },
+            {
+                "term": "specials",
+                "polarity": "neutral",
+                "from": 60,
+                "to": 68
+            }
+        ]
+    },
+    {
+        "id": "1714",
+        "text": "I only tried a simple dish of spinach ravioli in a light oil and garlic sauce, but it actually faired better than most NYC Italian joints I've tried similar dishes at.",
+        "aspects": [
+            {
+                "term": "spinach ravioli in a light oil and garlic sauce",
+                "polarity": "positive",
+                "from": 30,
+                "to": 77
+            },
+            {
+                "term": "dish",
+                "polarity": "positive",
+                "from": 22,
+                "to": 26
+            },
+            {
+                "term": "dishes",
+                "polarity": "neutral",
+                "from": 157,
+                "to": 163
+            }
+        ]
+    },
+    {
+        "id": "2010",
+        "text": "We had a girls' night dinner here for restaurant week.",
+        "aspects": [
+            {
+                "term": "dinner",
+                "polarity": "neutral",
+                "from": 22,
+                "to": 28
+            }
+        ]
+    },
+    {
+        "id": "1355",
+        "text": "Drinks got screwed up, she acted put upon.",
+        "aspects": [
+            {
+                "term": "Drinks",
+                "polarity": "negative",
+                "from": 0,
+                "to": 6
+            }
+        ]
+    },
+    {
+        "id": "2284",
+        "text": "The food is okay and the prices here are mediocre.",
+        "aspects": [
+            {
+                "term": "food",
+                "polarity": "neutral",
+                "from": 4,
+                "to": 8
+            },
+            {
+                "term": "prices",
+                "polarity": "neutral",
+                "from": 25,
+                "to": 31
+            }
+        ]
+    },
+    {
+        "id": "1114",
+        "text": "From the moment you enter till the moment you walk out the friendly and helpful staff was was just Fantastic.",
+        "aspects": [
+            {
+                "term": "staff",
+                "polarity": "positive",
+                "from": 80,
+                "to": 85
+            }
+        ]
+    },
+    {
+        "id": "1338",
+        "text": "Bottom line: B+ for the food, F for the service.",
+        "aspects": [
+            {
+                "term": "food",
+                "polarity": "positive",
+                "from": 24,
+                "to": 28
+            },
+            {
+                "term": "service",
+                "polarity": "negative",
+                "from": 40,
+                "to": 47
+            }
+        ]
+    },
+    {
+        "id": "703",
+        "text": "The svc can be a bit rude at times, esp if you have big group, but overall the restaurant is a must!",
+        "aspects": [
+            {
+                "term": "svc",
+                "polarity": "negative",
+                "from": 4,
+                "to": 7
+            }
+        ]
+    },
+    {
+        "id": "898",
+        "text": "But the thing that my wife and I hated was it was so loud and it felt like 'bar' or 'pub'.",
+        "aspects": [
+            {
+                "term": "bar",
+                "polarity": "negative",
+                "from": 76,
+                "to": 79
+            },
+            {
+                "term": "pub",
+                "polarity": "negative",
+                "from": 85,
+                "to": 88
+            }
+        ]
+    },
+    {
+        "id": "1321",
+        "text": "Its an excellent place to relax and the food is one of the best in the city of New York.",
+        "aspects": [
+            {
+                "term": "place",
+                "polarity": "positive",
+                "from": 17,
+                "to": 22
+            },
+            {
+                "term": "food",
+                "polarity": "positive",
+                "from": 40,
+                "to": 44
+            }
+        ]
+    },
+    {
+        "id": "2576",
+        "text": "By far the best salad I have had in a fast food restaurant.",
+        "aspects": [
+            {
+                "term": "salad",
+                "polarity": "positive",
+                "from": 16,
+                "to": 21
+            },
+            {
+                "term": "fast food",
+                "polarity": "neutral",
+                "from": 38,
+                "to": 47
+            }
+        ]
+    },
+    {
+        "id": "2127",
+        "text": "Terrific menu full of unique rolls and special dishes.",
+        "aspects": [
+            {
+                "term": "menu",
+                "polarity": "positive",
+                "from": 9,
+                "to": 13
+            },
+            {
+                "term": "rolls",
+                "polarity": "positive",
+                "from": 29,
+                "to": 34
+            },
+            {
+                "term": "dishes",
+                "polarity": "positive",
+                "from": 47,
+                "to": 53
+            }
+        ]
+    },
+    {
+        "id": "1015",
+        "text": "A cool place to hang with your friends for a couple of healthy drinks and desserts.",
+        "aspects": [
+            {
+                "term": "place",
+                "polarity": "positive",
+                "from": 7,
+                "to": 12
+            },
+            {
+                "term": "drinks",
+                "polarity": "positive",
+                "from": 63,
+                "to": 69
+            },
+            {
+                "term": "desserts",
+                "polarity": "positive",
+                "from": 74,
+                "to": 82
+            }
+        ]
+    },
+    {
+        "id": "3091",
+        "text": "The puke green walls leave a lot to be desired, but the food is very good.",
+        "aspects": [
+            {
+                "term": "food",
+                "polarity": "positive",
+                "from": 56,
+                "to": 60
+            },
+            {
+                "term": "walls",
+                "polarity": "negative",
+                "from": 15,
+                "to": 20
+            }
+        ]
+    },
+    {
+        "id": "3020",
+        "text": "My goodness, everything from the fish to the rice to the seaweed was absolutely amazing.",
+        "aspects": [
+            {
+                "term": "fish",
+                "polarity": "positive",
+                "from": 33,
+                "to": 37
+            },
+            {
+                "term": "rice",
+                "polarity": "positive",
+                "from": 45,
+                "to": 49
+            },
+            {
+                "term": "seaweed",
+                "polarity": "positive",
+                "from": 57,
+                "to": 64
+            }
+        ]
+    },
+    {
+        "id": "3228",
+        "text": "If you love seafood, you would love this place!",
+        "aspects": [
+            {
+                "term": "seafood",
+                "polarity": "positive",
+                "from": 12,
+                "to": 19
+            },
+            {
+                "term": "place",
+                "polarity": "positive",
+                "from": 41,
+                "to": 46
+            }
+        ]
+    },
+    {
+        "id": "3353",
+        "text": "- the bread at the beginning is super tasty and makes you want more - the pizza is delicious and comes in personal sizes, however be warned that the Peter's Favourite pizza with prosciutto and baby arugula is actually a margarite pizza with cold prosciutto and baby arugula on top, like a salad.",
+        "aspects": [
+            {
+                "term": "bread",
+                "polarity": "positive",
+                "from": 6,
+                "to": 11
+            },
+            {
+                "term": "pizza",
+                "polarity": "positive",
+                "from": 74,
+                "to": 79
+            },
+            {
+                "term": "margarite pizza with cold prosciutto and baby arugula on top",
+                "polarity": "neutral",
+                "from": 220,
+                "to": 280
+            },
+            {
+                "term": "salad",
+                "polarity": "neutral",
+                "from": 289,
+                "to": 294
+            },
+            {
+                "term": "Peter's Favourite pizza with prosciutto and baby arugula",
+                "polarity": "neutral",
+                "from": 149,
+                "to": 205
+            }
+        ]
+    },
+    {
+        "id": "3637",
+        "text": "We parked on the block of Nina's the place looked nice, with people obviously enjoying their pizzas.",
+        "aspects": [
+            {
+                "term": "place",
+                "polarity": "positive",
+                "from": 37,
+                "to": 42
+            },
+            {
+                "term": "pizzas",
+                "polarity": "positive",
+                "from": 93,
+                "to": 99
+            }
+        ]
+    },
+    {
+        "id": "2433",
+        "text": "There is also very limited seating and there can be a substantial wait in getting food at peak times.",
+        "aspects": [
+            {
+                "term": "seating",
+                "polarity": "negative",
+                "from": 27,
+                "to": 34
+            },
+            {
+                "term": "food",
+                "polarity": "neutral",
+                "from": 82,
+                "to": 86
+            },
+            {
+                "term": "wait",
+                "polarity": "negative",
+                "from": 66,
+                "to": 70
+            }
+        ]
+    },
+    {
+        "id": "2461",
+        "text": "IT IS WHAT MODERN CUISINE IS ALL ABOUT.",
+        "aspects": [
+            {
+                "term": "CUISINE",
+                "polarity": "positive",
+                "from": 18,
+                "to": 25
+            }
+        ]
+    },
+    {
+        "id": "1345",
+        "text": "Barbecued codfish was gorgeously moist - as if poached - yet the fabulous texture was let down by curiously bland seasoning - a spice rub might have overwhelmed, however herb mix or other sauce would have done much to enhance.",
+        "aspects": [
+            {
+                "term": "Barbecued codfish",
+                "polarity": "positive",
+                "from": 0,
+                "to": 17
+            },
+            {
+                "term": "seasoning",
+                "polarity": "negative",
+                "from": 114,
+                "to": 123
+            },
+            {
+                "term": "spice rub",
+                "polarity": "negative",
+                "from": 128,
+                "to": 137
+            },
+            {
+                "term": "herb mix",
+                "polarity": "negative",
+                "from": 170,
+                "to": 178
+            },
+            {
+                "term": "sauce",
+                "polarity": "negative",
+                "from": 188,
+                "to": 193
+            }
+        ]
+    },
+    {
+        "id": "1033",
+        "text": "Delivery is fast too.",
+        "aspects": [
+            {
+                "term": "Delivery",
+                "polarity": "positive",
+                "from": 0,
+                "to": 8
+            }
+        ]
+    },
+    {
+        "id": "620",
+        "text": "The have over 100 different beers to offer thier guest so that made my husband very happy and the food was delicious, if I must recommend a dish it must be the pumkin tortelini.",
+        "aspects": [
+            {
+                "term": "beers",
+                "polarity": "positive",
+                "from": 28,
+                "to": 33
+            },
+            {
+                "term": "food",
+                "polarity": "positive",
+                "from": 98,
+                "to": 102
+            },
+            {
+                "term": "pumkin tortelini",
+                "polarity": "positive",
+                "from": 160,
+                "to": 176
+            },
+            {
+                "term": "dish",
+                "polarity": "positive",
+                "from": 140,
+                "to": 144
+            }
+        ]
+    },
+    {
+        "id": "983",
+        "text": "both are very reasonably priced (around $8 for dinner and $5 for lunch), and are delicious and filling.",
+        "aspects": [
+            {
+                "term": "priced",
+                "polarity": "positive",
+                "from": 25,
+                "to": 31
+            },
+            {
+                "term": "dinner",
+                "polarity": "positive",
+                "from": 47,
+                "to": 53
+            },
+            {
+                "term": "lunch",
+                "polarity": "positive",
+                "from": 65,
+                "to": 70
+            }
+        ]
+    },
+    {
+        "id": "2692",
+        "text": "The staff was very attentive, the ambience lovely, and the food superb.",
+        "aspects": [
+            {
+                "term": "staff",
+                "polarity": "positive",
+                "from": 4,
+                "to": 9
+            },
+            {
+                "term": "ambience",
+                "polarity": "positive",
+                "from": 34,
+                "to": 42
+            },
+            {
+                "term": "food",
+                "polarity": "positive",
+                "from": 59,
+                "to": 63
+            }
+        ]
+    },
+    {
+        "id": "2411",
+        "text": "However, their popularity has yet to slow down, and I still find myself drawn to their ambiance and delectable reputation.",
+        "aspects": [
+            {
+                "term": "ambiance",
+                "polarity": "positive",
+                "from": 87,
+                "to": 95
+            }
+        ]
+    },
+    {
+        "id": "2979",
+        "text": "The food was actually aweful.",
+        "aspects": [
+            {
+                "term": "food",
+                "polarity": "negative",
+                "from": 4,
+                "to": 8
+            }
+        ]
+    },
+    {
+        "id": "1730",
+        "text": "Salads are a delicious way to begin the meal.",
+        "aspects": [
+            {
+                "term": "Salads",
+                "polarity": "positive",
+                "from": 0,
+                "to": 6
+            },
+            {
+                "term": "meal",
+                "polarity": "positive",
+                "from": 40,
+                "to": 44
+            }
+        ]
+    },
+    {
+        "id": "2854",
+        "text": "Scalina Fedeli reminded me why service is so integral to fine dining.",
+        "aspects": [
+            {
+                "term": "service",
+                "polarity": "positive",
+                "from": 31,
+                "to": 38
+            },
+            {
+                "term": "dining",
+                "polarity": "positive",
+                "from": 62,
+                "to": 68
+            }
+        ]
+    },
+    {
+        "id": "3260",
+        "text": "May, the owner always has a smile on her and will warmly greet you.",
+        "aspects": [
+            {
+                "term": "owner",
+                "polarity": "positive",
+                "from": 9,
+                "to": 14
+            }
+        ]
+    },
+    {
+        "id": "2033",
+        "text": "If you love wine and cheese and delicious french fare, you'll love Artisanal!",
+        "aspects": [
+            {
+                "term": "wine",
+                "polarity": "positive",
+                "from": 12,
+                "to": 16
+            },
+            {
+                "term": "french fare",
+                "polarity": "positive",
+                "from": 42,
+                "to": 53
+            },
+            {
+                "term": "cheese",
+                "polarity": "positive",
+                "from": 21,
+                "to": 27
+            }
+        ]
+    },
+    {
+        "id": "1747",
+        "text": "Wait staff is blantently unappreciative of your business but its the best pie on the UWS!",
+        "aspects": [
+            {
+                "term": "Wait staff",
+                "polarity": "negative",
+                "from": 0,
+                "to": 10
+            },
+            {
+                "term": "pie",
+                "polarity": "positive",
+                "from": 74,
+                "to": 77
+            }
+        ]
+    },
+    {
+        "id": "2297",
+        "text": "By far, the best pizza in Manhattan.",
+        "aspects": [
+            {
+                "term": "pizza",
+                "polarity": "positive",
+                "from": 17,
+                "to": 22
+            }
+        ]
+    },
+    {
+        "id": "1623",
+        "text": "The wine list is excellent.",
+        "aspects": [
+            {
+                "term": "wine list",
+                "polarity": "positive",
+                "from": 4,
+                "to": 13
+            }
+        ]
+    },
+    {
+        "id": "1240",
+        "text": "Apparently, the good cook works then.",
+        "aspects": [
+            {
+                "term": "cook",
+                "polarity": "positive",
+                "from": 21,
+                "to": 25
+            }
+        ]
+    },
+    {
+        "id": "2607",
+        "text": "The sangria was pretty tasty and good on a hot muggy day.",
+        "aspects": [
+            {
+                "term": "sangria",
+                "polarity": "positive",
+                "from": 4,
+                "to": 11
+            }
+        ]
+    },
+    {
+        "id": "2967",
+        "text": "Good French restaurant in an area devoid of decent restaurants unless you're into eating 4 pound pastrami sandwiches at Katz' Deli, or Mexican food which is supplied by capable restaurants.",
+        "aspects": [
+            {
+                "term": "pastrami sandwiches",
+                "polarity": "neutral",
+                "from": 97,
+                "to": 116
+            },
+            {
+                "term": "Mexican food",
+                "polarity": "neutral",
+                "from": 135,
+                "to": 147
+            }
+        ]
+    },
+    {
+        "id": "2455",
+        "text": "The staff is very kind and well trained, they're fast, they are always prompt to jump behind the bar and fix drinks, they know details of every item in the menu and make excelent recomendations.",
+        "aspects": [
+            {
+                "term": "staff",
+                "polarity": "positive",
+                "from": 4,
+                "to": 9
+            },
+            {
+                "term": "bar",
+                "polarity": "neutral",
+                "from": 97,
+                "to": 100
+            },
+            {
+                "term": "drinks",
+                "polarity": "neutral",
+                "from": 109,
+                "to": 115
+            },
+            {
+                "term": "menu",
+                "polarity": "neutral",
+                "from": 156,
+                "to": 160
+            }
+        ]
+    },
+    {
+        "id": "973",
+        "text": "Ambiance and music funky, which I enjoy.",
+        "aspects": [
+            {
+                "term": "Ambiance",
+                "polarity": "positive",
+                "from": 0,
+                "to": 8
+            },
+            {
+                "term": "music",
+                "polarity": "positive",
+                "from": 13,
+                "to": 18
+            }
+        ]
+    },
+    {
+        "id": "2833",
+        "text": "I can't wait for summer, when they serve outside on their gigantic patio.",
+        "aspects": [
+            {
+                "term": "patio",
+                "polarity": "positive",
+                "from": 67,
+                "to": 72
+            }
+        ]
+    },
+    {
+        "id": "2037",
+        "text": "This place has good potential, but needs a significant amount of work before we can justify spending that much money on indian food you can get everywhere else.",
+        "aspects": [
+            {
+                "term": "money",
+                "polarity": "negative",
+                "from": 111,
+                "to": 116
+            },
+            {
+                "term": "indian food",
+                "polarity": "neutral",
+                "from": 120,
+                "to": 131
+            }
+        ]
+    },
+    {
+        "id": "3202",
+        "text": "We are very particular about sushi and were both please with every choice which included: ceviche mix (special), crab dumplings, assorted sashimi, sushi and rolls, two types of sake, and the banana tempura.",
+        "aspects": [
+            {
+                "term": "sushi",
+                "polarity": "positive",
+                "from": 29,
+                "to": 34
+            },
+            {
+                "term": "ceviche mix (special)",
+                "polarity": "positive",
+                "from": 90,
+                "to": 111
+            },
+            {
+                "term": "crab dumplings",
+                "polarity": "positive",
+                "from": 113,
+                "to": 127
+            },
+            {
+                "term": "assorted sashimi",
+                "polarity": "positive",
+                "from": 129,
+                "to": 145
+            },
+            {
+                "term": "sushi",
+                "polarity": "positive",
+                "from": 147,
+                "to": 152
+            },
+            {
+                "term": "rolls",
+                "polarity": "positive",
+                "from": 157,
+                "to": 162
+            },
+            {
+                "term": "sake",
+                "polarity": "positive",
+                "from": 177,
+                "to": 181
+            },
+            {
+                "term": "banana tempura",
+                "polarity": "positive",
+                "from": 191,
+                "to": 205
+            }
+        ]
+    },
+    {
+        "id": "1104",
+        "text": "I had their eggs benedict for brunch, which were the worst in my entire life, I tried removing the hollondaise sauce completely that was how failed it was.",
+        "aspects": [
+            {
+                "term": "eggs benedict",
+                "polarity": "negative",
+                "from": 12,
+                "to": 25
+            },
+            {
+                "term": "hollondaise sauce",
+                "polarity": "negative",
+                "from": 99,
+                "to": 116
+            },
+            {
+                "term": "brunch",
+                "polarity": "neutral",
+                "from": 30,
+                "to": 36
+            }
+        ]
+    },
+    {
+        "id": "2622",
+        "text": "Great food, great prices, great service.",
+        "aspects": [
+            {
+                "term": "food",
+                "polarity": "positive",
+                "from": 6,
+                "to": 10
+            },
+            {
+                "term": "prices",
+                "polarity": "positive",
+                "from": 18,
+                "to": 24
+            },
+            {
+                "term": "service",
+                "polarity": "positive",
+                "from": 32,
+                "to": 39
+            }
+        ]
+    },
+    {
+        "id": "729",
+        "text": "The atmosphere isn't the greatest , but I suppose that's how they keep the prices down .",
+        "aspects": [
+            {
+                "term": "atmosphere",
+                "polarity": "neutral",
+                "from": 4,
+                "to": 14
+            },
+            {
+                "term": "prices",
+                "polarity": "positive",
+                "from": 75,
+                "to": 81
+            }
+        ]
+    },
+    {
+        "id": "2007",
+        "text": "The flavors robust and subtle.",
+        "aspects": [
+            {
+                "term": "flavors",
+                "polarity": "positive",
+                "from": 4,
+                "to": 11
+            }
+        ]
+    },
+    {
+        "id": "2862",
+        "text": "Besides having the table we had been promised given to other restaurant patrons twice before we were actually seated, we were served dishes we hadn't ordered three times, received one of our orders 20 minutes after the rest of the table had been served (and that order was undercooked), and charged $45 more than we should have been on our bill.",
+        "aspects": [
+            {
+                "term": "table",
+                "polarity": "negative",
+                "from": 19,
+                "to": 24
+            },
+            {
+                "term": "served",
+                "polarity": "negative",
+                "from": 126,
+                "to": 132
+            },
+            {
+                "term": "dishes",
+                "polarity": "negative",
+                "from": 133,
+                "to": 139
+            },
+            {
+                "term": "table",
+                "polarity": "negative",
+                "from": 231,
+                "to": 236
+            },
+            {
+                "term": "served",
+                "polarity": "negative",
+                "from": 246,
+                "to": 252
+            },
+            {
+                "term": "bill",
+                "polarity": "negative",
+                "from": 340,
+                "to": 344
+            }
+        ]
+    },
+    {
+        "id": "3273",
+        "text": "Not too crazy about their sake martini.",
+        "aspects": [
+            {
+                "term": "sake martini",
+                "polarity": "negative",
+                "from": 26,
+                "to": 38
+            }
+        ]
+    },
+    {
+        "id": "3120",
+        "text": "The food is good, I can't lie.",
+        "aspects": [
+            {
+                "term": "food",
+                "polarity": "positive",
+                "from": 4,
+                "to": 8
+            }
+        ]
+    },
+    {
+        "id": "789",
+        "text": "The menu is nothing like the one on the website.",
+        "aspects": [
+            {
+                "term": "menu",
+                "polarity": "negative",
+                "from": 4,
+                "to": 8
+            }
+        ]
+    },
+    {
+        "id": "1539",
+        "text": "We also ordered two hot dogs thinking they would be pretty good since there is a whole section on the menu devoted to them.",
+        "aspects": [
+            {
+                "term": "hot dogs",
+                "polarity": "neutral",
+                "from": 20,
+                "to": 28
+            },
+            {
+                "term": "menu",
+                "polarity": "neutral",
+                "from": 102,
+                "to": 106
+            }
+        ]
+    },
+    {
+        "id": "3243",
+        "text": "Hopefully next time, I will save room for dessert.",
+        "aspects": [
+            {
+                "term": "dessert",
+                "polarity": "neutral",
+                "from": 42,
+                "to": 49
+            }
+        ]
+    },
+    {
+        "id": "2349",
+        "text": "I ate clams oreganta and spectacular salad with perfectly marinated cucumbers and tomatoes with lots of shrimp and basil.",
+        "aspects": [
+            {
+                "term": "clams oreganta",
+                "polarity": "positive",
+                "from": 6,
+                "to": 20
+            },
+            {
+                "term": "salad with perfectly marinated cucumbers and tomatoes with lots of shrimp and basil",
+                "polarity": "positive",
+                "from": 37,
+                "to": 120
+            }
+        ]
+    },
+    {
+        "id": "368",
+        "text": "The table next to us asked if he crushed the grapes himself when their long overdue bottle of wine finally arrived.",
+        "aspects": [
+            {
+                "term": "bottle of wine",
+                "polarity": "neutral",
+                "from": 84,
+                "to": 98
+            },
+            {
+                "term": "grapes",
+                "polarity": "neutral",
+                "from": 45,
+                "to": 51
+            }
+        ]
+    },
+    {
+        "id": "3606",
+        "text": "The pizza was really good.",
+        "aspects": [
+            {
+                "term": "pizza",
+                "polarity": "positive",
+                "from": 4,
+                "to": 9
+            }
+        ]
+    },
+    {
+        "id": "128",
+        "text": "If you want some roast duck, pork or chicken on rice with ginger, try them out!",
+        "aspects": [
+            {
+                "term": "roast duck",
+                "polarity": "positive",
+                "from": 17,
+                "to": 27
+            },
+            {
+                "term": "pork",
+                "polarity": "positive",
+                "from": 29,
+                "to": 33
+            },
+            {
+                "term": "chicken on rice with ginger",
+                "polarity": "positive",
+                "from": 37,
+                "to": 64
+            }
+        ]
+    },
+    {
+        "id": "705",
+        "text": "Just because it's cheap does NOT mean the portions are small or the food is nasty, IT IS GREAT!",
+        "aspects": [
+            {
+                "term": "portions",
+                "polarity": "positive",
+                "from": 42,
+                "to": 50
+            },
+            {
+                "term": "food",
+                "polarity": "positive",
+                "from": 68,
+                "to": 72
+            }
+        ]
+    },
+    {
+        "id": "2121",
+        "text": "Indoor was very cozy and cute.",
+        "aspects": [
+            {
+                "term": "Indoor",
+                "polarity": "positive",
+                "from": 0,
+                "to": 6
+            }
+        ]
+    },
+    {
+        "id": "1935",
+        "text": "Shockingly easy to throw a group dinner here: simple contract, deposit only to hold the date the entire 2nd fl mezz for our grp of 20.",
+        "aspects": [
+            {
+                "term": "group dinner",
+                "polarity": "neutral",
+                "from": 27,
+                "to": 39
+            }
+        ]
+    },
+    {
+        "id": "2251",
+        "text": "I was very impressed by this low-key upper eastsider and their authentically thai cuisine!!!",
+        "aspects": [
+            {
+                "term": "thai cuisine",
+                "polarity": "positive",
+                "from": 77,
+                "to": 89
+            }
+        ]
+    },
+    {
+        "id": "3155",
+        "text": "They are often crowded on the weekends but they are efficient and accurate with their service.",
+        "aspects": [
+            {
+                "term": "service",
+                "polarity": "positive",
+                "from": 86,
+                "to": 93
+            },
+            {
+                "term": "crowded",
+                "polarity": "negative",
+                "from": 15,
+                "to": 22
+            }
+        ]
+    },
+    {
+        "id": "2146",
+        "text": "The staff makes you feel at home, the food is great and the atmosphere is WONDERFUL!",
+        "aspects": [
+            {
+                "term": "staff",
+                "polarity": "positive",
+                "from": 4,
+                "to": 9
+            },
+            {
+                "term": "food",
+                "polarity": "positive",
+                "from": 38,
+                "to": 42
+            },
+            {
+                "term": "atmosphere",
+                "polarity": "positive",
+                "from": 60,
+                "to": 70
+            }
+        ]
+    },
+    {
+        "id": "2737",
+        "text": "The service is excellent, the decor is great, and the food is delicious and comes in large portions.",
+        "aspects": [
+            {
+                "term": "service",
+                "polarity": "positive",
+                "from": 4,
+                "to": 11
+            },
+            {
+                "term": "decor",
+                "polarity": "positive",
+                "from": 30,
+                "to": 35
+            },
+            {
+                "term": "food",
+                "polarity": "positive",
+                "from": 54,
+                "to": 58
+            },
+            {
+                "term": "portions",
+                "polarity": "positive",
+                "from": 91,
+                "to": 99
+            }
+        ]
+    },
+    {
+        "id": "2804",
+        "text": "Deep Fried Skewers are good and still rare to find in NYC.",
+        "aspects": [
+            {
+                "term": "Deep Fried Skewers",
+                "polarity": "positive",
+                "from": 0,
+                "to": 18
+            }
+        ]
+    },
+    {
+        "id": "1535",
+        "text": "They might be all business at the counter when you give your order, but their food says I love you.",
+        "aspects": [
+            {
+                "term": "food",
+                "polarity": "positive",
+                "from": 78,
+                "to": 82
+            },
+            {
+                "term": "counter",
+                "polarity": "negative",
+                "from": 34,
+                "to": 41
+            }
+        ]
+    },
+    {
+        "id": "1130",
+        "text": "If you'd like to have a nice light meal with an asian accent, Long Tan is a good place on the slope.",
+        "aspects": [
+            {
+                "term": "meal",
+                "polarity": "positive",
+                "from": 35,
+                "to": 39
+            }
+        ]
+    },
+    {
+        "id": "1313",
+        "text": "I ate here a week ago and found most dishes average at best and too expensive.",
+        "aspects": [
+            {
+                "term": "dishes",
+                "polarity": "negative",
+                "from": 37,
+                "to": 43
+            }
+        ]
+    },
+    {
+        "id": "444",
+        "text": "Veal Parmigana - Better than Patsy's!",
+        "aspects": [
+            {
+                "term": "Veal Parmigana",
+                "polarity": "positive",
+                "from": 0,
+                "to": 14
+            }
+        ]
+    },
+    {
+        "id": "1886",
+        "text": "The service was ok.",
+        "aspects": [
+            {
+                "term": "service",
+                "polarity": "neutral",
+                "from": 4,
+                "to": 11
+            }
+        ]
+    },
+    {
+        "id": "347",
+        "text": "Also, don't plan on asking for your favorite roll, if it's not on the menu, you can't have it.",
+        "aspects": [
+            {
+                "term": "roll",
+                "polarity": "negative",
+                "from": 45,
+                "to": 49
+            },
+            {
+                "term": "menu",
+                "polarity": "negative",
+                "from": 70,
+                "to": 74
+            }
+        ]
+    },
+    {
+        "id": "2896",
+        "text": "When going out for a nice dinner, I like a nice ambiance as well as very good food.",
+        "aspects": [
+            {
+                "term": "dinner",
+                "polarity": "positive",
+                "from": 26,
+                "to": 32
+            },
+            {
+                "term": "ambiance",
+                "polarity": "positive",
+                "from": 48,
+                "to": 56
+            },
+            {
+                "term": "food",
+                "polarity": "positive",
+                "from": 78,
+                "to": 82
+            }
+        ]
+    },
+    {
+        "id": "912",
+        "text": "Wine list selection is good and wine-by-the-glass was generously filled to the top.",
+        "aspects": [
+            {
+                "term": "Wine list selection",
+                "polarity": "positive",
+                "from": 0,
+                "to": 19
+            },
+            {
+                "term": "wine-by-the-glass",
+                "polarity": "positive",
+                "from": 32,
+                "to": 49
+            }
+        ]
+    },
+    {
+        "id": "1328",
+        "text": "Also, the hostess called me today to thank us for coming and mentioned how she hoped that my girlfriend enjoyed her birthday - unexpected, but a truly above and beyond thing to do...",
+        "aspects": [
+            {
+                "term": "hostess",
+                "polarity": "positive",
+                "from": 10,
+                "to": 17
+            }
+        ]
+    },
+    {
+        "id": "2715",
+        "text": "The steak is good, the fish is good and the sushi was surprisingly great.",
+        "aspects": [
+            {
+                "term": "steak",
+                "polarity": "positive",
+                "from": 4,
+                "to": 9
+            },
+            {
+                "term": "fish",
+                "polarity": "positive",
+                "from": 23,
+                "to": 27
+            },
+            {
+                "term": "sushi",
+                "polarity": "positive",
+                "from": 44,
+                "to": 49
+            }
+        ]
+    },
+    {
+        "id": "1609",
+        "text": "Service was quick.",
+        "aspects": [
+            {
+                "term": "Service",
+                "polarity": "positive",
+                "from": 0,
+                "to": 7
+            }
+        ]
+    },
+    {
+        "id": "2747",
+        "text": "Their tuna tartar appetizer is to die for.",
+        "aspects": [
+            {
+                "term": "tuna tartar appetizer",
+                "polarity": "positive",
+                "from": 6,
+                "to": 27
+            }
+        ]
+    },
+    {
+        "id": "3003",
+        "text": "The fish is fresh and each piece is sliced to perfection and seasoned by the sushi chef (usually with a little fresh wasabi and soy sauce but also sometimes with some sea salt).",
+        "aspects": [
+            {
+                "term": "fish",
+                "polarity": "positive",
+                "from": 4,
+                "to": 8
+            },
+            {
+                "term": "sushi chef",
+                "polarity": "positive",
+                "from": 77,
+                "to": 87
+            },
+            {
+                "term": "wasabi",
+                "polarity": "positive",
+                "from": 117,
+                "to": 123
+            },
+            {
+                "term": "soy sauce",
+                "polarity": "positive",
+                "from": 128,
+                "to": 137
+            },
+            {
+                "term": "sea salt",
+                "polarity": "positive",
+                "from": 167,
+                "to": 175
+            }
+        ]
+    },
+    {
+        "id": "2539",
+        "text": "The bar has various selections and the mixed drink special is a catcher! 2 for 1's.",
+        "aspects": [
+            {
+                "term": "bar",
+                "polarity": "positive",
+                "from": 4,
+                "to": 7
+            },
+            {
+                "term": "mixed drink special",
+                "polarity": "positive",
+                "from": 39,
+                "to": 58
+            }
+        ]
+    },
+    {
+        "id": "1211",
+        "text": "While they keep the capex to a minimum, they do put some cash into the bagels, because they among the best in the city.",
+        "aspects": [
+            {
+                "term": "capex",
+                "polarity": "positive",
+                "from": 20,
+                "to": 25
+            },
+            {
+                "term": "bagels",
+                "polarity": "neutral",
+                "from": 71,
+                "to": 77
+            }
+        ]
+    },
+    {
+        "id": "966",
+        "text": "The prices cannot be beat for the quality, quantity, freshness and taste.",
+        "aspects": [
+            {
+                "term": "prices",
+                "polarity": "positive",
+                "from": 4,
+                "to": 10
+            },
+            {
+                "term": "quality",
+                "polarity": "positive",
+                "from": 34,
+                "to": 41
+            },
+            {
+                "term": "quantity",
+                "polarity": "positive",
+                "from": 43,
+                "to": 51
+            },
+            {
+                "term": "freshness",
+                "polarity": "positive",
+                "from": 53,
+                "to": 62
+            },
+            {
+                "term": "taste",
+                "polarity": "positive",
+                "from": 67,
+                "to": 72
+            }
+        ]
+    },
+    {
+        "id": "179",
+        "text": "Service was prompt, friendly and great.",
+        "aspects": [
+            {
+                "term": "Service",
+                "polarity": "positive",
+                "from": 0,
+                "to": 7
+            }
+        ]
+    },
+    {
+        "id": "1607",
+        "text": "The service is a bit slow, but harkens back to my years growing up in Napoli, Italy where things are not rushed and when you sit down for dinner the table is yours all night.",
+        "aspects": [
+            {
+                "term": "service",
+                "polarity": "negative",
+                "from": 4,
+                "to": 11
+            },
+            {
+                "term": "dinner",
+                "polarity": "neutral",
+                "from": 138,
+                "to": 144
+            },
+            {
+                "term": "table",
+                "polarity": "positive",
+                "from": 149,
+                "to": 154
+            }
+        ]
+    },
+    {
+        "id": "915",
+        "text": "The buffet had a nice selection.",
+        "aspects": [
+            {
+                "term": "buffet",
+                "polarity": "positive",
+                "from": 4,
+                "to": 10
+            },
+            {
+                "term": "selection",
+                "polarity": "positive",
+                "from": 22,
+                "to": 31
+            }
+        ]
+    },
+    {
+        "id": "673",
+        "text": "At the end you're left with a mild broth with noodles that you can slurp out of a cup.",
+        "aspects": [
+            {
+                "term": "broth with noodles",
+                "polarity": "positive",
+                "from": 35,
+                "to": 53
+            }
+        ]
+    },
+    {
+        "id": "271",
+        "text": "These innovators of french indian fusion do a great job of making dishes as interesting as possible while still being accessible.",
+        "aspects": [
+            {
+                "term": "french indian fusion",
+                "polarity": "positive",
+                "from": 20,
+                "to": 40
+            },
+            {
+                "term": "dishes",
+                "polarity": "positive",
+                "from": 66,
+                "to": 72
+            }
+        ]
+    },
+    {
+        "id": "3698",
+        "text": "The menu has lots of options: I hope to go back to try those potato pancakes.",
+        "aspects": [
+            {
+                "term": "menu",
+                "polarity": "positive",
+                "from": 4,
+                "to": 8
+            },
+            {
+                "term": "potato pancakes",
+                "polarity": "positive",
+                "from": 61,
+                "to": 76
+            }
+        ]
+    },
+    {
+        "id": "3335",
+        "text": "the food was undercooked-the sauce watery, and the vegetables raw.",
+        "aspects": [
+            {
+                "term": "food",
+                "polarity": "negative",
+                "from": 4,
+                "to": 8
+            },
+            {
+                "term": "vegetables",
+                "polarity": "negative",
+                "from": 51,
+                "to": 61
+            },
+            {
+                "term": "sauce",
+                "polarity": "negative",
+                "from": 29,
+                "to": 34
+            }
+        ]
+    },
+    {
+        "id": "1874",
+        "text": "The entree was bland and small, dessert was not inspired.",
+        "aspects": [
+            {
+                "term": "entree",
+                "polarity": "negative",
+                "from": 4,
+                "to": 10
+            },
+            {
+                "term": "dessert",
+                "polarity": "negative",
+                "from": 32,
+                "to": 39
+            }
+        ]
+    },
+    {
+        "id": "2435",
+        "text": "I really recommend the very simple Unda (Egg) rolls.",
+        "aspects": [
+            {
+                "term": "Unda (Egg) rolls",
+                "polarity": "positive",
+                "from": 35,
+                "to": 51
+            }
+        ]
+    }
+]
