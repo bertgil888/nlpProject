@@ -1,0 +1,7149 @@
+[
+    {
+        "id": "32897564#894393#2",
+        "text": "The bread is top notch as well.",
+        "gold_terms": [
+            "bread"
+        ],
+        "extracted_terms": [
+            "bread",
+            "notch"
+        ]
+    },
+    {
+        "id": "33070600#670328#0",
+        "text": "I have to say they have one of the fastest delivery times in the city.",
+        "gold_terms": [
+            "delivery times"
+        ],
+        "extracted_terms": [
+            "delivery",
+            "city"
+        ]
+    },
+    {
+        "id": "33070600#670328#2",
+        "text": "Food is always fresh and hot- ready to eat!",
+        "gold_terms": [
+            "Food"
+        ],
+        "extracted_terms": [
+            "Food"
+        ]
+    },
+    {
+        "id": "36244464#949326#5",
+        "text": "Did I mention that the coffee is OUTSTANDING?",
+        "gold_terms": [
+            "coffee"
+        ],
+        "extracted_terms": [
+            "coffee"
+        ]
+    },
+    {
+        "id": "32894246#870052#0",
+        "text": "Certainly not the best sushi in New York, however, it is always fresh, and the place is very clean, sterile.",
+        "gold_terms": [
+            "place"
+        ],
+        "extracted_terms": [
+            "sushi",
+            "New York",
+            "place"
+        ]
+    },
+    {
+        "id": "32894246#870052#1",
+        "text": "I trust the people at Go Sushi, it never disappoints.",
+        "gold_terms": [
+            "people"
+        ],
+        "extracted_terms": []
+    },
+    {
+        "id": "32894246#870052#2",
+        "text": "Straight-forward, no surprises, very decent Japanese food.",
+        "gold_terms": [
+            "Japanese food"
+        ],
+        "extracted_terms": [
+            "food"
+        ]
+    },
+    {
+        "id": "35390182#756337#4",
+        "text": "BEST spicy tuna roll, great asian salad.",
+        "gold_terms": [
+            "asian salad",
+            "spicy tuna roll"
+        ],
+        "extracted_terms": [
+            "salad"
+        ]
+    },
+    {
+        "id": "35390182#756337#5",
+        "text": "Try the rose roll (not on menu).",
+        "gold_terms": [
+            "rose roll",
+            "menu"
+        ],
+        "extracted_terms": [
+            "rose roll"
+        ]
+    },
+    {
+        "id": "11447227#436718#3",
+        "text": "I love the drinks, esp lychee martini, and the food is also VERY good.",
+        "gold_terms": [
+            "drinks",
+            "lychee martini",
+            "food"
+        ],
+        "extracted_terms": [
+            "drinks",
+            "food"
+        ]
+    },
+    {
+        "id": "33071731#1007204#3",
+        "text": "In fact, this was not a Nicoise salad and was barely eatable.",
+        "gold_terms": [
+            "Nicoise salad"
+        ],
+        "extracted_terms": [
+            "Nicoise salad"
+        ]
+    },
+    {
+        "id": "33085939#758010#0",
+        "text": "While there's a decent menu, it shouldn't take ten minutes to get your drinks and 45 for a dessert pizza.",
+        "gold_terms": [
+            "menu",
+            "drinks",
+            "dessert pizza"
+        ],
+        "extracted_terms": [
+            "menu",
+            "drinks"
+        ]
+    },
+    {
+        "id": "11313431#524365#3",
+        "text": "Once we sailed, the top-notch food and live entertainment sold us on a unforgettable evening.",
+        "gold_terms": [
+            "food",
+            "live entertainment"
+        ],
+        "extracted_terms": [
+            "notch food",
+            "entertainment"
+        ]
+    },
+    {
+        "id": "11359717#1138929#1",
+        "text": "Our waiter was horrible; so rude and disinterested.",
+        "gold_terms": [
+            "waiter"
+        ],
+        "extracted_terms": [
+            "waiter"
+        ]
+    },
+    {
+        "id": "11359717#1138929#3",
+        "text": "The sangria's - watered down.",
+        "gold_terms": [
+            "sangria"
+        ],
+        "extracted_terms": []
+    },
+    {
+        "id": "11359717#1138929#4",
+        "text": "menu - uneventful, small.",
+        "gold_terms": [
+            "menu"
+        ],
+        "extracted_terms": []
+    },
+    {
+        "id": "11313439#692431#0",
+        "text": "Anytime and everytime I find myself in the neighborhood I will go to Sushi Rose for fresh sushi and great portions all at a reasonable price.",
+        "gold_terms": [
+            "sushi",
+            "portions",
+            "price"
+        ],
+        "extracted_terms": [
+            "sushi",
+            "portions",
+            "price"
+        ]
+    },
+    {
+        "id": "11351513#832512#0",
+        "text": "Great food but the service was dreadful!",
+        "gold_terms": [
+            "food",
+            "service"
+        ],
+        "extracted_terms": [
+            "food",
+            "service"
+        ]
+    },
+    {
+        "id": "35390148#588852#2",
+        "text": "The portions of the food that came out were mediocre.",
+        "gold_terms": [
+            "portions of the food"
+        ],
+        "extracted_terms": [
+            "portions",
+            "food"
+        ]
+    },
+    {
+        "id": "11351513#832512#1",
+        "text": "the two waitress's looked like they had been sucking on lemons.",
+        "gold_terms": [
+            "waitress's"
+        ],
+        "extracted_terms": [
+            "waitress"
+        ]
+    },
+    {
+        "id": "11313431#524365#2",
+        "text": "From the beginning, we were met by friendly staff memebers, and the convienent parking at Chelsea Piers made it easy for us to get to the boat.",
+        "gold_terms": [
+            "staff memebers",
+            "parking"
+        ],
+        "extracted_terms": [
+            "staff memebers",
+            "convienent parking",
+            "Chelsea Piers"
+        ]
+    },
+    {
+        "id": "35196520#758440#4",
+        "text": "We enjoyed ourselves thoroughly and will be going back for the desserts ....",
+        "gold_terms": [
+            "desserts"
+        ],
+        "extracted_terms": []
+    },
+    {
+        "id": "35196527#481646#2",
+        "text": "Desserts are almost incredible: my personal favorite is their Tart of the Day.",
+        "gold_terms": [
+            "Desserts",
+            "Tart of the Day"
+        ],
+        "extracted_terms": [
+            "Desserts",
+            "favorite",
+            "Tart"
+        ]
+    },
+    {
+        "id": "35668126#536759#2",
+        "text": "The food was extremely tasty, creatively presented and the wine excellent.",
+        "gold_terms": [
+            "food",
+            "wine"
+        ],
+        "extracted_terms": [
+            "food"
+        ]
+    },
+    {
+        "id": "33070286#1133164#6",
+        "text": "THE LASAGNA WAS PROBABLY THE BEST I HAVE TASTED.",
+        "gold_terms": [
+            "LASAGNA"
+        ],
+        "extracted_terms": [
+            "LASAGNA",
+            "PROBABLY",
+            "BEST"
+        ]
+    },
+    {
+        "id": "32894336#662479#0",
+        "text": "Harumi Sushi has the freshest and most delicious array of sushi in NYC.",
+        "gold_terms": [
+            "array of sushi"
+        ],
+        "extracted_terms": [
+            "Harumi Sushi",
+            "array",
+            "sushi",
+            "NYC"
+        ]
+    },
+    {
+        "id": "32894336#662479#1",
+        "text": "I highly recommend it for not just its superb cuisine, but also for its friendly owners and staff.",
+        "gold_terms": [
+            "cuisine",
+            "owners",
+            "staff"
+        ],
+        "extracted_terms": [
+            "owners"
+        ]
+    },
+    {
+        "id": "32892130#435512#0",
+        "text": "If you're craving some serious indian food and desire a cozy ambiance, this is quite and exquisite choice.",
+        "gold_terms": [
+            "indian food",
+            "ambiance"
+        ],
+        "extracted_terms": [
+            "food",
+            "ambiance",
+            "choice"
+        ]
+    },
+    {
+        "id": "32892130#435512#4",
+        "text": "I definitely enjoyed the food as well.",
+        "gold_terms": [
+            "food"
+        ],
+        "extracted_terms": [
+            "food"
+        ]
+    },
+    {
+        "id": "11432316#715219#2",
+        "text": "It was pleasantly uncrowded, the service was delightful, the garden adorable, the food (from appetizers to entrees) was delectable.",
+        "gold_terms": [
+            "service",
+            "garden",
+            "food",
+            "appetizers",
+            "entrees"
+        ],
+        "extracted_terms": [
+            "service",
+            "garden adorable",
+            "appetizers"
+        ]
+    },
+    {
+        "id": "11351354#412616#0",
+        "text": "The food is surprisingly good, and the decor is nice.",
+        "gold_terms": [
+            "food",
+            "decor"
+        ],
+        "extracted_terms": [
+            "food",
+            "decor"
+        ]
+    },
+    {
+        "id": "35714274#1076679#0",
+        "text": "How pretentious and inappropriate for MJ Grill to claim that it provides power lunch and dinners!",
+        "gold_terms": [
+            "lunch",
+            "dinners"
+        ],
+        "extracted_terms": [
+            "MJ Grill",
+            "power lunch"
+        ]
+    },
+    {
+        "id": "35714274#1076679#5",
+        "text": "Two wasted steaks -- what a crime!",
+        "gold_terms": [
+            "steaks"
+        ],
+        "extracted_terms": [
+            "steaks"
+        ]
+    },
+    {
+        "id": "35720486#684689#4",
+        "text": "The staff should be a bit more friendly.",
+        "gold_terms": [
+            "staff"
+        ],
+        "extracted_terms": [
+            "staff"
+        ]
+    },
+    {
+        "id": "33064346#1483297#0",
+        "text": "I think the meatball parm is good.",
+        "gold_terms": [
+            "meatball parm"
+        ],
+        "extracted_terms": [
+            "meatball parm"
+        ]
+    },
+    {
+        "id": "11417054#1062693#2",
+        "text": "If you want good tasting, well seasoned latin food eat at Cabana and you can't go wrong.",
+        "gold_terms": [
+            "latin food"
+        ],
+        "extracted_terms": [
+            "tasting",
+            "food eat",
+            "Cabana"
+        ]
+    },
+    {
+        "id": "13383936#420974#4",
+        "text": "Definitely try the taglierini with truffles - it was incredible.",
+        "gold_terms": [
+            "taglierini with truffles"
+        ],
+        "extracted_terms": [
+            "taglierini"
+        ]
+    },
+    {
+        "id": "13383936#420974#5",
+        "text": "Also, the staff is very attentive and really personable.",
+        "gold_terms": [
+            "staff"
+        ],
+        "extracted_terms": [
+            "staff"
+        ]
+    },
+    {
+        "id": "36244423#1058258#2",
+        "text": "The gnocchi literally melts in your mouth!",
+        "gold_terms": [
+            "gnocchi"
+        ],
+        "extracted_terms": [
+            "gnocchi"
+        ]
+    },
+    {
+        "id": "11559272#409013#0",
+        "text": "Had a great experience at Trio ... staff was pleasant; food was tasty and large in portion size - I would highly recommend the portobello/gorgonzola/sausage appetizer and the lobster risotto.",
+        "gold_terms": [
+            "staff",
+            "food",
+            "portion size",
+            "portobello/gorgonzola/sausage appetizer",
+            "lobster risotto"
+        ],
+        "extracted_terms": [
+            "experience",
+            "staff",
+            "food",
+            "portion",
+            "size",
+            "sausage appetizer"
+        ]
+    },
+    {
+        "id": "36244784#0#3",
+        "text": "Entrees include classics like lasagna, fettuccine Alfredo and chicken parmigiana.",
+        "gold_terms": [
+            "Entrees",
+            "lasagna",
+            "fettuccine Alfredo",
+            "chicken parmigiana"
+        ],
+        "extracted_terms": [
+            "Entrees",
+            "classics",
+            "lasagna"
+        ]
+    },
+    {
+        "id": "32938222#1552119#2",
+        "text": "The food is good, the teriyaki I recommend.",
+        "gold_terms": [
+            "food",
+            "teriyaki"
+        ],
+        "extracted_terms": [
+            "food",
+            "teriyaki"
+        ]
+    },
+    {
+        "id": "11546184#1465600#0",
+        "text": "Meal was very expensive for what you get.",
+        "gold_terms": [
+            "Meal"
+        ],
+        "extracted_terms": [
+            "Meal"
+        ]
+    },
+    {
+        "id": "32895093#418997#3",
+        "text": "Try the Peanut Butter Sorbet and the pizza with soy cheese!",
+        "gold_terms": [
+            "Peanut Butter Sorbet",
+            "pizza with soy cheese"
+        ],
+        "extracted_terms": [
+            "Butter Sorbet",
+            "soy cheese"
+        ]
+    },
+    {
+        "id": "32406302#615620#2",
+        "text": "Good food at the right price, what more can you ask for.",
+        "gold_terms": [
+            "food",
+            "price"
+        ],
+        "extracted_terms": [
+            "food",
+            "price"
+        ]
+    },
+    {
+        "id": "11302356#1455624#1",
+        "text": "The food is top notch, the service is attentive, and the atmosphere is great.",
+        "gold_terms": [
+            "food",
+            "service",
+            "atmosphere"
+        ],
+        "extracted_terms": [
+            "food",
+            "notch",
+            "service",
+            "atmosphere"
+        ]
+    },
+    {
+        "id": "11302355#533813#0",
+        "text": "Great food, great waitstaff, great atmosphere, and best of all GREAT beer!",
+        "gold_terms": [
+            "food",
+            "waitstaff",
+            "atmosphere",
+            "beer"
+        ],
+        "extracted_terms": [
+            "food",
+            "atmosphere",
+            "beer"
+        ]
+    },
+    {
+        "id": "35698351#821341#0",
+        "text": "this is still one of my most favorite restaurants in the area the food is inexpensive but very good (kimono shrimp special was excellent) and has a great atmosphere.",
+        "gold_terms": [
+            "food",
+            "kimono shrimp special",
+            "atmosphere"
+        ],
+        "extracted_terms": [
+            "restaurants",
+            "area",
+            "food",
+            "shrimp special",
+            "atmosphere"
+        ]
+    },
+    {
+        "id": "33070305#1312437#2",
+        "text": "The menu is interesting and quite reasonably priced.",
+        "gold_terms": [
+            "menu",
+            "priced"
+        ],
+        "extracted_terms": [
+            "menu"
+        ]
+    },
+    {
+        "id": "33070305#1312437#3",
+        "text": "The food was delicious and clearly fresh ingredients were used.",
+        "gold_terms": [
+            "food",
+            "ingredients"
+        ],
+        "extracted_terms": [
+            "food",
+            "ingredients"
+        ]
+    },
+    {
+        "id": "11610073#973003#3",
+        "text": "This made it obvious that the food wasn't cooked fresh; it was obviously made before hand and then reheated.",
+        "gold_terms": [
+            "food"
+        ],
+        "extracted_terms": [
+            "food"
+        ]
+    },
+    {
+        "id": "11464789#378665#0",
+        "text": "Appetizer are excellent here; you can make a great (and inexpensive) meal out of them.",
+        "gold_terms": [
+            "Appetizer",
+            "meal"
+        ],
+        "extracted_terms": [
+            "Appetizer",
+            "meal"
+        ]
+    },
+    {
+        "id": "11464789#378665#1",
+        "text": "The spicy mussels are a highlight.",
+        "gold_terms": [
+            "spicy mussels"
+        ],
+        "extracted_terms": [
+            "mussels",
+            "highlight"
+        ]
+    },
+    {
+        "id": "32899282#556036#2",
+        "text": "Also get the Onion Rings -- best we've ever had.",
+        "gold_terms": [
+            "Onion Rings"
+        ],
+        "extracted_terms": [
+            "Onion Rings"
+        ]
+    },
+    {
+        "id": "11351587#1488758#2",
+        "text": "However, being foodies, we were utterly disappointed with the food.",
+        "gold_terms": [
+            "food"
+        ],
+        "extracted_terms": [
+            "foodies",
+            "food"
+        ]
+    },
+    {
+        "id": "11359656#1716239#1",
+        "text": "Huge portions, great and attentive service, and pretty good prices.",
+        "gold_terms": [
+            "portions",
+            "service",
+            "prices"
+        ],
+        "extracted_terms": [
+            "portions",
+            "service",
+            "prices"
+        ]
+    },
+    {
+        "id": "11359797#469087#7",
+        "text": "I was highly disappointed by their service and food.",
+        "gold_terms": [
+            "service",
+            "food"
+        ],
+        "extracted_terms": []
+    },
+    {
+        "id": "11359797#469087#6",
+        "text": "I complained to the waiter and then to the manager, but the intensity of rudeness from them just went up.",
+        "gold_terms": [
+            "waiter",
+            "manager"
+        ],
+        "extracted_terms": [
+            "intensity",
+            "rudeness"
+        ]
+    },
+    {
+        "id": "32938828#1194079#1",
+        "text": "The food is great and the milkshakes are even better!",
+        "gold_terms": [
+            "food",
+            "milkshakes"
+        ],
+        "extracted_terms": [
+            "food",
+            "milkshakes"
+        ]
+    },
+    {
+        "id": "11349445#757796#1",
+        "text": "the mushroom barley soup is amazing.",
+        "gold_terms": [
+            "mushroom barley soup"
+        ],
+        "extracted_terms": [
+            "barley soup"
+        ]
+    },
+    {
+        "id": "11602699#875811#1",
+        "text": "I'm glad I did as the food was very good and the staff was friendly, courteous and efficient.",
+        "gold_terms": [
+            "food",
+            "staff"
+        ],
+        "extracted_terms": [
+            "food",
+            "staff"
+        ]
+    },
+    {
+        "id": "11313316#1234433#2",
+        "text": "Their duck here is also absolutely delicious.",
+        "gold_terms": [
+            "duck"
+        ],
+        "extracted_terms": [
+            "duck"
+        ]
+    },
+    {
+        "id": "11351762#644011#1",
+        "text": "While it was large and a bit noisy, the drinks were fantastic, and the food was superb.",
+        "gold_terms": [
+            "drinks",
+            "food"
+        ],
+        "extracted_terms": [
+            "drinks",
+            "food"
+        ]
+    },
+    {
+        "id": "35719198#0#5",
+        "text": "One caveat: Some of the curried casseroles can be a trifle harsh.",
+        "gold_terms": [
+            "curried casseroles"
+        ],
+        "extracted_terms": [
+            "caveat",
+            "casseroles"
+        ]
+    },
+    {
+        "id": "33070461#1496736#1",
+        "text": "The food was almost always EXCELLENT.",
+        "gold_terms": [
+            "food"
+        ],
+        "extracted_terms": [
+            "food"
+        ]
+    },
+    {
+        "id": "32882616#562969#4",
+        "text": "I was pleasently surprised at the taste.",
+        "gold_terms": [
+            "taste"
+        ],
+        "extracted_terms": [
+            "taste"
+        ]
+    },
+    {
+        "id": "33070309#423221#1",
+        "text": "A nice space, as long as it doesn't get too crowded and a singleminded devotion to its chosen cuisine make Mare a great choice for seafood lovers.",
+        "gold_terms": [
+            "seafood",
+            "cuisine"
+        ],
+        "extracted_terms": [
+            "space",
+            "devotion",
+            "cuisine",
+            "choice",
+            "seafood lovers"
+        ]
+    },
+    {
+        "id": "32882616#562969#3",
+        "text": "I never had an orange donut before so I gave it a shot.",
+        "gold_terms": [
+            "orange donut"
+        ],
+        "extracted_terms": [
+            "orange",
+            "shot"
+        ]
+    },
+    {
+        "id": "35171678#484493#3",
+        "text": "they really provide a relaxing, laid-back atmosphere.",
+        "gold_terms": [
+            "atmosphere"
+        ],
+        "extracted_terms": [
+            "atmosphere"
+        ]
+    },
+    {
+        "id": "32945645#1528063#2",
+        "text": "This particular location certainly uses substandard meats.",
+        "gold_terms": [
+            "meats"
+        ],
+        "extracted_terms": [
+            "location",
+            "meats"
+        ]
+    },
+    {
+        "id": "11546184#1465600#4",
+        "text": "The Management was less than accomodating.",
+        "gold_terms": [
+            "Management"
+        ],
+        "extracted_terms": [
+            "Management"
+        ]
+    },
+    {
+        "id": "13383936#420974#2",
+        "text": "The ambience is also more laid-back and relaxed.",
+        "gold_terms": [
+            "ambience"
+        ],
+        "extracted_terms": [
+            "ambience"
+        ]
+    },
+    {
+        "id": "35692932#1064131#3",
+        "text": "the teas are great and all the sweets are homemade.",
+        "gold_terms": [
+            "teas",
+            "sweets"
+        ],
+        "extracted_terms": [
+            "teas",
+            "sweets"
+        ]
+    },
+    {
+        "id": "11488685#420977#1",
+        "text": "mojitos and the service are the best part in there",
+        "gold_terms": [
+            "mojitos",
+            "service"
+        ],
+        "extracted_terms": [
+            "mojitos"
+        ]
+    },
+    {
+        "id": "35397104#0#3",
+        "text": "Sandwiches, burgers and salads, like the lemon-dressed cobb, are classic successes.",
+        "gold_terms": [
+            "Sandwiches",
+            "burgers",
+            "salads",
+            "lemon-dressed cobb"
+        ],
+        "extracted_terms": [
+            "Sandwiches",
+            "cobb",
+            "successes"
+        ]
+    },
+    {
+        "id": "35820984#608922#1",
+        "text": "The design is very intimate and romantic.",
+        "gold_terms": [
+            "design"
+        ],
+        "extracted_terms": [
+            "design"
+        ]
+    },
+    {
+        "id": "35820984#608922#2",
+        "text": "The food was wonderful and imaginative.",
+        "gold_terms": [
+            "food"
+        ],
+        "extracted_terms": [
+            "food"
+        ]
+    },
+    {
+        "id": "35820984#608922#3",
+        "text": "The staff is very sharp and they look good too.",
+        "gold_terms": [
+            "staff"
+        ],
+        "extracted_terms": [
+            "staff"
+        ]
+    },
+    {
+        "id": "36245348#821441#2",
+        "text": "The worst though was the taste.",
+        "gold_terms": [
+            "taste"
+        ],
+        "extracted_terms": [
+            "taste"
+        ]
+    },
+    {
+        "id": "11432442#650772#5",
+        "text": "The fajita we tried was tasteless and burned and the mole sauce was way too sweet.",
+        "gold_terms": [
+            "fajita",
+            "mole sauce"
+        ],
+        "extracted_terms": [
+            "fajita",
+            "sauce"
+        ]
+    },
+    {
+        "id": "11432442#650772#6",
+        "text": "Stay with the roasted chickens and you'll be fine.",
+        "gold_terms": [
+            "roasted chickens"
+        ],
+        "extracted_terms": [
+            "chickens"
+        ]
+    },
+    {
+        "id": "32944693#1193404#4",
+        "text": "The atmosphere is warm, comfortable, artsy and sexy.",
+        "gold_terms": [
+            "atmosphere"
+        ],
+        "extracted_terms": [
+            "atmosphere"
+        ]
+    },
+    {
+        "id": "32944693#1193404#1",
+        "text": "The food is great (big selection, reasonable prices) and the drinks are really good.",
+        "gold_terms": [
+            "food",
+            "selection",
+            "prices",
+            "drinks"
+        ],
+        "extracted_terms": [
+            "food",
+            "selection",
+            "prices",
+            "drinks"
+        ]
+    },
+    {
+        "id": "35693214#539116#1",
+        "text": "The steak melted in my mouth.",
+        "gold_terms": [
+            "steak"
+        ],
+        "extracted_terms": [
+            "steak"
+        ]
+    },
+    {
+        "id": "32950007#1320096#3",
+        "text": "The food did take a few extra minutes to come, but the cute waiters' jokes and friendliness made up for it.",
+        "gold_terms": [
+            "waiters",
+            "food"
+        ],
+        "extracted_terms": [
+            "food",
+            "waiters",
+            "jokes",
+            "friendliness"
+        ]
+    },
+    {
+        "id": "35938288#666236#2",
+        "text": "Most importantly, it is reasonably priced.",
+        "gold_terms": [
+            "priced"
+        ],
+        "extracted_terms": []
+    },
+    {
+        "id": "11350660#564640#1",
+        "text": "The selection of food is excellent (I'm not used to having much choice at restaurants), and the atmosphere is great.",
+        "gold_terms": [
+            "selection of food",
+            "atmosphere"
+        ],
+        "extracted_terms": [
+            "selection",
+            "food",
+            "choice",
+            "atmosphere"
+        ]
+    },
+    {
+        "id": "35393632#1591698#7",
+        "text": "Only suggestion is that you skip the dessert, it was overpriced and fell short on taste.",
+        "gold_terms": [
+            "dessert",
+            "taste"
+        ],
+        "extracted_terms": [
+            "suggestion",
+            "dessert"
+        ]
+    },
+    {
+        "id": "15087705#871249#1",
+        "text": "Food was decent, but not great.",
+        "gold_terms": [
+            "Food"
+        ],
+        "extracted_terms": [
+            "Food"
+        ]
+    },
+    {
+        "id": "11651062#1264882#1",
+        "text": "i dont know what some people who rave about this hot dog are talking about.",
+        "gold_terms": [
+            "hot dog"
+        ],
+        "extracted_terms": [
+            "dog"
+        ]
+    },
+    {
+        "id": "11359619#487952#3",
+        "text": "it is a hidden delight complete with a quaint bar and good food.",
+        "gold_terms": [
+            "bar",
+            "food"
+        ],
+        "extracted_terms": [
+            "quaint bar",
+            "food"
+        ]
+    },
+    {
+        "id": "11351628#404492#6",
+        "text": "The waiters ALWAYS look angry and even ignore their high-tipping regulars.",
+        "gold_terms": [
+            "waiters"
+        ],
+        "extracted_terms": [
+            "waiters",
+            "tipping regulars"
+        ]
+    },
+    {
+        "id": "35709141#1107179#0",
+        "text": "the atmosphere is very nice, and a welcome escape from the rest of the SI mall.",
+        "gold_terms": [
+            "atmosphere"
+        ],
+        "extracted_terms": [
+            "atmosphere",
+            "welcome escape",
+            "SI mall"
+        ]
+    },
+    {
+        "id": "32935211#1468239#1",
+        "text": "Yes, they're a bit more expensive then typical, but then again, so is their food.",
+        "gold_terms": [
+            "food"
+        ],
+        "extracted_terms": [
+            "food"
+        ]
+    },
+    {
+        "id": "33069901#1437116#3",
+        "text": "I can say that the wraps, burgers and salads were all fresh, tasty and the mango margareta at $9 was WELL WORTH the money.",
+        "gold_terms": [
+            "wraps",
+            "burgers",
+            "salads",
+            "mango margareta"
+        ],
+        "extracted_terms": [
+            "wraps",
+            "tasty",
+            "money"
+        ]
+    },
+    {
+        "id": "35709337#1579632#6",
+        "text": "Anywhere else, the prices would be 3x as high!",
+        "gold_terms": [
+            "prices"
+        ],
+        "extracted_terms": [
+            "prices"
+        ]
+    },
+    {
+        "id": "33069901#1437116#1",
+        "text": "The service we experienced was friendly and good.",
+        "gold_terms": [
+            "service"
+        ],
+        "extracted_terms": [
+            "service"
+        ]
+    },
+    {
+        "id": "11351725#582163#9",
+        "text": "Our waiter was friendly and it is a shame that he didnt have a supportive staff to work with.",
+        "gold_terms": [
+            "waiter",
+            "staff"
+        ],
+        "extracted_terms": [
+            "waiter",
+            "shame",
+            "staff"
+        ]
+    },
+    {
+        "id": "11351725#582163#7",
+        "text": "The folding chair I was seated at was uncomfortable.",
+        "gold_terms": [
+            "folding chair"
+        ],
+        "extracted_terms": [
+            "folding chair"
+        ]
+    },
+    {
+        "id": "11432842#416795#1",
+        "text": "Service was among the best I have ever had in NYC.",
+        "gold_terms": [
+            "Service"
+        ],
+        "extracted_terms": [
+            "Service"
+        ]
+    },
+    {
+        "id": "11432842#416795#2",
+        "text": "The fettucino alfredo was amazing.",
+        "gold_terms": [
+            "fettucino alfredo"
+        ],
+        "extracted_terms": [
+            "alfredo"
+        ]
+    },
+    {
+        "id": "33067279#1612676#1",
+        "text": "The food was very good and I was pleasantly surprised to see so many vegan options.",
+        "gold_terms": [
+            "food",
+            "vegan options"
+        ],
+        "extracted_terms": [
+            "food",
+            "vegan options"
+        ]
+    },
+    {
+        "id": "32930165#1643018#3",
+        "text": "I know real Indian food and this wasn't it.",
+        "gold_terms": [
+            "Indian food"
+        ],
+        "extracted_terms": [
+            "food"
+        ]
+    },
+    {
+        "id": "11359727#487554#5",
+        "text": "Be sure to try the Smoked Trout...Lamb Chops, Veal Chops, Rabbit, the potato gratin, on and on and on...",
+        "gold_terms": [
+            "Smoked Trout",
+            "Lamb Chops",
+            "Veal Chops",
+            "Rabbit",
+            "potato gratin"
+        ],
+        "extracted_terms": [
+            "Smoked Trout"
+        ]
+    },
+    {
+        "id": "11359727#487554#2",
+        "text": "Even when the chef is not in the house, the food and service are right on target.",
+        "gold_terms": [
+            "chef",
+            "food",
+            "service"
+        ],
+        "extracted_terms": [
+            "chef",
+            "food"
+        ]
+    },
+    {
+        "id": "32893609#708406#2",
+        "text": "Everything from the eggs benedict to the mussels and even the hamburger were done well and very tasty.",
+        "gold_terms": [
+            "eggs benedict",
+            "mussels",
+            "hamburger"
+        ],
+        "extracted_terms": [
+            "hamburger"
+        ]
+    },
+    {
+        "id": "32926987#668438#1",
+        "text": "The waiters were very professional, courteous and attentive.",
+        "gold_terms": [
+            "waiters"
+        ],
+        "extracted_terms": [
+            "waiters"
+        ]
+    },
+    {
+        "id": "32935729#785247#5",
+        "text": "The falafal was rather over cooked and dried but the chicken was fine.",
+        "gold_terms": [
+            "falafal",
+            "chicken"
+        ],
+        "extracted_terms": [
+            "falafal",
+            "chicken"
+        ]
+    },
+    {
+        "id": "32935211#1468239#3",
+        "text": "I highly reccomend the grand marnier shrimp, it's insanely good.",
+        "gold_terms": [
+            "grand marnier shrimp"
+        ],
+        "extracted_terms": [
+            "marnier shrimp"
+        ]
+    },
+    {
+        "id": "32944704#492723#0",
+        "text": "We been there and we really enjoy the food, was areally great food, and the service was really good.",
+        "gold_terms": [
+            "food",
+            "food",
+            "service"
+        ],
+        "extracted_terms": [
+            "food",
+            "service"
+        ]
+    },
+    {
+        "id": "33061325#0#3",
+        "text": "Desserts include flan and sopaipillas.",
+        "gold_terms": [
+            "Desserts",
+            "flan",
+            "sopaipillas"
+        ],
+        "extracted_terms": [
+            "Desserts",
+            "flan"
+        ]
+    },
+    {
+        "id": "32894513#498296#0",
+        "text": "I was starving and the small portions were driving me crazy!",
+        "gold_terms": [
+            "portions"
+        ],
+        "extracted_terms": [
+            "portions"
+        ]
+    },
+    {
+        "id": "35709141#1107179#4",
+        "text": "The wait staff was loud and inconsiderate.",
+        "gold_terms": [
+            "wait staff"
+        ],
+        "extracted_terms": [
+            "wait staff"
+        ]
+    },
+    {
+        "id": "35709141#1107179#1",
+        "text": "However, the food and service and dramatically lacking.",
+        "gold_terms": [
+            "food",
+            "service"
+        ],
+        "extracted_terms": []
+    },
+    {
+        "id": "35709141#1107179#2",
+        "text": "The sushi is cut in blocks bigger than my cell phone.",
+        "gold_terms": [
+            "sushi"
+        ],
+        "extracted_terms": [
+            "sushi",
+            "blocks",
+            "cell phone"
+        ]
+    },
+    {
+        "id": "11350496#1560668#3",
+        "text": "The service is great, my soup always arrives nice and hot.",
+        "gold_terms": [
+            "service",
+            "soup"
+        ],
+        "extracted_terms": [
+            "service",
+            "soup"
+        ]
+    },
+    {
+        "id": "11351625#909535#1",
+        "text": "It had been awhile and I forgot just how delicious crepes can be.",
+        "gold_terms": [
+            "crepes"
+        ],
+        "extracted_terms": [
+            "crepes"
+        ]
+    },
+    {
+        "id": "11351622#0#5",
+        "text": "Montparnasse's desserts--especially the silken creme brulee and paper-thin apple tart--are good enough on their own to make the restaurant worth the trip.",
+        "gold_terms": [
+            "desserts",
+            "creme brulee",
+            "apple tart"
+        ],
+        "extracted_terms": [
+            "desserts",
+            "creme",
+            "apple tart",
+            "restaurant"
+        ]
+    },
+    {
+        "id": "11351620#1180095#0",
+        "text": "i had a delicious shrimp creole.",
+        "gold_terms": [
+            "shrimp creole"
+        ],
+        "extracted_terms": [
+            "shrimp creole"
+        ]
+    },
+    {
+        "id": "11351620#1180095#1",
+        "text": "The chicken dinner was real good.",
+        "gold_terms": [
+            "chicken dinner"
+        ],
+        "extracted_terms": [
+            "chicken dinner"
+        ]
+    },
+    {
+        "id": "32464595#574909#4",
+        "text": "Beware of the chili signed food items not unless you want to call the fire department to douse the flames in your mouth.",
+        "gold_terms": [
+            "chili signed food items"
+        ],
+        "extracted_terms": [
+            "food items",
+            "fire department",
+            "flames"
+        ]
+    },
+    {
+        "id": "32938222#1552119#1",
+        "text": "The decor is designed in a contemporary Japanese style restaurant.",
+        "gold_terms": [
+            "decor"
+        ],
+        "extracted_terms": [
+            "decor",
+            "style restaurant"
+        ]
+    },
+    {
+        "id": "11351620#1180095#3",
+        "text": "but the food was delicious.",
+        "gold_terms": [
+            "food"
+        ],
+        "extracted_terms": [
+            "food"
+        ]
+    },
+    {
+        "id": "32464595#574909#2",
+        "text": "Try the ribs, sizzling beef and couple it with coconut rice.",
+        "gold_terms": [
+            "coconut rice",
+            "ribs",
+            "beef"
+        ],
+        "extracted_terms": [
+            "ribs",
+            "beef"
+        ]
+    },
+    {
+        "id": "32893040#1716582#5",
+        "text": "The avocado salad is a personal fave.",
+        "gold_terms": [
+            "avocado salad"
+        ],
+        "extracted_terms": [
+            "salad",
+            "fave"
+        ]
+    },
+    {
+        "id": "32893040#1716582#6",
+        "text": "And, the honey BBQ rib tips are yummy!",
+        "gold_terms": [
+            "honey BBQ rib tips"
+        ],
+        "extracted_terms": [
+            "honey rib tips"
+        ]
+    },
+    {
+        "id": "32893040#1716582#0",
+        "text": "The BEST Chinese food Uptown!",
+        "gold_terms": [
+            "Chinese food"
+        ],
+        "extracted_terms": [
+            "food"
+        ]
+    },
+    {
+        "id": "35170181#0#2",
+        "text": "Service is known for bending over backwards to make everyone happy.",
+        "gold_terms": [
+            "Service"
+        ],
+        "extracted_terms": [
+            "Service"
+        ]
+    },
+    {
+        "id": "32464601#418474#2",
+        "text": "The staff is very friendly.",
+        "gold_terms": [
+            "staff"
+        ],
+        "extracted_terms": [
+            "staff"
+        ]
+    },
+    {
+        "id": "11359618#788741#3",
+        "text": "Waiters are very friendly and the pasta is out of this world.",
+        "gold_terms": [
+            "Waiters",
+            "pasta"
+        ],
+        "extracted_terms": [
+            "Waiters",
+            "pasta"
+        ]
+    },
+    {
+        "id": "33068517#482841#2",
+        "text": "Great wine list and great cocktail menu.",
+        "gold_terms": [
+            "wine list",
+            "cocktail menu"
+        ],
+        "extracted_terms": [
+            "wine list",
+            "cocktail menu"
+        ]
+    },
+    {
+        "id": "33068517#482841#1",
+        "text": "The crab cakes are delicious and the BBQ rib was perfect.",
+        "gold_terms": [
+            "crab cakes",
+            "BBQ rib"
+        ],
+        "extracted_terms": [
+            "crab cakes",
+            "BBQ rib"
+        ]
+    },
+    {
+        "id": "35869867#649564#1",
+        "text": "The food is wonderful, artfully done and simply delicious.",
+        "gold_terms": [
+            "food"
+        ],
+        "extracted_terms": [
+            "food"
+        ]
+    },
+    {
+        "id": "32864873#471207#1",
+        "text": "Tiny restaurant with very fast service.",
+        "gold_terms": [
+            "service"
+        ],
+        "extracted_terms": [
+            "restaurant",
+            "service"
+        ]
+    },
+    {
+        "id": "33069536#707145#3",
+        "text": "My husband and I have been there at least 6 times and we've always been given the highest service and often free desserts.",
+        "gold_terms": [
+            "service",
+            "desserts"
+        ],
+        "extracted_terms": [
+            "service",
+            "desserts"
+        ]
+    },
+    {
+        "id": "32899414#512291#0",
+        "text": "A beautiful atmosphere, perfect for drinks and/or appetizers.",
+        "gold_terms": [
+            "atmosphere",
+            "drinks",
+            "appetizers"
+        ],
+        "extracted_terms": [
+            "atmosphere",
+            "drinks"
+        ]
+    },
+    {
+        "id": "32469157#1273114#1",
+        "text": "They make the best pizza in New Jersey.",
+        "gold_terms": [
+            "pizza"
+        ],
+        "extracted_terms": [
+            "pizza",
+            "New Jersey"
+        ]
+    },
+    {
+        "id": "36072604#1106889#2",
+        "text": "What a difference, the service was very comforting and the food was better than average, but what really standed out was such a dynamic and extensive beer list.",
+        "gold_terms": [
+            "service",
+            "food",
+            "beer list"
+        ],
+        "extracted_terms": [
+            "service",
+            "food",
+            "beer list"
+        ]
+    },
+    {
+        "id": "12036269#580745#1",
+        "text": "Frankly, the chinese food here is something I can make better at home.",
+        "gold_terms": [
+            "chinese food"
+        ],
+        "extracted_terms": [
+            "food"
+        ]
+    },
+    {
+        "id": "12036269#580745#2",
+        "text": "There was only one waiter for the whole restaurant upstairs.",
+        "gold_terms": [
+            "waiter"
+        ],
+        "extracted_terms": [
+            "waiter",
+            "restaurant"
+        ]
+    },
+    {
+        "id": "35695422#1464305#3",
+        "text": "We started with the scallops and asparagus and also had the soft shell crab as well as the cheese plate.",
+        "gold_terms": [
+            "scallops",
+            "asparagus",
+            "soft shell crab",
+            "cheese plate"
+        ],
+        "extracted_terms": [
+            "shell crab"
+        ]
+    },
+    {
+        "id": "36220672#1714981#3",
+        "text": "Not to be overlooked, the service is excellent.",
+        "gold_terms": [
+            "service"
+        ],
+        "extracted_terms": [
+            "service"
+        ]
+    },
+    {
+        "id": "11651062#1264882#2",
+        "text": "this without question is one of the worst hotdogs i have ever had.",
+        "gold_terms": [
+            "hotdogs"
+        ],
+        "extracted_terms": [
+            "hotdogs"
+        ]
+    },
+    {
+        "id": "32971013#1044651#2",
+        "text": "The staff is unbelievably friendly, and I dream about their Saag gosht...so good.",
+        "gold_terms": [
+            "staff",
+            "Saag gosht"
+        ],
+        "extracted_terms": [
+            "staff"
+        ]
+    },
+    {
+        "id": "33064238#563983#2",
+        "text": "I also recommend the garlic knots.",
+        "gold_terms": [
+            "garlic knots"
+        ],
+        "extracted_terms": [
+            "knots"
+        ]
+    },
+    {
+        "id": "32971013#1044651#0",
+        "text": "Best Indian food I have ever eaten.",
+        "gold_terms": [
+            "Indian food"
+        ],
+        "extracted_terms": [
+            "food"
+        ]
+    },
+    {
+        "id": "33064238#563983#0",
+        "text": "This place has the best pizza.",
+        "gold_terms": [
+            "pizza"
+        ],
+        "extracted_terms": [
+            "place",
+            "pizza"
+        ]
+    },
+    {
+        "id": "32896473#439063#3",
+        "text": "The music which is sometimes a little too heavy for my taste.",
+        "gold_terms": [
+            "music"
+        ],
+        "extracted_terms": [
+            "music",
+            "taste"
+        ]
+    },
+    {
+        "id": "11350010#590580#1",
+        "text": "The service is excellent and always informative without an air.",
+        "gold_terms": [
+            "service"
+        ],
+        "extracted_terms": [
+            "service",
+            "air"
+        ]
+    },
+    {
+        "id": "11359762#927332#1",
+        "text": "The owner and staff go to great lengths to make you feel comfortable.",
+        "gold_terms": [
+            "owner",
+            "staff"
+        ],
+        "extracted_terms": [
+            "owner",
+            "lengths"
+        ]
+    },
+    {
+        "id": "32950061#1264345#1",
+        "text": "The sushi is always fresh and yummy and the menu is pretty varied.",
+        "gold_terms": [
+            "sushi",
+            "menu"
+        ],
+        "extracted_terms": [
+            "sushi",
+            "menu"
+        ]
+    },
+    {
+        "id": "11359767#969393#2",
+        "text": "The food was great - sushi was good, but the cooked food amazed us.",
+        "gold_terms": [
+            "food",
+            "sushi",
+            "cooked food"
+        ],
+        "extracted_terms": [
+            "food",
+            "sushi"
+        ]
+    },
+    {
+        "id": "33106326#864352#0",
+        "text": "their dinner specials are fantastic.",
+        "gold_terms": [
+            "dinner specials"
+        ],
+        "extracted_terms": [
+            "dinner specials"
+        ]
+    },
+    {
+        "id": "32405935#675215#0",
+        "text": "Great food, great drinks, nice dining atmosphere.",
+        "gold_terms": [
+            "food",
+            "drinks",
+            "dining atmosphere"
+        ],
+        "extracted_terms": [
+            "food",
+            "drinks",
+            "dining atmosphere"
+        ]
+    },
+    {
+        "id": "32894669#1075584#0",
+        "text": "For the price you pay for the food here, you'd expect it to be at least on par with other Japanese restaurants.",
+        "gold_terms": [
+            "price",
+            "food"
+        ],
+        "extracted_terms": [
+            "price",
+            "restaurants"
+        ]
+    },
+    {
+        "id": "32894669#1075584#1",
+        "text": "Food portion was SMALL and below average.",
+        "gold_terms": [
+            "Food portion"
+        ],
+        "extracted_terms": [
+            "Food portion"
+        ]
+    },
+    {
+        "id": "33085669#409731#11",
+        "text": "Sit back in one of those comfortable chairs.",
+        "gold_terms": [
+            "chairs"
+        ],
+        "extracted_terms": [
+            "chairs"
+        ]
+    },
+    {
+        "id": "33070461#1496736#6",
+        "text": "My favs here are the Tacos Pastor and the Tostada de Tinga...",
+        "gold_terms": [
+            "Tacos Pastor",
+            "Tostada de Tinga"
+        ],
+        "extracted_terms": [
+            "Tacos Pastor"
+        ]
+    },
+    {
+        "id": "11447227#436718#2",
+        "text": "The bartenders and the managers are really nice and the decor is very comfy and laid-back, all the while being trendy.",
+        "gold_terms": [
+            "bartenders",
+            "managers",
+            "decor"
+        ],
+        "extracted_terms": [
+            "bartenders",
+            "decor",
+            "while"
+        ]
+    },
+    {
+        "id": "32889544#0#4",
+        "text": "For a savory take on the soup and sandwich meal, try the hot and sour soup.",
+        "gold_terms": [
+            "hot and sour soup",
+            "soup and sandwich meal"
+        ],
+        "extracted_terms": [
+            "take",
+            "soup"
+        ]
+    },
+    {
+        "id": "35693136#561234#0",
+        "text": "This bar has it all - great drinks, cool atmosphere, excellent service and delicious food.",
+        "gold_terms": [
+            "drinks",
+            "atmosphere",
+            "service",
+            "food"
+        ],
+        "extracted_terms": [
+            "bar",
+            "drinks",
+            "atmosphere",
+            "service",
+            "food"
+        ]
+    },
+    {
+        "id": "11484031#1129679#4",
+        "text": "Also, the chick peas with shrimp (appetizer) is divine.",
+        "gold_terms": [
+            "chick peas with shrimp (appetizer)"
+        ],
+        "extracted_terms": [
+            "peas",
+            "shrimp"
+        ]
+    },
+    {
+        "id": "11351628#404492#9",
+        "text": "Finally, I got sick of the bad service, obnoxious smirks, and snotty back talk.",
+        "gold_terms": [
+            "service"
+        ],
+        "extracted_terms": [
+            "service",
+            "smirks"
+        ]
+    },
+    {
+        "id": "32893510#483382#1",
+        "text": "We ordered lamb which was perfectly cooked and tasted awesome.",
+        "gold_terms": [
+            "lamb"
+        ],
+        "extracted_terms": [
+            "lamb"
+        ]
+    },
+    {
+        "id": "11359619#487952#6",
+        "text": "i especially like their soft shell crab sandwich with fries.",
+        "gold_terms": [
+            "soft shell crab sandwich with fries"
+        ],
+        "extracted_terms": [
+            "fries"
+        ]
+    },
+    {
+        "id": "33070605#1232775#2",
+        "text": "if you're looking for authentic hong kong-style food, look no further.",
+        "gold_terms": [
+            "hong kong-style food"
+        ],
+        "extracted_terms": [
+            "style food"
+        ]
+    },
+    {
+        "id": "11351664#1238806#6",
+        "text": "good food good wine that's it.",
+        "gold_terms": [
+            "food",
+            "wine"
+        ],
+        "extracted_terms": [
+            "food",
+            "wine"
+        ]
+    },
+    {
+        "id": "33070305#1312437#4",
+        "text": "The staff was extremely friendly and pleasant.",
+        "gold_terms": [
+            "staff"
+        ],
+        "extracted_terms": [
+            "staff"
+        ]
+    },
+    {
+        "id": "11478791#397331#1",
+        "text": "While their kitchen food is delicious, their Sushi is out of this world.",
+        "gold_terms": [
+            "kitchen food",
+            "Sushi"
+        ],
+        "extracted_terms": [
+            "kitchen food",
+            "Sushi"
+        ]
+    },
+    {
+        "id": "35171678#484493#2",
+        "text": "everything is scrumptious, from the excellent service by cute waitresses, to the extremely lush atmosphere.",
+        "gold_terms": [
+            "service",
+            "waitresses",
+            "atmosphere"
+        ],
+        "extracted_terms": [
+            "service",
+            "waitresses",
+            "atmosphere"
+        ]
+    },
+    {
+        "id": "11351664#1238806#1",
+        "text": "It's traditional, simple italian food.",
+        "gold_terms": [
+            "italian food"
+        ],
+        "extracted_terms": [
+            "food"
+        ]
+    },
+    {
+        "id": "35693081#540596#1",
+        "text": "The food is all-around good, with the rolls usually excellent and the sushi/sashimi not quite on the same level.",
+        "gold_terms": [
+            "food",
+            "rolls",
+            "sushi/sashimi"
+        ],
+        "extracted_terms": [
+            "food",
+            "good",
+            "rolls",
+            "sashimi",
+            "level"
+        ]
+    },
+    {
+        "id": "35693081#540596#2",
+        "text": "(The sashimi is cut a little thinly.",
+        "gold_terms": [
+            "sashimi"
+        ],
+        "extracted_terms": [
+            "sashimi"
+        ]
+    },
+    {
+        "id": "35708055#673129#2",
+        "text": "Could have had better for 1/3 the price in Chinatown.",
+        "gold_terms": [
+            "price"
+        ],
+        "extracted_terms": [
+            "price",
+            "Chinatown"
+        ]
+    },
+    {
+        "id": "11651063#1217842#0",
+        "text": "In addition to great hot dogs, DOTP has wonderful breakfast sandwiches that feature, in addition to great things like tator tots and English muffins, a delicious NJ-based pork product know to us Jersey girls and boys as Taylor ham.",
+        "gold_terms": [
+            "hot dogs",
+            "breakfast sandwiches",
+            "tator tots",
+            "English muffins",
+            "Taylor ham",
+            "pork product"
+        ],
+        "extracted_terms": [
+            "dogs",
+            "DOTP",
+            "breakfast sandwiches",
+            "tator tots",
+            "muffins",
+            "pork product",
+            "Jersey girls",
+            "Taylor ham"
+        ]
+    },
+    {
+        "id": "11349845#1188496#1",
+        "text": "Well, it happened because of a graceless manager and a rude bartender who had us waiting 20 minutes for drinks, and then tells us to chill out.",
+        "gold_terms": [
+            "manager",
+            "bartender",
+            "drinks",
+            "waiting"
+        ],
+        "extracted_terms": [
+            "bartender"
+        ]
+    },
+    {
+        "id": "32892130#435512#1",
+        "text": "Not only is the service great, but forming conversation around a table is so easy beacuse the atmosphere can be both romantic and comfortable.",
+        "gold_terms": [
+            "service",
+            "atmosphere"
+        ],
+        "extracted_terms": [
+            "service",
+            "conversation",
+            "table",
+            "atmosphere"
+        ]
+    },
+    {
+        "id": "11359797#469087#5",
+        "text": "When the dish arrived it was blazing with green chillis, definitely not edible by a human.",
+        "gold_terms": [
+            "green chillis",
+            "dish"
+        ],
+        "extracted_terms": [
+            "dish",
+            "chillis",
+            "human"
+        ]
+    },
+    {
+        "id": "11351819#985076#1",
+        "text": "The absolute worst service I've ever experienced and the food was below average (when they actually gave people the meals they ordered).",
+        "gold_terms": [
+            "service",
+            "food",
+            "meals"
+        ],
+        "extracted_terms": [
+            "service",
+            "food",
+            "meals"
+        ]
+    },
+    {
+        "id": "33061445#591371#1",
+        "text": "It's about $7 for lunch and they have take-out or dine-in.",
+        "gold_terms": [
+            "lunch",
+            "take-out",
+            "dine-in"
+        ],
+        "extracted_terms": [
+            "dine"
+        ]
+    },
+    {
+        "id": "32934709#796678#2",
+        "text": "Be sure to accompany your food with one of their fresh juice concoctions.",
+        "gold_terms": [
+            "food",
+            "fresh juice concoctions"
+        ],
+        "extracted_terms": [
+            "food",
+            "juice concoctions"
+        ]
+    },
+    {
+        "id": "32894963#1707639#1",
+        "text": "The food is great and the prices are reasonable.",
+        "gold_terms": [
+            "food",
+            "prices"
+        ],
+        "extracted_terms": [
+            "food",
+            "prices"
+        ]
+    },
+    {
+        "id": "32894963#1707639#3",
+        "text": "The place is clean, and if you like soul food, then this is the place to be!",
+        "gold_terms": [
+            "place",
+            "soul food"
+        ],
+        "extracted_terms": [
+            "place",
+            "soul food"
+        ]
+    },
+    {
+        "id": "33059678#631861#3",
+        "text": "I had roast chicken and a salad.",
+        "gold_terms": [
+            "roast chicken",
+            "salad"
+        ],
+        "extracted_terms": [
+            "roast chicken"
+        ]
+    },
+    {
+        "id": "32894966#1727613#7",
+        "text": "They have a very good chicken with avocado and good tuna as well.",
+        "gold_terms": [
+            "chicken with avocado",
+            "tuna"
+        ],
+        "extracted_terms": [
+            "chicken",
+            "avocado",
+            "tuna"
+        ]
+    },
+    {
+        "id": "11558693#1436895#4",
+        "text": "But the meals were terrible.",
+        "gold_terms": [
+            "meals"
+        ],
+        "extracted_terms": [
+            "meals"
+        ]
+    },
+    {
+        "id": "11558693#1436895#6",
+        "text": "My chicken was completely dried out and on the cold side and the sauce was not very flavorful.",
+        "gold_terms": [
+            "chicken",
+            "sauce"
+        ],
+        "extracted_terms": [
+            "chicken",
+            "side",
+            "sauce"
+        ]
+    },
+    {
+        "id": "12037822#470071#0",
+        "text": "Malted Milk Ball Gelato - have you ever in your life heard of anything so ridiculously wonderful?",
+        "gold_terms": [
+            "Malted Milk Ball Gelato"
+        ],
+        "extracted_terms": [
+            "Milk Ball Gelato"
+        ]
+    },
+    {
+        "id": "11558693#1436895#9",
+        "text": "Way too much money for such a terrible meal.",
+        "gold_terms": [
+            "meal"
+        ],
+        "extracted_terms": [
+            "money",
+            "meal"
+        ]
+    },
+    {
+        "id": "35700731#1595671#2",
+        "text": "However, the service is absolutely horrible.",
+        "gold_terms": [
+            "service"
+        ],
+        "extracted_terms": [
+            "service"
+        ]
+    },
+    {
+        "id": "11350033#1264371#4",
+        "text": "A con was the slow bar service.",
+        "gold_terms": [
+            "bar service"
+        ],
+        "extracted_terms": [
+            "con",
+            "bar service"
+        ]
+    },
+    {
+        "id": "35158410#1207085#5",
+        "text": "Dessert was also to die for!",
+        "gold_terms": [
+            "Dessert"
+        ],
+        "extracted_terms": [
+            "Dessert"
+        ]
+    },
+    {
+        "id": "11660930#655010#6",
+        "text": "BTW, the service is very good .",
+        "gold_terms": [
+            "service"
+        ],
+        "extracted_terms": [
+            "service"
+        ]
+    },
+    {
+        "id": "12036269#580745#8",
+        "text": "It's eaten with black vinegar and shredded ginger.",
+        "gold_terms": [
+            "black vinegar",
+            "shredded ginger"
+        ],
+        "extracted_terms": [
+            "vinegar",
+            "ginger"
+        ]
+    },
+    {
+        "id": "11350390#802808#2",
+        "text": "The unattractive lighting made me want to gag, the food was overpriced, there was the most awful disco pop duo performing-and my escargot looked like it might crawl off the plate.",
+        "gold_terms": [
+            "lighting",
+            "food",
+            "disco pop duo",
+            "escargot"
+        ],
+        "extracted_terms": [
+            "lighting",
+            "food",
+            "duo performing",
+            "escargot",
+            "plate"
+        ]
+    },
+    {
+        "id": "11359619#487952#4",
+        "text": "it is a cozy place to go with a couple of friends.",
+        "gold_terms": [
+            "place"
+        ],
+        "extracted_terms": [
+            "place"
+        ]
+    },
+    {
+        "id": "11565268#560107#1",
+        "text": "The service is always great, and the owner walks around to make sure you enjoy.",
+        "gold_terms": [
+            "service",
+            "owner"
+        ],
+        "extracted_terms": [
+            "service",
+            "owner"
+        ]
+    },
+    {
+        "id": "11351628#404492#5",
+        "text": "because the waiters need SEVERE ATTITUE ADJUSTMENTS.",
+        "gold_terms": [
+            "waiters"
+        ],
+        "extracted_terms": [
+            "waiters",
+            "SEVERE ATTITUE ADJUSTMENTS"
+        ]
+    },
+    {
+        "id": "11359791#791967#1",
+        "text": "the food is delicious and highly recommended.",
+        "gold_terms": [
+            "food"
+        ],
+        "extracted_terms": [
+            "food"
+        ]
+    },
+    {
+        "id": "11359790#823900#2",
+        "text": "When it came time to take the order the waiter gave us a hard time, walked away then came back with a paper and pen for us to write down what we wanted...excuse me but isn't that his job???",
+        "gold_terms": [
+            "waiter"
+        ],
+        "extracted_terms": [
+            "order",
+            "waiter",
+            "job"
+        ]
+    },
+    {
+        "id": "11351628#404492#2",
+        "text": "Dieters stick to salads or indulge in vegetarian platters.",
+        "gold_terms": [
+            "salads",
+            "vegetarian platters"
+        ],
+        "extracted_terms": [
+            "Dieters",
+            "platters"
+        ]
+    },
+    {
+        "id": "32935729#785247#10",
+        "text": "So for a filling and healthy meal give it a go.",
+        "gold_terms": [
+            "meal"
+        ],
+        "extracted_terms": [
+            "meal",
+            "go"
+        ]
+    },
+    {
+        "id": "11359727#487554#3",
+        "text": "Since I cook for a living, I'm very fussy about the food I eat in restaurants.",
+        "gold_terms": [
+            "food"
+        ],
+        "extracted_terms": [
+            "food"
+        ]
+    },
+    {
+        "id": "11639814#570590#2",
+        "text": "The service was outstanding.",
+        "gold_terms": [
+            "service"
+        ],
+        "extracted_terms": [
+            "service"
+        ]
+    },
+    {
+        "id": "11350141#1745557#0",
+        "text": "My friends and I stop here for pizza before hitting the Kips Bay movie theater.",
+        "gold_terms": [
+            "pizza"
+        ],
+        "extracted_terms": [
+            "Bay movie theater"
+        ]
+    },
+    {
+        "id": "11350141#1745557#1",
+        "text": "We always enjoy the pizza.",
+        "gold_terms": [
+            "pizza"
+        ],
+        "extracted_terms": [
+            "pizza"
+        ]
+    },
+    {
+        "id": "11350141#1745557#4",
+        "text": "The service is pretty good.",
+        "gold_terms": [
+            "service"
+        ],
+        "extracted_terms": [
+            "service"
+        ]
+    },
+    {
+        "id": "11432442#650772#0",
+        "text": "Yum, the chicken is great here.",
+        "gold_terms": [
+            "chicken"
+        ],
+        "extracted_terms": [
+            "chicken"
+        ]
+    },
+    {
+        "id": "32406302#615620#1",
+        "text": "The food here was great, a treat from beginning to end.",
+        "gold_terms": [
+            "food"
+        ],
+        "extracted_terms": [
+            "food"
+        ]
+    },
+    {
+        "id": "11484031#1129679#1",
+        "text": "The host (owner) and servers are personable and caring.",
+        "gold_terms": [
+            "host (owner)",
+            "servers"
+        ],
+        "extracted_terms": [
+            "host"
+        ]
+    },
+    {
+        "id": "11351561#744321#0",
+        "text": "It's just everything...the food, the atmosphere...the incrediby kind and gracious hostess.",
+        "gold_terms": [
+            "food",
+            "atmosphere",
+            "hostess"
+        ],
+        "extracted_terms": [
+            "food",
+            "hostess"
+        ]
+    },
+    {
+        "id": "33068635#1533725#2",
+        "text": "The food is very good and the service is great.",
+        "gold_terms": [
+            "food",
+            "service"
+        ],
+        "extracted_terms": [
+            "food",
+            "service"
+        ]
+    },
+    {
+        "id": "11313316#1234433#1",
+        "text": "I usually get one the Vietnamese Beef Noodle Soup.",
+        "gold_terms": [
+            "Vietnamese Beef Noodle Soup"
+        ],
+        "extracted_terms": []
+    },
+    {
+        "id": "11661949#1709112#5",
+        "text": "We were wondering why they were there to make our dining experience miserable?",
+        "gold_terms": [
+            "dining experience"
+        ],
+        "extracted_terms": [
+            "dining experience"
+        ]
+    },
+    {
+        "id": "33069536#707145#0",
+        "text": "This place has the best Indian food in New York, hands down.",
+        "gold_terms": [
+            "Indian food"
+        ],
+        "extracted_terms": [
+            "place",
+            "food",
+            "New York"
+        ]
+    },
+    {
+        "id": "33069536#707145#1",
+        "text": "The waiters are very friendly and helpful and if you frequent they will remember you.",
+        "gold_terms": [
+            "waiters"
+        ],
+        "extracted_terms": [
+            "waiters"
+        ]
+    },
+    {
+        "id": "35693081#540596#0",
+        "text": "Intimate but charming interior with extremely friendly and attentive service.",
+        "gold_terms": [
+            "interior",
+            "service"
+        ],
+        "extracted_terms": [
+            "interior",
+            "service"
+        ]
+    },
+    {
+        "id": "35393632#1591698#4",
+        "text": "The food was as creative as the decor and both worked.",
+        "gold_terms": [
+            "food",
+            "decor"
+        ],
+        "extracted_terms": [
+            "food",
+            "decor"
+        ]
+    },
+    {
+        "id": "33009300#626261#5",
+        "text": "The menu is great, with a good selection, and everything that I have tried is absolutely delicious.",
+        "gold_terms": [
+            "menu",
+            "selection"
+        ],
+        "extracted_terms": [
+            "menu",
+            "selection"
+        ]
+    },
+    {
+        "id": "11350539#680470#3",
+        "text": "The sauce is zesty and flavorful and the crust is nice and crispy.",
+        "gold_terms": [
+            "sauce",
+            "crust"
+        ],
+        "extracted_terms": [
+            "sauce",
+            "crust",
+            "crispy"
+        ]
+    },
+    {
+        "id": "33059931#926509#0",
+        "text": "This place has the best sushi in the city.",
+        "gold_terms": [
+            "sushi"
+        ],
+        "extracted_terms": [
+            "place",
+            "sushi",
+            "city"
+        ]
+    },
+    {
+        "id": "33059931#926509#1",
+        "text": "They have an excellent selection (the rolls with crab are really great).",
+        "gold_terms": [
+            "selection",
+            "rolls with crab"
+        ],
+        "extracted_terms": [
+            "selection",
+            "rolls",
+            "crab"
+        ]
+    },
+    {
+        "id": "11349871#518230#2",
+        "text": "Everyone who works there (the host, the bartender, the servers) is so helpful.",
+        "gold_terms": [
+            "host",
+            "bartender",
+            "servers"
+        ],
+        "extracted_terms": []
+    },
+    {
+        "id": "11349871#518230#3",
+        "text": "And the food is fantastic.",
+        "gold_terms": [
+            "food"
+        ],
+        "extracted_terms": [
+            "food"
+        ]
+    },
+    {
+        "id": "11349871#518230#4",
+        "text": "Favourites include: potato spinach gnocchi and the lamb.",
+        "gold_terms": [
+            "potato spinach gnocchi",
+            "lamb"
+        ],
+        "extracted_terms": [
+            "Favourites",
+            "potato spinach gnocchi"
+        ]
+    },
+    {
+        "id": "33071731#1007204#0",
+        "text": "Unfortunately, we chose this spot for lunch as we had done a lot of walking and ended up at the South St Seaport.",
+        "gold_terms": [
+            "lunch"
+        ],
+        "extracted_terms": [
+            "spot",
+            "lunch",
+            "walking"
+        ]
+    },
+    {
+        "id": "32889544#0#3",
+        "text": "But regulars know that the sandwiches are the real star here.",
+        "gold_terms": [
+            "sandwiches"
+        ],
+        "extracted_terms": [
+            "regulars",
+            "sandwiches",
+            "star"
+        ]
+    },
+    {
+        "id": "11351753#0#4",
+        "text": "The skillfully chosen Portuguese cheese cart paired with quality port provides the perfect Iberian ending.",
+        "gold_terms": [
+            "port",
+            "Portuguese cheese cart"
+        ],
+        "extracted_terms": [
+            "cheese cart"
+        ]
+    },
+    {
+        "id": "35084984#412657#1",
+        "text": "My friend had a burger and I had these wonderful blueberry pancakes.",
+        "gold_terms": [
+            "burger",
+            "blueberry pancakes"
+        ],
+        "extracted_terms": [
+            "burger",
+            "blueberry pancakes"
+        ]
+    },
+    {
+        "id": "35084984#412657#2",
+        "text": "We were so happy with our food and were even more thrilled when we saw the bill.",
+        "gold_terms": [
+            "food",
+            "bill"
+        ],
+        "extracted_terms": [
+            "food",
+            "bill"
+        ]
+    },
+    {
+        "id": "33064221#427885#3",
+        "text": "All toppings are so fresh you'd think they had their own vegetable garden and the crust is so perfect, that one actually thinks of how it was made.",
+        "gold_terms": [
+            "toppings",
+            "crust"
+        ],
+        "extracted_terms": [
+            "toppings",
+            "vegetable garden",
+            "crust"
+        ]
+    },
+    {
+        "id": "11548230#560890#2",
+        "text": "We've always gotten amazing service and we love the food.",
+        "gold_terms": [
+            "service",
+            "food"
+        ],
+        "extracted_terms": [
+            "service",
+            "food"
+        ]
+    },
+    {
+        "id": "35700989#574718#1",
+        "text": "The waitstaff is solicitous and friendly and always seems glad to see us, and the food is wonderful, if not stunningly creative.",
+        "gold_terms": [
+            "waitstaff",
+            "food"
+        ],
+        "extracted_terms": [
+            "waitstaff",
+            "food"
+        ]
+    },
+    {
+        "id": "35700989#574718#2",
+        "text": "I'm in love with the lobster ravioli!",
+        "gold_terms": [
+            "lobster ravioli"
+        ],
+        "extracted_terms": [
+            "lobster ravioli"
+        ]
+    },
+    {
+        "id": "11639814#570590#0",
+        "text": "We came across this restaurant by accident while at a DUMBO art festival and thoroughly enjoyed our meal.",
+        "gold_terms": [
+            "meal"
+        ],
+        "extracted_terms": [
+            "meal"
+        ]
+    },
+    {
+        "id": "11359618#788741#2",
+        "text": "Service is excellent, no wait, and you get a lot for the price.",
+        "gold_terms": [
+            "Service",
+            "price",
+            "wait"
+        ],
+        "extracted_terms": [
+            "Service",
+            "price"
+        ]
+    },
+    {
+        "id": "12036269#580745#3",
+        "text": "I thought the food isn't cheap at all compared to Chinatown.",
+        "gold_terms": [
+            "food"
+        ],
+        "extracted_terms": [
+            "food"
+        ]
+    },
+    {
+        "id": "33070601#438491#0",
+        "text": "Coffee is a better deal than overpriced Cosi sandwiches.",
+        "gold_terms": [
+            "Coffee",
+            "Cosi sandwiches"
+        ],
+        "extracted_terms": [
+            "Coffee",
+            "deal",
+            "Cosi sandwiches"
+        ]
+    },
+    {
+        "id": "11661949#1709112#3",
+        "text": "We didn't know if we should order a drink or leave?",
+        "gold_terms": [
+            "drink"
+        ],
+        "extracted_terms": [
+            "drink"
+        ]
+    },
+    {
+        "id": "35693081#540596#3",
+        "text": ") It's not the best Japanese restaurant in the East Village, but it's a pretty solid one for its modest prices, and worth repeat visits.",
+        "gold_terms": [
+            "prices"
+        ],
+        "extracted_terms": [
+            "restaurant",
+            "East Village",
+            "prices",
+            "repeat visits"
+        ]
+    },
+    {
+        "id": "32944714#1559783#1",
+        "text": "The food is so good and so popular that waiting can really be a nightmare.",
+        "gold_terms": [
+            "food",
+            "waiting"
+        ],
+        "extracted_terms": [
+            "food",
+            "nightmare"
+        ]
+    },
+    {
+        "id": "11558693#1436895#1",
+        "text": "First walking in the place seemed to have great ambience.",
+        "gold_terms": [
+            "place",
+            "ambience"
+        ],
+        "extracted_terms": [
+            "ambience"
+        ]
+    },
+    {
+        "id": "35700731#1595671#0",
+        "text": "I went to Kitchenette this weekend for brunch.",
+        "gold_terms": [
+            "brunch"
+        ],
+        "extracted_terms": []
+    },
+    {
+        "id": "35819603#1613701#3",
+        "text": "Even for two very hungry people there is plenty of food left to be taken home (it reheats really well also).",
+        "gold_terms": [
+            "food"
+        ],
+        "extracted_terms": [
+            "plenty",
+            "food"
+        ]
+    },
+    {
+        "id": "35714274#1076679#4",
+        "text": "Then they somehow made a dry and burnt crust, around a raw and cold inside.",
+        "gold_terms": [
+            "crust"
+        ],
+        "extracted_terms": [
+            "crust"
+        ]
+    },
+    {
+        "id": "11351664#1238806#4",
+        "text": "It's just good food, nothing more and that's all we want!",
+        "gold_terms": [
+            "food"
+        ],
+        "extracted_terms": [
+            "food"
+        ]
+    },
+    {
+        "id": "32936760#1397861#9",
+        "text": "Average cake thats been courted by a LOT of hype.",
+        "gold_terms": [
+            "cake"
+        ],
+        "extracted_terms": [
+            "cake"
+        ]
+    },
+    {
+        "id": "33068517#482841#0",
+        "text": "My wife and I recently visited the bistro for dinner and had a wonderful experience.",
+        "gold_terms": [
+            "dinner"
+        ],
+        "extracted_terms": [
+            "bistro",
+            "experience"
+        ]
+    },
+    {
+        "id": "11351400#495795#1",
+        "text": "THE SERVICE IS PERFECT TOO  NOTHING WRONG IN THIS ITALIAN/FRENCH RESTAURANT",
+        "gold_terms": [
+            "SERVICE"
+        ],
+        "extracted_terms": [
+            "SERVICE",
+            "FRENCH RESTAURANT"
+        ]
+    },
+    {
+        "id": "11546184#1465600#1",
+        "text": "The $72 Delmonico steak had to be sent back because it was not cooked to order.",
+        "gold_terms": [
+            "Delmonico steak"
+        ],
+        "extracted_terms": [
+            "Delmonico steak"
+        ]
+    },
+    {
+        "id": "11482070#503858#1",
+        "text": "Everytime I go there I can't pick anything to eat and not because the menu is filled with great things to eat.",
+        "gold_terms": [
+            "menu"
+        ],
+        "extracted_terms": [
+            "menu"
+        ]
+    },
+    {
+        "id": "11349922#547169#3",
+        "text": "Half a chicken with a mountain of rice and beans for $6.25.",
+        "gold_terms": [
+            "rice",
+            "beans",
+            "chicken"
+        ],
+        "extracted_terms": [
+            "mountain",
+            "rice"
+        ]
+    },
+    {
+        "id": "32894483#1088884#0",
+        "text": "The service is really fast and friendly, and the value is great.",
+        "gold_terms": [
+            "service",
+            "value"
+        ],
+        "extracted_terms": [
+            "service",
+            "value"
+        ]
+    },
+    {
+        "id": "32944674#542988#0",
+        "text": "We were very impressed with the food and value.",
+        "gold_terms": [
+            "food",
+            "value"
+        ],
+        "extracted_terms": [
+            "food"
+        ]
+    },
+    {
+        "id": "32944674#542988#2",
+        "text": "You must try the garlic soup!",
+        "gold_terms": [
+            "garlic soup"
+        ],
+        "extracted_terms": [
+            "garlic soup"
+        ]
+    },
+    {
+        "id": "32896492#738746#0",
+        "text": "Casablanca servces delicious falafel, tabouleh, humus and other Mediterranean delights, which are all very inexpensive.",
+        "gold_terms": [
+            "falafel",
+            "tabouleh",
+            "humus",
+            "Mediterranean delights"
+        ],
+        "extracted_terms": [
+            "Casablanca",
+            "falafel",
+            "Mediterranean"
+        ]
+    },
+    {
+        "id": "33069847#1306433#1",
+        "text": "The pizza's are made fresh, crispy, and ready to serve.",
+        "gold_terms": [
+            "pizza's"
+        ],
+        "extracted_terms": [
+            "pizza",
+            "crispy"
+        ]
+    },
+    {
+        "id": "35709451#1061726#1",
+        "text": "Staff is accomodating make sure you are satified.",
+        "gold_terms": [
+            "Staff"
+        ],
+        "extracted_terms": [
+            "Staff"
+        ]
+    },
+    {
+        "id": "11359727#487554#4",
+        "text": "Chef Waldy's always measures up.",
+        "gold_terms": [
+            "Chef"
+        ],
+        "extracted_terms": []
+    },
+    {
+        "id": "33059931#926509#2",
+        "text": "Reasonably priced with very fresh sushi.",
+        "gold_terms": [
+            "sushi",
+            "priced"
+        ],
+        "extracted_terms": [
+            "sushi"
+        ]
+    },
+    {
+        "id": "35819603#1613701#2",
+        "text": "Go for the Seafood Paella for two.",
+        "gold_terms": [
+            "Seafood Paella for two"
+        ],
+        "extracted_terms": []
+    },
+    {
+        "id": "35819603#1613701#4",
+        "text": "All of the apetizers are good and the Sangria is very good.",
+        "gold_terms": [
+            "apetizers",
+            "Sangria"
+        ],
+        "extracted_terms": [
+            "Sangria"
+        ]
+    },
+    {
+        "id": "11558693#1436895#7",
+        "text": "The one positive thing I can say is that the service was prompt, we got seated right away and the server was very friendly.",
+        "gold_terms": [
+            "service",
+            "server"
+        ],
+        "extracted_terms": [
+            "service",
+            "server"
+        ]
+    },
+    {
+        "id": "33009300#626261#3",
+        "text": "The staff greeted me warmly at the door and I was seated promptly and the food was excellent.",
+        "gold_terms": [
+            "staff",
+            "food"
+        ],
+        "extracted_terms": [
+            "staff",
+            "food"
+        ]
+    },
+    {
+        "id": "35819603#1613701#6",
+        "text": "Service is usually pretty good.",
+        "gold_terms": [
+            "Service"
+        ],
+        "extracted_terms": [
+            "Service"
+        ]
+    },
+    {
+        "id": "35708055#673129#4",
+        "text": "Host and Hostess was quite rude.",
+        "gold_terms": [
+            "Host",
+            "Hostess"
+        ],
+        "extracted_terms": [
+            "Host"
+        ]
+    },
+    {
+        "id": "11351453#683961#0",
+        "text": "the wait staff is very friendly, if your not rude or picky.......our meal at Leon last weekend was great -.",
+        "gold_terms": [
+            "wait staff",
+            "meal"
+        ],
+        "extracted_terms": [
+            "wait staff",
+            "meal",
+            "Leon",
+            "weekend"
+        ]
+    },
+    {
+        "id": "11351453#683961#1",
+        "text": "I recommend any of their salmon dishes......",
+        "gold_terms": [
+            "salmon dishes"
+        ],
+        "extracted_terms": []
+    },
+    {
+        "id": "11351451#805713#1",
+        "text": "The foie gras was sweet and luscious.",
+        "gold_terms": [
+            "foie gras"
+        ],
+        "extracted_terms": [
+            "gras"
+        ]
+    },
+    {
+        "id": "11351324#0#2",
+        "text": "The menu, which changes seasonally, shows both regional and international influences.",
+        "gold_terms": [
+            "menu"
+        ],
+        "extracted_terms": [
+            "menu",
+            "influences"
+        ]
+    },
+    {
+        "id": "11624981#549489#5",
+        "text": "but their mac cheese was YUMMY!",
+        "gold_terms": [
+            "mac cheese"
+        ],
+        "extracted_terms": [
+            "mac cheese"
+        ]
+    },
+    {
+        "id": "11624981#549489#6",
+        "text": "their brunch menu had something for everyone.",
+        "gold_terms": [
+            "brunch menu"
+        ],
+        "extracted_terms": [
+            "brunch menu"
+        ]
+    },
+    {
+        "id": "11624981#549489#7",
+        "text": "jazz singer had a nice voice + she made us all get up to dance to shake some cals to eat some more.",
+        "gold_terms": [
+            "jazz singer"
+        ],
+        "extracted_terms": [
+            "jazz singer",
+            "voice",
+            "cals"
+        ]
+    },
+    {
+        "id": "15069510#648179#2",
+        "text": "They have very quick service which is great when you don't have much time.",
+        "gold_terms": [
+            "service"
+        ],
+        "extracted_terms": [
+            "service"
+        ]
+    },
+    {
+        "id": "15069510#648179#3",
+        "text": "The food is average: breakfast food, soups, salads, sandwiches, etc.",
+        "gold_terms": [
+            "food",
+            "breakfast food",
+            "soups",
+            "salads",
+            "sandwiches"
+        ],
+        "extracted_terms": [
+            "food",
+            "sandwiches"
+        ]
+    },
+    {
+        "id": "11519527#1541586#1",
+        "text": "I WAS HIGHLY DISAPPOINTED BY THE FOOD.",
+        "gold_terms": [
+            "FOOD"
+        ],
+        "extracted_terms": [
+            "HIGHLY",
+            "FOOD"
+        ]
+    },
+    {
+        "id": "11519527#1541586#3",
+        "text": "THE BANANA PUDDING THEY SERVE HAS NEVER SEEN AN OVEN,THE CRABCAKES ARE WAY OVER SALTED AND DON'T GET ME STARTED ON THE VERY GREASY MAC AND CHEESE.",
+        "gold_terms": [
+            "BANANA PUDDING",
+            "CRABCAKES",
+            "MAC AND CHEESE"
+        ],
+        "extracted_terms": [
+            "BANANA PUDDING",
+            "OVEN",
+            "CRABCAKES"
+        ]
+    },
+    {
+        "id": "35759841#1360876#1",
+        "text": "The staff is arrogant, the prices are way high for Brooklyn.",
+        "gold_terms": [
+            "staff",
+            "prices"
+        ],
+        "extracted_terms": [
+            "staff",
+            "prices",
+            "Brooklyn"
+        ]
+    },
+    {
+        "id": "11639667#1085238#2",
+        "text": "the service is prompt friendly.",
+        "gold_terms": [
+            "service"
+        ],
+        "extracted_terms": [
+            "service"
+        ]
+    },
+    {
+        "id": "32464595#574909#0",
+        "text": "This is literally a hot spot when it comes to the food.",
+        "gold_terms": [
+            "food"
+        ],
+        "extracted_terms": [
+            "spot"
+        ]
+    },
+    {
+        "id": "32892297#645108#0",
+        "text": "The downstairs bar scene is very cool and chill...",
+        "gold_terms": [
+            "downstairs bar scene"
+        ],
+        "extracted_terms": [
+            "downstairs bar scene"
+        ]
+    },
+    {
+        "id": "32892297#645108#1",
+        "text": "The food was definitely good, but when all was said and done, I just couldn't justify it for the price (including 2 drinks, $100/person)...",
+        "gold_terms": [
+            "food",
+            "price",
+            "drinks"
+        ],
+        "extracted_terms": [
+            "food",
+            "drinks"
+        ]
+    },
+    {
+        "id": "32950061#1264345#0",
+        "text": "I've come here for casual lunches as well as for a friend's birthday and I always enjoy myself.",
+        "gold_terms": [
+            "casual lunches"
+        ],
+        "extracted_terms": [
+            "lunches"
+        ]
+    },
+    {
+        "id": "35393630#1095759#2",
+        "text": "If you are a Tequila fan you will not be disappointed.",
+        "gold_terms": [
+            "Tequila"
+        ],
+        "extracted_terms": [
+            "Tequila fan"
+        ]
+    },
+    {
+        "id": "11660930#655010#5",
+        "text": "Great beer selection too, something like 50 beers.",
+        "gold_terms": [
+            "beer selection",
+            "beers"
+        ],
+        "extracted_terms": [
+            "beer selection"
+        ]
+    },
+    {
+        "id": "11359613#884374#3",
+        "text": "Not to sound too negative but be wary of the delivary.",
+        "gold_terms": [
+            "delivary"
+        ],
+        "extracted_terms": [
+            "delivary"
+        ]
+    },
+    {
+        "id": "13383936#420974#1",
+        "text": "I found the food to be just as good as its owner, Da Silvano, just much less expensive.",
+        "gold_terms": [
+            "food",
+            "owner"
+        ],
+        "extracted_terms": [
+            "food",
+            "owner"
+        ]
+    },
+    {
+        "id": "11484031#1129679#3",
+        "text": "They have homemade pastas of all kinds -- I recommend the gnocchi -- yum!",
+        "gold_terms": [
+            "homemade pastas",
+            "gnocchi"
+        ],
+        "extracted_terms": [
+            "pastas",
+            "gnocchi"
+        ]
+    },
+    {
+        "id": "14336883#1094817#3",
+        "text": "My vegetable risotto was burnt, and infused totally in a burnt flavor.",
+        "gold_terms": [
+            "vegetable risotto",
+            "flavor"
+        ],
+        "extracted_terms": [
+            "risotto",
+            "flavor"
+        ]
+    },
+    {
+        "id": "32935729#785247#8",
+        "text": "The main draw of this place is the price.",
+        "gold_terms": [
+            "price"
+        ],
+        "extracted_terms": [
+            "draw",
+            "place",
+            "price"
+        ]
+    },
+    {
+        "id": "35390148#588852#4",
+        "text": "How can hope to stay in business with service like this?",
+        "gold_terms": [
+            "service"
+        ],
+        "extracted_terms": []
+    },
+    {
+        "id": "32405935#675215#1",
+        "text": "But dinner here is never disappointing, even if the prices are a bit over the top.",
+        "gold_terms": [
+            "dinner",
+            "prices"
+        ],
+        "extracted_terms": [
+            "dinner",
+            "prices"
+        ]
+    },
+    {
+        "id": "32895093#418997#1",
+        "text": "Not only did they have amazing, sandwiches, soup, pizza etc, but their homemade sorbets are out of this world!",
+        "gold_terms": [
+            "sandwiches",
+            "soup",
+            "pizza",
+            "homemade sorbets"
+        ],
+        "extracted_terms": [
+            "sandwiches",
+            "sorbets"
+        ]
+    },
+    {
+        "id": "35393630#1095759#1",
+        "text": "the homemade Guacamole, the unbelievable entree, and thee most amazing deserts.",
+        "gold_terms": [
+            "homemade Guacamole",
+            "entree",
+            "deserts"
+        ],
+        "extracted_terms": [
+            "Guacamole",
+            "deserts"
+        ]
+    },
+    {
+        "id": "11461396#699654#0",
+        "text": "The sushi is reasonably priced and fresh.",
+        "gold_terms": [
+            "sushi",
+            "priced"
+        ],
+        "extracted_terms": [
+            "sushi"
+        ]
+    },
+    {
+        "id": "35869867#649564#3",
+        "text": "Save room for deserts - they're to die for.",
+        "gold_terms": [
+            "deserts"
+        ],
+        "extracted_terms": [
+            "deserts"
+        ]
+    },
+    {
+        "id": "32408649#945413#2",
+        "text": "Best things to order are from the grill (Churrasco and Ribs).",
+        "gold_terms": [
+            "grill",
+            "Churrasco",
+            "Ribs"
+        ],
+        "extracted_terms": []
+    },
+    {
+        "id": "35196520#758440#0",
+        "text": "The traditional Italian items are great - cheap and served in a cozy setting.",
+        "gold_terms": [
+            "traditional Italian items",
+            "setting",
+            "served"
+        ],
+        "extracted_terms": [
+            "items",
+            "setting"
+        ]
+    },
+    {
+        "id": "33085669#409731#7",
+        "text": "Whether your choose the iced blended mocha or the hot white mocha you are sure to be extremely happy.",
+        "gold_terms": [
+            "iced blended mocha",
+            "hot white mocha"
+        ],
+        "extracted_terms": [
+            "mocha"
+        ]
+    },
+    {
+        "id": "33068909#1189415#1",
+        "text": "last Tuesday for a late lunch with a friend.",
+        "gold_terms": [
+            "late lunch"
+        ],
+        "extracted_terms": [
+            "Tuesday",
+            "lunch"
+        ]
+    },
+    {
+        "id": "32894416#1193614#4",
+        "text": "Another friend had to ask 3 times for parmesan cheese.",
+        "gold_terms": [
+            "parmesan cheese"
+        ],
+        "extracted_terms": []
+    },
+    {
+        "id": "35177381#521555#1",
+        "text": "Our waitress had apparently never tried any of the food, and there was no one to recommend any wine.",
+        "gold_terms": [
+            "waitress",
+            "food",
+            "wine"
+        ],
+        "extracted_terms": [
+            "waitress",
+            "wine"
+        ]
+    },
+    {
+        "id": "15094232#1295193#3",
+        "text": "The service was a bit slow and the portions are a bit small so if you are hungry and in a rush, this is not the place for you.",
+        "gold_terms": [
+            "service",
+            "portions"
+        ],
+        "extracted_terms": [
+            "service",
+            "portions",
+            "place"
+        ]
+    },
+    {
+        "id": "33071731#1007204#4",
+        "text": "The unfortunate lady next to us thought she had ordered a salad (including asking for salad dressing) and was instead given a quesedilla.",
+        "gold_terms": [
+            "salad",
+            "salad dressing",
+            "quesedilla"
+        ],
+        "extracted_terms": [
+            "lady",
+            "salad",
+            "quesedilla"
+        ]
+    },
+    {
+        "id": "33069847#1306433#0",
+        "text": "El Nidos one of the best restaurants in New York which I've ever been to, has a great variety of tasty, mouth watering pizza's.",
+        "gold_terms": [
+            "pizza's"
+        ],
+        "extracted_terms": [
+            "El Nidos",
+            "restaurants",
+            "New York",
+            "variety",
+            "tasty"
+        ]
+    },
+    {
+        "id": "11302357#835238#1",
+        "text": "The service was pretty poor all around, the food was well below average relative to the cost, and outside there is a crazy bum who harasses every customer who leaves the place.",
+        "gold_terms": [
+            "service",
+            "food",
+            "cost"
+        ],
+        "extracted_terms": [
+            "service",
+            "food",
+            "cost",
+            "bum",
+            "customer",
+            "place"
+        ]
+    },
+    {
+        "id": "35709451#1061726#4",
+        "text": "Although I moved uptown I try to stop in as often as possible for the GREAT cheap food and to pay the friendly staff a visit.",
+        "gold_terms": [
+            "food",
+            "staff"
+        ],
+        "extracted_terms": [
+            "food",
+            "staff",
+            "visit"
+        ]
+    },
+    {
+        "id": "35701425#1155856#4",
+        "text": "I had to wait for my friend at the bar for a few minutes",
+        "gold_terms": [
+            "bar"
+        ],
+        "extracted_terms": []
+    },
+    {
+        "id": "35816071#637243#1",
+        "text": "Chef Vincenzo, always there if you need him, is a real talent and a real Roman.",
+        "gold_terms": [
+            "Chef"
+        ],
+        "extracted_terms": [
+            "Chef Vincenzo",
+            "talent",
+            "Roman"
+        ]
+    },
+    {
+        "id": "33069536#707145#4",
+        "text": "If you're looking to taste some great Indian food and want good service, definitely visit Curry Leaf.",
+        "gold_terms": [
+            "Indian food",
+            "service"
+        ],
+        "extracted_terms": [
+            "food",
+            "service",
+            "Curry Leaf"
+        ]
+    },
+    {
+        "id": "32935583#854234#1",
+        "text": "You must try Odessa stew or Rabbit stew; salads-all good; and kompot is soo refreshing during the hot summer day (they make it the way my mom does, reminds me of home a lot).",
+        "gold_terms": [
+            "Odessa stew",
+            "Rabbit stew",
+            "salads",
+            "kompot"
+        ],
+        "extracted_terms": [
+            "stew",
+            "salads",
+            "summer",
+            "mom"
+        ]
+    },
+    {
+        "id": "36220672#1714981#2",
+        "text": "My daughter and I left feeling satisfied (not stuffed) and it felt good to know we had a healthy lunch.",
+        "gold_terms": [
+            "lunch"
+        ],
+        "extracted_terms": [
+            "daughter",
+            "lunch"
+        ]
+    },
+    {
+        "id": "33071731#1007204#5",
+        "text": "When she complained, the waitress said, Sorry.",
+        "gold_terms": [
+            "waitress"
+        ],
+        "extracted_terms": [
+            "waitress"
+        ]
+    },
+    {
+        "id": "35158451#1089920#4",
+        "text": "The quality of the meat was on par with your local grocery store.",
+        "gold_terms": [
+            "quality of the meat"
+        ],
+        "extracted_terms": [
+            "quality",
+            "meat",
+            "grocery store"
+        ]
+    },
+    {
+        "id": "32894966#1727613#2",
+        "text": "They specialize in smoothies and fresh juices.",
+        "gold_terms": [
+            "smoothies",
+            "fresh juices"
+        ],
+        "extracted_terms": [
+            "juices"
+        ]
+    },
+    {
+        "id": "11351587#1488758#7",
+        "text": "I recommend the black roasted codfish, it was the best dish of the evening.",
+        "gold_terms": [
+            "black roasted codfish",
+            "dish"
+        ],
+        "extracted_terms": [
+            "codfish",
+            "dish"
+        ]
+    },
+    {
+        "id": "11359790#823900#3",
+        "text": "The manager then told us we could order from whatever menu we wanted but by that time we were so annoyed with the waiter and the resturant that we let and went some place else.",
+        "gold_terms": [
+            "waiter",
+            "menu",
+            "manager"
+        ],
+        "extracted_terms": [
+            "manager",
+            "waiter",
+            "resturant",
+            "place"
+        ]
+    },
+    {
+        "id": "33068664#1164940#0",
+        "text": "In mi burrito, here was nothing but dark chicken that had that cooked last week and just warmed up in a microwave taste.",
+        "gold_terms": [
+            "taste",
+            "chicken"
+        ],
+        "extracted_terms": [
+            "chicken"
+        ]
+    },
+    {
+        "id": "11624981#549489#10",
+        "text": "during busy hrs, i recommend that you make a reservation.",
+        "gold_terms": [
+            "reservation"
+        ],
+        "extracted_terms": [
+            "hrs",
+            "reservation"
+        ]
+    },
+    {
+        "id": "35084984#412657#0",
+        "text": "I went to Common Stock for brunch and I was so impressed.",
+        "gold_terms": [
+            "brunch"
+        ],
+        "extracted_terms": []
+    },
+    {
+        "id": "33069925#747092#0",
+        "text": "now called nikki sushi, sushi is OK.",
+        "gold_terms": [
+            "sushi"
+        ],
+        "extracted_terms": [
+            "sushi"
+        ]
+    },
+    {
+        "id": "33069536#707145#2",
+        "text": "The food is also outstanding and is served quite quickly.",
+        "gold_terms": [
+            "food",
+            "served"
+        ],
+        "extracted_terms": [
+            "food"
+        ]
+    },
+    {
+        "id": "35709337#1579632#1",
+        "text": "From the erbazzone emiliana to the mostarda on the cheese plate, the dishes at this restaurant are all handled with delicate care.",
+        "gold_terms": [
+            "erbazzone emiliana",
+            "mostarda on the cheese plate",
+            "dishes"
+        ],
+        "extracted_terms": [
+            "dishes",
+            "restaurant",
+            "care"
+        ]
+    },
+    {
+        "id": "33066089#490193#3",
+        "text": "The food is delicious and the bar has a great vibe.",
+        "gold_terms": [
+            "food",
+            "bar",
+            "vibe"
+        ],
+        "extracted_terms": [
+            "food",
+            "bar",
+            "vibe"
+        ]
+    },
+    {
+        "id": "32892130#435512#2",
+        "text": "There's candlelight and music.",
+        "gold_terms": [
+            "candlelight",
+            "music"
+        ],
+        "extracted_terms": [
+            "candlelight"
+        ]
+    },
+    {
+        "id": "32935729#785247#11",
+        "text": "Simple healthy unglamorous food cheap.",
+        "gold_terms": [
+            "food"
+        ],
+        "extracted_terms": [
+            "food"
+        ]
+    },
+    {
+        "id": "35869867#649564#0",
+        "text": "It was such a fantastic dining experience, that I returned again the same week.",
+        "gold_terms": [
+            "dining experience"
+        ],
+        "extracted_terms": [
+            "dining experience"
+        ]
+    },
+    {
+        "id": "11359613#884374#6",
+        "text": "To be fair, the food still is good and the service is quick and attentative even though its usually very busy.",
+        "gold_terms": [
+            "food",
+            "service"
+        ],
+        "extracted_terms": [
+            "food",
+            "service"
+        ]
+    },
+    {
+        "id": "35700731#1595671#1",
+        "text": "The place is absolutely adorable and the food is delicious.",
+        "gold_terms": [
+            "place",
+            "food"
+        ],
+        "extracted_terms": [
+            "place",
+            "food"
+        ]
+    },
+    {
+        "id": "11558693#1436895#5",
+        "text": "I ordered the Chicken Teriyaki and my husband got Garlic Shrimp.",
+        "gold_terms": [
+            "Chicken Teriyaki",
+            "Garlic Shrimp"
+        ],
+        "extracted_terms": [
+            "Chicken Teriyaki",
+            "Garlic Shrimp"
+        ]
+    },
+    {
+        "id": "11558693#1436895#0",
+        "text": "I've had better Japanese food at a mall food court.",
+        "gold_terms": [
+            "Japanese food"
+        ],
+        "extracted_terms": [
+            "food"
+        ]
+    },
+    {
+        "id": "32894966#1727613#10",
+        "text": "The staff members are extremely friendly and even replaced my drink once when I dropped it outside.",
+        "gold_terms": [
+            "staff members",
+            "drink"
+        ],
+        "extracted_terms": [
+            "staff members",
+            "drink"
+        ]
+    },
+    {
+        "id": "11359717#1138929#0",
+        "text": "Cool atmosphere but such a let down.",
+        "gold_terms": [
+            "atmosphere"
+        ],
+        "extracted_terms": [
+            "atmosphere"
+        ]
+    },
+    {
+        "id": "32938222#1552119#3",
+        "text": "The Sashimi portion are big enough to appease most people, but I didn't like the fact they used artifical lobster meat.",
+        "gold_terms": [
+            "Sashimi portion",
+            "artifical lobster meat"
+        ],
+        "extracted_terms": [
+            "Sashimi portion",
+            "fact",
+            "lobster meat"
+        ]
+    },
+    {
+        "id": "32891589#573560#1",
+        "text": "They have wheat crusted pizza made with really fresh and yummy ingredients.",
+        "gold_terms": [
+            "wheat crusted pizza",
+            "ingredients"
+        ],
+        "extracted_terms": [
+            "wheat pizza",
+            "ingredients"
+        ]
+    },
+    {
+        "id": "33070309#423221#0",
+        "text": "Had a lovely dinner in this dedicated seafood joint, food was well-prepared and -presented and the service was pleasant and prompt.",
+        "gold_terms": [
+            "dinner",
+            "food",
+            "service"
+        ],
+        "extracted_terms": [
+            "dinner",
+            "seafood joint",
+            "food",
+            "service"
+        ]
+    },
+    {
+        "id": "32936760#1397861#7",
+        "text": "the icing MADE this cake, it was fluffy, not ultra sweet, creamy and light.",
+        "gold_terms": [
+            "cake"
+        ],
+        "extracted_terms": [
+            "cake",
+            "light"
+        ]
+    },
+    {
+        "id": "32936760#1397861#5",
+        "text": "Finally let into the store 5 at a time, to buy expensive slices from a harried staff.",
+        "gold_terms": [
+            "staff",
+            "slices"
+        ],
+        "extracted_terms": [
+            "slices",
+            "staff"
+        ]
+    },
+    {
+        "id": "33085939#758010#1",
+        "text": "We ended up having to just leave because we were essentially being ignored by the wait staff--even though the rest of the restaurant was largely empty.",
+        "gold_terms": [
+            "wait staff"
+        ],
+        "extracted_terms": [
+            "restaurant"
+        ]
+    },
+    {
+        "id": "11351664#1238806#5",
+        "text": "The wine list is extensive, well priced and covers alot of regions.",
+        "gold_terms": [
+            "wine list",
+            "priced"
+        ],
+        "extracted_terms": [
+            "wine list",
+            "alot",
+            "regions"
+        ]
+    },
+    {
+        "id": "33068890#423889#0",
+        "text": "Go here if you want fresh and tasty salads of any type you can imagine.",
+        "gold_terms": [
+            "salads"
+        ],
+        "extracted_terms": [
+            "salads"
+        ]
+    },
+    {
+        "id": "36244423#1058258#4",
+        "text": "Everything about this place is adorable - even the bathroom!",
+        "gold_terms": [
+            "bathroom"
+        ],
+        "extracted_terms": []
+    },
+    {
+        "id": "32893040#1716582#1",
+        "text": "Speedy delivers, great food, decent prices, and friendly service combine to ensure an enjoyable repast.",
+        "gold_terms": [
+            "delivers",
+            "food",
+            "prices",
+            "service",
+            "repast"
+        ],
+        "extracted_terms": [
+            "delivers",
+            "food",
+            "prices",
+            "service",
+            "repast"
+        ]
+    },
+    {
+        "id": "33070286#1133164#3",
+        "text": "THEY HAVE WAITERS ON THE SIDEWALK TRYING TO PULL YOU IN WHICH MADE US SUSPICIOUS.",
+        "gold_terms": [
+            "WAITERS"
+        ],
+        "extracted_terms": [
+            "WAITERS",
+            "SIDEWALK",
+            "US SUSPICIOUS"
+        ]
+    },
+    {
+        "id": "33070286#1133164#1",
+        "text": "IT WAS OUR ONLY OPPORTUNITY TO VISIT AND WANTED AN AUTHENTIC ITALIAN MEAL.",
+        "gold_terms": [
+            "ITALIAN MEAL"
+        ],
+        "extracted_terms": [
+            "MEAL"
+        ]
+    },
+    {
+        "id": "32897564#894393#0",
+        "text": "It took 100 years for Parisi to get around to making pizza (at least I don't think they ever made it before this year)...but it was worth the wait.",
+        "gold_terms": [
+            "pizza"
+        ],
+        "extracted_terms": [
+            "Parisi",
+            "pizza"
+        ]
+    },
+    {
+        "id": "35714274#1076679#2",
+        "text": "I asked for a simple medium rare steak.",
+        "gold_terms": [
+            "steak"
+        ],
+        "extracted_terms": [
+            "steak"
+        ]
+    },
+    {
+        "id": "35509422#0#3",
+        "text": "Generously garnished, organic grilled burgers are the most popular dish, but the Jerusalem market-style falafel wraps and Mediterranean salads--layered with beets, goat cheese and walnuts--are equally scrumptious.",
+        "gold_terms": [
+            "organic grilled burgers",
+            "dish",
+            "Jerusalem market-style falafel wraps",
+            "Mediterranean salads--layered with beets, goat cheese and walnuts"
+        ],
+        "extracted_terms": [
+            "burgers",
+            "dish",
+            "Jerusalem style falafel wraps"
+        ]
+    },
+    {
+        "id": "11302357#835238#3",
+        "text": "Probably my worst dining experience in new york, and I'm a former waiter so I know what I'm talking about.",
+        "gold_terms": [
+            "dining experience",
+            "waiter"
+        ],
+        "extracted_terms": [
+            "dining experience",
+            "new york",
+            "waiter"
+        ]
+    },
+    {
+        "id": "32936760#1397861#6",
+        "text": "Result (red velvet): Great texture, soft and velvety, nice hint of cocoa.",
+        "gold_terms": [
+            "texture",
+            "hint of cocoa"
+        ],
+        "extracted_terms": [
+            "velvet",
+            "texture",
+            "velvety",
+            "hint",
+            "cocoa"
+        ]
+    },
+    {
+        "id": "11359762#927332#4",
+        "text": "Ask for the round corner table next to the large window.",
+        "gold_terms": [
+            "round corner table next to the large window"
+        ],
+        "extracted_terms": [
+            "corner table",
+            "window"
+        ]
+    },
+    {
+        "id": "32891589#573560#4",
+        "text": "Their twist on pizza is heatlhy, but full of flavor.",
+        "gold_terms": [
+            "flavor",
+            "twist on pizza"
+        ],
+        "extracted_terms": [
+            "twist",
+            "pizza",
+            "flavor"
+        ]
+    },
+    {
+        "id": "11350033#1264371#1",
+        "text": "The lack of AC and the fact that there are a million swarming bodies (although everyone is polite and no one is pushing) is a slight turn off.",
+        "gold_terms": [
+            "AC"
+        ],
+        "extracted_terms": [
+            "lack",
+            "AC",
+            "fact",
+            "bodies",
+            "turn"
+        ]
+    },
+    {
+        "id": "11351328#1638529#0",
+        "text": "I love the Little Pie Company as much as anyone else who has written reviews, but must discourage anyone from visiting the Grand Central location due to their RUDE service from two sales people.",
+        "gold_terms": [
+            "service",
+            "sales people"
+        ],
+        "extracted_terms": [
+            "Little Pie Company",
+            "reviews",
+            "Central location"
+        ]
+    },
+    {
+        "id": "33009300#626261#1",
+        "text": "Unfortunately, unless you live in the neighborhood, it's not in a convenient location but is more like a hidden treasure.",
+        "gold_terms": [
+            "location"
+        ],
+        "extracted_terms": [
+            "location",
+            "treasure"
+        ]
+    },
+    {
+        "id": "35708055#673129#1",
+        "text": "Didn't seem like any effort was made to the display and quality of the food.",
+        "gold_terms": [
+            "display and quality of the food"
+        ],
+        "extracted_terms": [
+            "effort",
+            "food"
+        ]
+    },
+    {
+        "id": "11351628#404492#1",
+        "text": "The food--though mostly deep-fried--is simple and satisfying.",
+        "gold_terms": [
+            "food"
+        ],
+        "extracted_terms": [
+            "food"
+        ]
+    },
+    {
+        "id": "32935583#854234#0",
+        "text": "Glechik might be way too tiny for a restaurant by Russian standards, but it is cozy and the food is simply GREAT.",
+        "gold_terms": [
+            "food"
+        ],
+        "extracted_terms": [
+            "Glechik",
+            "restaurant",
+            "standards",
+            "food"
+        ]
+    },
+    {
+        "id": "11639814#570590#1",
+        "text": "The food was excellent - authentic Italian cuisine made absolutely fresh.",
+        "gold_terms": [
+            "food",
+            "Italian cuisine"
+        ],
+        "extracted_terms": [
+            "food",
+            "cuisine"
+        ]
+    },
+    {
+        "id": "11313359#650269#4",
+        "text": "At night the atmoshere changes turning into this hidden jewel that is waiting to be discovered.",
+        "gold_terms": [
+            "atmoshere"
+        ],
+        "extracted_terms": [
+            "jewel"
+        ]
+    },
+    {
+        "id": "11351814#1650882#5",
+        "text": "The other times I've gone it's romantic date heaven, you can walk in get a booth by the windows, be treated like a VIP in a not-crowded place, with great food and service.",
+        "gold_terms": [
+            "booth by the windows",
+            "place",
+            "food",
+            "service"
+        ],
+        "extracted_terms": [
+            "date heaven",
+            "booth",
+            "place",
+            "food"
+        ]
+    },
+    {
+        "id": "33070601#438491#1",
+        "text": "I would only go for the coffee which is way better than Starbucks or the like.",
+        "gold_terms": [
+            "coffee"
+        ],
+        "extracted_terms": [
+            "coffee",
+            "Starbucks"
+        ]
+    },
+    {
+        "id": "11651065#413029#2",
+        "text": "Somewhat disappointing wine list (only new vintages.",
+        "gold_terms": [
+            "wine list",
+            "vintages"
+        ],
+        "extracted_terms": [
+            "wine list",
+            "vintages"
+        ]
+    },
+    {
+        "id": "11639261#426600#0",
+        "text": "If your looking for nasty high priced food with a dash of ghetto scenery cheap BX A$$ this is the place to be!!",
+        "gold_terms": [
+            "priced",
+            "food",
+            "scenery"
+        ],
+        "extracted_terms": [
+            "food",
+            "ghetto scenery",
+            "BX",
+            "place"
+        ]
+    },
+    {
+        "id": "33069925#747092#1",
+        "text": "new hamburger with special sauce is ok - at least better than big mac!",
+        "gold_terms": [
+            "new hamburger with special sauce",
+            "big mac"
+        ],
+        "extracted_terms": [
+            "hamburger",
+            "sauce",
+            "mac"
+        ]
+    },
+    {
+        "id": "35196520#758440#1",
+        "text": "Perfectly al dente pasta, not drowned in sauce -- generous portions.",
+        "gold_terms": [
+            "pasta",
+            "sauce",
+            "portions"
+        ],
+        "extracted_terms": [
+            "dente pasta",
+            "portions"
+        ]
+    },
+    {
+        "id": "12036269#580745#6",
+        "text": "I can understand the prices if it served better food, like some Chinese restaurants in midtown/uptown area.",
+        "gold_terms": [
+            "prices",
+            "food"
+        ],
+        "extracted_terms": [
+            "prices",
+            "food",
+            "restaurants",
+            "area"
+        ]
+    },
+    {
+        "id": "15087705#871249#2",
+        "text": "Service was awful - mostly because staff were overwhelmed on a Saturday night.",
+        "gold_terms": [
+            "Service",
+            "staff"
+        ],
+        "extracted_terms": [
+            "Service",
+            "staff"
+        ]
+    },
+    {
+        "id": "35693216#1233439#3",
+        "text": "To the owners; good job guys, this place is a keeper!",
+        "gold_terms": [
+            "owners"
+        ],
+        "extracted_terms": [
+            "place",
+            "keeper"
+        ]
+    },
+    {
+        "id": "35692932#1064131#2",
+        "text": "and the owner is simply lovely and friendly.",
+        "gold_terms": [
+            "owner"
+        ],
+        "extracted_terms": [
+            "owner"
+        ]
+    },
+    {
+        "id": "11484031#1129679#0",
+        "text": "This little place is wonderfully warm welcoming.",
+        "gold_terms": [
+            "place"
+        ],
+        "extracted_terms": [
+            "place",
+            "welcoming"
+        ]
+    },
+    {
+        "id": "33106326#864352#4",
+        "text": "perfect for a quick meal.",
+        "gold_terms": [
+            "meal"
+        ],
+        "extracted_terms": [
+            "meal"
+        ]
+    },
+    {
+        "id": "35709451#1061726#0",
+        "text": "Has the warmth of a family local yet it is a great place to watch sporting events.",
+        "gold_terms": [
+            "place"
+        ],
+        "extracted_terms": [
+            "warmth",
+            "place",
+            "sporting events"
+        ]
+    },
+    {
+        "id": "11351762#644011#3",
+        "text": "The service was great, and they have a whole great deal for birthdays.",
+        "gold_terms": [
+            "service"
+        ],
+        "extracted_terms": [
+            "service",
+            "deal",
+            "birthdays"
+        ]
+    },
+    {
+        "id": "36244423#1058258#1",
+        "text": "The staff is 100% Italian and the food is as authentic as it gets.",
+        "gold_terms": [
+            "staff",
+            "food"
+        ],
+        "extracted_terms": [
+            "staff",
+            "food"
+        ]
+    },
+    {
+        "id": "11350496#1560668#4",
+        "text": "My only complaint might be the fortune cookies - I've never had a cookie predict bad luck for me before I visited Kar.",
+        "gold_terms": [
+            "fortune cookies",
+            "cookie"
+        ],
+        "extracted_terms": [
+            "complaint",
+            "fortune cookies",
+            "cookie",
+            "luck",
+            "Kar"
+        ]
+    },
+    {
+        "id": "11461396#699654#3",
+        "text": "Good for a quick sushi lunch.",
+        "gold_terms": [
+            "sushi lunch"
+        ],
+        "extracted_terms": [
+            "sushi lunch"
+        ]
+    },
+    {
+        "id": "11464789#378665#2",
+        "text": "Have a mojito and sit in the back patio.",
+        "gold_terms": [
+            "mojito",
+            "back patio"
+        ],
+        "extracted_terms": [
+            "mojito"
+        ]
+    },
+    {
+        "id": "11351513#832512#2",
+        "text": "The service was dreadfully slow (the place was only half full) and a smile would have been nice...",
+        "gold_terms": [
+            "service"
+        ],
+        "extracted_terms": [
+            "service",
+            "place",
+            "smile"
+        ]
+    },
+    {
+        "id": "11408372#630381#0",
+        "text": "I went this past Saturday and had a excellent meal of consisting of a braised lamb shank with mashed potatoes.",
+        "gold_terms": [
+            "meal",
+            "braised lamb shank with mashed potatoes"
+        ],
+        "extracted_terms": [
+            "Saturday",
+            "meal",
+            "lamb",
+            "potatoes"
+        ]
+    },
+    {
+        "id": "32894669#1075584#2",
+        "text": "The waitress came by to pick up the soy sauce WHILE we were eating our lunch!!!!!",
+        "gold_terms": [
+            "waitress",
+            "soy sauce",
+            "lunch"
+        ],
+        "extracted_terms": [
+            "waitress",
+            "soy sauce",
+            "lunch"
+        ]
+    },
+    {
+        "id": "11661949#1709112#2",
+        "text": "So we sat at the bar, the bartender didn't seem like he wanted to be there.",
+        "gold_terms": [
+            "bar",
+            "bartender"
+        ],
+        "extracted_terms": [
+            "bartender"
+        ]
+    },
+    {
+        "id": "32933228#1700177#1",
+        "text": "I reccomend the fried pork dumplings, the orange chicken/beef, and the fried rice.",
+        "gold_terms": [
+            "fried pork dumplings",
+            "orange chicken/beef",
+            "fried rice"
+        ],
+        "extracted_terms": [
+            "pork dumplings",
+            "rice"
+        ]
+    },
+    {
+        "id": "11359762#927332#0",
+        "text": "You will not be dissapointed by any of the choices in the menu.",
+        "gold_terms": [
+            "menu"
+        ],
+        "extracted_terms": [
+            "menu"
+        ]
+    },
+    {
+        "id": "35709275#573688#1",
+        "text": "The french fries -- with the kalmata dip were terrific!",
+        "gold_terms": [
+            "french fries -- with the kalmata dip"
+        ],
+        "extracted_terms": [
+            "fries",
+            "kalmata dip"
+        ]
+    },
+    {
+        "id": "11349845#1188496#0",
+        "text": "Would you ever believe that when you complain about over an hour wait, when they tell you it will be 20-30 minutes, the manager tells the bartender to spill the drinks you just paid for?",
+        "gold_terms": [
+            "wait",
+            "manager",
+            "bartender",
+            "drinks"
+        ],
+        "extracted_terms": [
+            "manager",
+            "bartender",
+            "drinks"
+        ]
+    },
+    {
+        "id": "11313359#650269#5",
+        "text": "The boutique selection of wines covers a wide variety without being imposeing.",
+        "gold_terms": [
+            "boutique selection of wines"
+        ],
+        "extracted_terms": [
+            "boutique selection",
+            "wines",
+            "variety"
+        ]
+    },
+    {
+        "id": "32896492#738746#2",
+        "text": "They also have a great assortment of wraps if your not in the mood for traditional Mediterranean fare.",
+        "gold_terms": [
+            "assortment of wraps",
+            "traditional Mediterranean fare"
+        ],
+        "extracted_terms": [
+            "assortment",
+            "wraps",
+            "Mediterranean fare"
+        ]
+    },
+    {
+        "id": "11351816#1162694#1",
+        "text": "Fresh veggies, all sorts of middle eastern spreads, cheese and falafel, soup, fish, rice, root vegetables, a rice medley, some spinach thing, lamb kebabs, cheese baclava... soooo much fooood, and all of it delicious.",
+        "gold_terms": [
+            "Fresh veggies",
+            "middle eastern spreads",
+            "cheese",
+            "falafel",
+            "soup",
+            "fish",
+            "rice",
+            "root vegetables",
+            "rice medley",
+            "spinach thing",
+            "lamb kebabs",
+            "cheese baclava",
+            "fooood"
+        ],
+        "extracted_terms": [
+            "veggies",
+            "spreads",
+            "fooood"
+        ]
+    },
+    {
+        "id": "32405935#675215#2",
+        "text": "Disappointingly, their wonderful Saketini has been taken off the bar menu.",
+        "gold_terms": [
+            "Saketini",
+            "bar menu"
+        ],
+        "extracted_terms": [
+            "Saketini"
+        ]
+    },
+    {
+        "id": "35668286#0#0",
+        "text": "In Short The Black Sheep distinguishes itself from the Midtown pub herd with a look that's a mix of sports-bar butch and ornate kitsch.",
+        "gold_terms": [
+            "look"
+        ],
+        "extracted_terms": [
+            "Black Sheep",
+            "look",
+            "mix",
+            "bar butch",
+            "kitsch"
+        ]
+    },
+    {
+        "id": "11350031#590790#3",
+        "text": "I would definitely go back -- if only for some of those exotic martinis on the blackboard.",
+        "gold_terms": [
+            "martinis"
+        ],
+        "extracted_terms": [
+            "martinis"
+        ]
+    },
+    {
+        "id": "33060905#1138585#2",
+        "text": "then she made a fuss about not being able to add 1 or 2 chairs on either end of the table for additional people.",
+        "gold_terms": [
+            "chairs",
+            "table"
+        ],
+        "extracted_terms": [
+            "fuss",
+            "chairs",
+            "table"
+        ]
+    },
+    {
+        "id": "35693216#1233439#1",
+        "text": "The happy hour is so cheap, but that does not reflect the service or the atmosphere.",
+        "gold_terms": [
+            "happy hour",
+            "service",
+            "atmosphere"
+        ],
+        "extracted_terms": [
+            "service"
+        ]
+    },
+    {
+        "id": "33068909#1189415#2",
+        "text": "After waiting for almost an hour, the waiter brusquely told us he'd forgotten to give the kitchen our order.",
+        "gold_terms": [
+            "waiter",
+            "kitchen",
+            "waiting"
+        ],
+        "extracted_terms": [
+            "waiter",
+            "order"
+        ]
+    },
+    {
+        "id": "33070383#592089#0",
+        "text": "With all the mundane or mediocre places on 8th avenue it is nice to have one that is a step above in quaility and atmosphere.",
+        "gold_terms": [
+            "quaility",
+            "atmosphere"
+        ],
+        "extracted_terms": [
+            "places",
+            "avenue"
+        ]
+    },
+    {
+        "id": "32889544#0#0",
+        "text": "A mix of students and area residents crowd into this narrow, barely there space for its quick, tasty treats at dirt-cheap prices.",
+        "gold_terms": [
+            "space",
+            "prices",
+            "treats"
+        ],
+        "extracted_terms": [
+            "mix",
+            "students",
+            "space",
+            "treats",
+            "prices"
+        ]
+    },
+    {
+        "id": "35698240#574381#4",
+        "text": "Give it a try, menu is typical French but varied.",
+        "gold_terms": [
+            "menu"
+        ],
+        "extracted_terms": [
+            "try",
+            "menu"
+        ]
+    },
+    {
+        "id": "33064238#563983#1",
+        "text": "It gets crowded at lunchtime but there are lots of seats in back and everyone who works there is so nice.",
+        "gold_terms": [
+            "seats"
+        ],
+        "extracted_terms": [
+            "lunchtime",
+            "seats",
+            "back"
+        ]
+    },
+    {
+        "id": "11651065#413029#3",
+        "text": "but for the value, it was a great affordable spot to enjoy a fun night out with small group.",
+        "gold_terms": [
+            "value"
+        ],
+        "extracted_terms": [
+            "spot",
+            "group"
+        ]
+    },
+    {
+        "id": "36216551#1233442#1",
+        "text": "the negative reviews on city search are probably from jealous competing restaurants who realize they can't compete with Temple's entire positive attitude about the proper way to treat their customers and deliver top quality food.",
+        "gold_terms": [
+            "food",
+            "attitude"
+        ],
+        "extracted_terms": [
+            "reviews",
+            "city search",
+            "restaurants",
+            "attitude",
+            "customers",
+            "quality food"
+        ]
+    },
+    {
+        "id": "11351725#582163#4",
+        "text": "We ordered a glass of wine and were finished eating and paying before the wine came.",
+        "gold_terms": [
+            "glass of wine"
+        ],
+        "extracted_terms": [
+            "glass",
+            "wine"
+        ]
+    },
+    {
+        "id": "35720486#684689#0",
+        "text": "It was good, but none of the flavors WOW.",
+        "gold_terms": [
+            "flavors"
+        ],
+        "extracted_terms": [
+            "flavors",
+            "WOW"
+        ]
+    },
+    {
+        "id": "32938222#1552119#4",
+        "text": "Overall, this is a nice place to take a few friends to hang out at and the service is excellent.",
+        "gold_terms": [
+            "place",
+            "service"
+        ],
+        "extracted_terms": [
+            "place",
+            "service"
+        ]
+    },
+    {
+        "id": "32408649#945413#3",
+        "text": "Food is excellent quality for a good restaurant price.",
+        "gold_terms": [
+            "Food",
+            "price"
+        ],
+        "extracted_terms": [
+            "Food",
+            "quality",
+            "restaurant price"
+        ]
+    },
+    {
+        "id": "33106326#864352#1",
+        "text": "for about eleven bucks you get a gigantic burrito (or tacos), margarita, and dessert.",
+        "gold_terms": [
+            "burrito",
+            "tacos",
+            "margarita",
+            "dessert"
+        ],
+        "extracted_terms": [
+            "bucks",
+            "burrito"
+        ]
+    },
+    {
+        "id": "11351622#0#1",
+        "text": "The space is traditional in feel.",
+        "gold_terms": [
+            "space"
+        ],
+        "extracted_terms": [
+            "space",
+            "feel"
+        ]
+    },
+    {
+        "id": "33060905#1138585#1",
+        "text": "the restaurant was completely empty, but she gave me a dirty look and asked, no reservations?",
+        "gold_terms": [
+            "reservations"
+        ],
+        "extracted_terms": [
+            "restaurant",
+            "look",
+            "reservations"
+        ]
+    },
+    {
+        "id": "11538980#453602#1",
+        "text": "the food was mediocre to be kind - the interior is small and average - the owners are a tag-team of unpleasantries - so rude and snotty i actually let out a hearty guffaw whilst dining.",
+        "gold_terms": [
+            "food",
+            "interior",
+            "owners",
+            "dining"
+        ],
+        "extracted_terms": [
+            "food",
+            "interior",
+            "owners",
+            "tag team",
+            "unpleasantries",
+            "guffaw",
+            "dining"
+        ]
+    },
+    {
+        "id": "35196527#481646#3",
+        "text": "Good service, great food, good value, and never have to wait in line!",
+        "gold_terms": [
+            "service",
+            "food",
+            "value",
+            "wait"
+        ],
+        "extracted_terms": [
+            "service",
+            "food",
+            "value"
+        ]
+    },
+    {
+        "id": "35743460#0#3",
+        "text": "Offerings like hot cakes and the Egg McMuffin sandwich are available for breakfast.",
+        "gold_terms": [
+            "Egg McMuffin sandwich",
+            "hot cakes",
+            "breakfast"
+        ],
+        "extracted_terms": [
+            "Offerings",
+            "cakes",
+            "breakfast"
+        ]
+    },
+    {
+        "id": "36072604#1106889#0",
+        "text": "I have been going to this restaurant for years, in the past the service was average and the food inconsistant.",
+        "gold_terms": [
+            "service",
+            "food"
+        ],
+        "extracted_terms": [
+            "service"
+        ]
+    },
+    {
+        "id": "11567247#1415594#2",
+        "text": "The music was fascinating, but left room for conversation, and the bartender made superb drinks.",
+        "gold_terms": [
+            "music",
+            "bartender",
+            "drinks"
+        ],
+        "extracted_terms": [
+            "music",
+            "room",
+            "conversation",
+            "bartender",
+            "drinks"
+        ]
+    },
+    {
+        "id": "33070605#1232775#3",
+        "text": "rice dishes and noodle dishes rarely exceed $5 and add on a refreshing ice drink for $2 and you're set for the night!",
+        "gold_terms": [
+            "rice dishes",
+            "noodle dishes",
+            "ice drink"
+        ],
+        "extracted_terms": [
+            "rice dishes",
+            "dishes",
+            "ice drink"
+        ]
+    },
+    {
+        "id": "32899414#512291#3",
+        "text": "Cuisine is billed as asian fusion - doesn't meet the bill.",
+        "gold_terms": [
+            "Cuisine",
+            "bill",
+            "asian fusion",
+            "billed"
+        ],
+        "extracted_terms": [
+            "Cuisine",
+            "fusion",
+            "bill"
+        ]
+    },
+    {
+        "id": "11351622#0#3",
+        "text": "Creative dishes like king crab salad with passion fruit vinaigrette and fettuccine with grilled seafood in a rosemary-orange sauce are unexpected elements on an otherwise predictable bistro menu.",
+        "gold_terms": [
+            "dishes",
+            "king crab salad with passion fruit vinaigrette",
+            "fettuccine with grilled seafood in a rosemary-orange sauce",
+            "bistro menu"
+        ],
+        "extracted_terms": [
+            "dishes",
+            "crab salad",
+            "passion fruit vinaigrette",
+            "seafood",
+            "orange sauce",
+            "elements",
+            "menu"
+        ]
+    },
+    {
+        "id": "35170181#0#3",
+        "text": "Dishes denoted as \"Roy's Classics\" (marked on the menu with asterisks) are tried-and-true recipes, such as macadamia-crusted mahi mahi, or subtly sweet honey-mustard beef short ribs.",
+        "gold_terms": [
+            "Dishes",
+            "\"Roy's Classics\"",
+            "menu",
+            "recipes",
+            "macadamia-crusted mahi mahi",
+            "sweet honey-mustard beef short ribs"
+        ],
+        "extracted_terms": [
+            "Dishes",
+            "asterisks",
+            "recipes",
+            "mahi mahi",
+            "mustard beef",
+            "ribs"
+        ]
+    },
+    {
+        "id": "32893040#1716582#4",
+        "text": "The cold sesame noodles, which are a freebie when you order $10+, are delectable.",
+        "gold_terms": [
+            "cold sesame noodles"
+        ],
+        "extracted_terms": [
+            "sesame noodles",
+            "freebie"
+        ]
+    },
+    {
+        "id": "35177381#521555#0",
+        "text": "I came to fresh expecting a great meal, and all I got was marginally so-so food served in a restaurant that was just so freezing we couldn't enjoy eating.",
+        "gold_terms": [
+            "food",
+            "meal",
+            "served"
+        ],
+        "extracted_terms": [
+            "meal",
+            "food",
+            "restaurant"
+        ]
+    },
+    {
+        "id": "35886114#1249751#0",
+        "text": "The lone argentine chorizo appetizer at $8.95 was a heavy fennel flavored Italian sausage like the ones that sell for $2.99/lb at the store.",
+        "gold_terms": [
+            "argentine chorizo appetizer",
+            "fennel flavored Italian sausage"
+        ],
+        "extracted_terms": [
+            "chorizo appetizer",
+            "fennel",
+            "sausage"
+        ]
+    },
+    {
+        "id": "33059678#631861#0",
+        "text": "I went to Swiftys with some friends of the family and we had a very nice dinner, but nothing amazing.",
+        "gold_terms": [
+            "dinner"
+        ],
+        "extracted_terms": [
+            "dinner"
+        ]
+    },
+    {
+        "id": "32867472#663531#2",
+        "text": "Best Chinese on the Upper East, prompt delivery, good value.",
+        "gold_terms": [
+            "delivery",
+            "value"
+        ],
+        "extracted_terms": [
+            "Upper East",
+            "delivery",
+            "value"
+        ]
+    },
+    {
+        "id": "32894966#1727613#8",
+        "text": "Most of the sandwiches are made with soy mayonaise which is actually pretty good.",
+        "gold_terms": [
+            "sandwiches",
+            "soy mayonaise"
+        ],
+        "extracted_terms": [
+            "sandwiches",
+            "soy mayonaise"
+        ]
+    },
+    {
+        "id": "33060905#1138585#0",
+        "text": "i went in one day asking for a table for a group and was greeted by a very rude hostess.",
+        "gold_terms": [
+            "hostess",
+            "table"
+        ],
+        "extracted_terms": [
+            "group",
+            "hostess"
+        ]
+    },
+    {
+        "id": "35196527#481646#4",
+        "text": "It's worthwhile to take a cab to Chelsea just for an awesome dinner at My Chelsea.",
+        "gold_terms": [
+            "dinner"
+        ],
+        "extracted_terms": [
+            "cab",
+            "dinner",
+            "My Chelsea"
+        ]
+    },
+    {
+        "id": "35709337#1579632#2",
+        "text": "Not only is the food authentic, but the staff here are practically off-the-boat, they are young and hip and know what they are doing when it comes to food and wine.",
+        "gold_terms": [
+            "food",
+            "staff",
+            "food",
+            "wine"
+        ],
+        "extracted_terms": [
+            "food authentic",
+            "staff",
+            "hip"
+        ]
+    },
+    {
+        "id": "35938288#666236#1",
+        "text": "It has good music, nice tapas, an interesting selection of wines (primarily Spanish) and a lowkey hip neighborhood clientele.",
+        "gold_terms": [
+            "music",
+            "tapas",
+            "selection of wines (primarily Spanish)",
+            "clientele"
+        ],
+        "extracted_terms": [
+            "music",
+            "tapas",
+            "selection",
+            "wines"
+        ]
+    },
+    {
+        "id": "32867472#663531#1",
+        "text": "The food is great, I love their dumplings, cold sesame noodles, chicken and shrimp dishs.",
+        "gold_terms": [
+            "food",
+            "dumplings",
+            "cold sesame noodles",
+            "chicken",
+            "shrimp dishs"
+        ],
+        "extracted_terms": [
+            "food",
+            "dumplings",
+            "sesame"
+        ]
+    },
+    {
+        "id": "11484031#1129679#2",
+        "text": "And the food, well the food will keep you coming back.",
+        "gold_terms": [
+            "food",
+            "food"
+        ],
+        "extracted_terms": [
+            "food"
+        ]
+    },
+    {
+        "id": "11351819#985076#2",
+        "text": "Waiting three hours before getting our entrees was a treat as well.",
+        "gold_terms": [
+            "entrees",
+            "Waiting"
+        ],
+        "extracted_terms": [
+            "entrees",
+            "treat"
+        ]
+    },
+    {
+        "id": "15069510#648179#4",
+        "text": "It's the conversations that make this a fun place to be.",
+        "gold_terms": [
+            "place"
+        ],
+        "extracted_terms": [
+            "conversations",
+            "place"
+        ]
+    },
+    {
+        "id": "11351451#805713#2",
+        "text": "My gf's duck confitte was very solid as well, although i have little base of reference.",
+        "gold_terms": [
+            "duck confitte"
+        ],
+        "extracted_terms": [
+            "duck confitte",
+            "base",
+            "reference"
+        ]
+    },
+    {
+        "id": "35695422#1464305#2",
+        "text": "The wine list was superb, our tapas delightful, and the quiet atmosphere perfect for good conversation.",
+        "gold_terms": [
+            "wine list",
+            "tapas",
+            "atmosphere"
+        ],
+        "extracted_terms": [
+            "wine list",
+            "tapas",
+            "atmosphere",
+            "conversation"
+        ]
+    },
+    {
+        "id": "11313316#1234433#3",
+        "text": "You can eat gourmet food at a fast food price.",
+        "gold_terms": [
+            "price",
+            "food"
+        ],
+        "extracted_terms": [
+            "gourmet food",
+            "food price"
+        ]
+    },
+    {
+        "id": "11417054#1062693#1",
+        "text": "I've eaten at all three locations and I always love, love the food, the service is always wonderful and the prices are really reasonable.",
+        "gold_terms": [
+            "food",
+            "service",
+            "prices"
+        ],
+        "extracted_terms": [
+            "food",
+            "service",
+            "prices"
+        ]
+    },
+    {
+        "id": "35693083#822138#0",
+        "text": "Not because I was pregnant, but the food here is always delicious.",
+        "gold_terms": [
+            "food"
+        ],
+        "extracted_terms": [
+            "food"
+        ]
+    },
+    {
+        "id": "11351625#909535#0",
+        "text": "Had a great meal there this weekend before heading to the movies!",
+        "gold_terms": [
+            "meal"
+        ],
+        "extracted_terms": [
+            "meal"
+        ]
+    },
+    {
+        "id": "15094232#1295193#0",
+        "text": "We had a birthday party here recently and the food and service was amazing.",
+        "gold_terms": [
+            "food",
+            "service"
+        ],
+        "extracted_terms": [
+            "birthday party",
+            "food"
+        ]
+    },
+    {
+        "id": "35171678#484493#1",
+        "text": "the dinner menu offers a variety of great entrees, including fresh seafood and huge steaks, there's also a couple of non-meat alternatives.",
+        "gold_terms": [
+            "dinner menu",
+            "entrees",
+            "seafood",
+            "steaks",
+            "non-meat alternatives"
+        ],
+        "extracted_terms": [
+            "dinner menu",
+            "variety",
+            "entrees",
+            "seafood",
+            "steaks",
+            "couple",
+            "alternatives"
+        ]
+    },
+    {
+        "id": "11482070#503858#0",
+        "text": "This place has the strangest menu and the restaurants tries too hard to make fancy food.",
+        "gold_terms": [
+            "menu",
+            "food"
+        ],
+        "extracted_terms": [
+            "place",
+            "menu",
+            "restaurants",
+            "food"
+        ]
+    },
+    {
+        "id": "32443281#959917#3",
+        "text": "The appetizers are ok, but the service is slow.",
+        "gold_terms": [
+            "appetizers",
+            "service"
+        ],
+        "extracted_terms": [
+            "appetizers",
+            "service"
+        ]
+    },
+    {
+        "id": "11359717#1138929#5",
+        "text": "the food - not worth the price.",
+        "gold_terms": [
+            "food",
+            "price"
+        ],
+        "extracted_terms": [
+            "food"
+        ]
+    },
+    {
+        "id": "11302357#835238#0",
+        "text": "What can you say about a place where the waitress brings out the wrong entree, then verbally assaults your 80 year old grandmother and gives her lip about sending it back (which she did politely, by the way).",
+        "gold_terms": [
+            "waitress",
+            "entree"
+        ],
+        "extracted_terms": [
+            "place",
+            "waitress",
+            "grandmother",
+            "lip"
+        ]
+    },
+    {
+        "id": "11351762#644011#2",
+        "text": "The prices are not terrible.",
+        "gold_terms": [
+            "prices"
+        ],
+        "extracted_terms": [
+            "prices"
+        ]
+    },
+    {
+        "id": "33071731#1007204#6",
+        "text": "15% gratuity automatically added to the bill.",
+        "gold_terms": [
+            "bill",
+            "gratuity"
+        ],
+        "extracted_terms": [
+            "% gratuity"
+        ]
+    },
+    {
+        "id": "35177381#521555#3",
+        "text": "The halibut cheek appetizer came with a generous portion of foie gras, but that's about the only positive thing I can say about the meal.",
+        "gold_terms": [
+            "halibut cheek appetizer",
+            "portion of foie gras"
+        ],
+        "extracted_terms": [
+            "halibut cheek appetizer",
+            "portion",
+            "gras"
+        ]
+    },
+    {
+        "id": "33061445#591371#3",
+        "text": "Food is excellent and they also have empenadas and plaintains which are good for an afternoon snack.",
+        "gold_terms": [
+            "Food",
+            "empenadas",
+            "plaintains",
+            "afternoon snack"
+        ],
+        "extracted_terms": [
+            "Food",
+            "empenadas",
+            "plaintains",
+            "afternoon snack"
+        ]
+    },
+    {
+        "id": "13383936#420974#3",
+        "text": "Both a number of the appetizer and pasta specials were amazing.",
+        "gold_terms": [
+            "pasta specials",
+            "appetizer"
+        ],
+        "extracted_terms": [
+            "number",
+            "specials"
+        ]
+    },
+    {
+        "id": "35743460#0#2",
+        "text": "All-time favorites include the Big Mac, Chicken McNuggets, Filet-O-Fish sandwich and McDonald's famous french fries; lighter options like entree-sized salads are also available.",
+        "gold_terms": [
+            "Big Mac",
+            "Chicken McNuggets",
+            "Filet-O-Fish sandwich",
+            "McDonald's famous french fries",
+            "entree-sized salads"
+        ],
+        "extracted_terms": [
+            "time favorites",
+            "Big Mac",
+            "fries",
+            "options",
+            "salads"
+        ]
+    },
+    {
+        "id": "11350539#680470#2",
+        "text": "It's a basic pizza joint, not much to look at, but the pizza is what I go for.",
+        "gold_terms": [
+            "pizza"
+        ],
+        "extracted_terms": [
+            "pizza joint",
+            "pizza"
+        ]
+    },
+    {
+        "id": "35393632#1591698#3",
+        "text": "Tables are close, so you better be comfortable bumping elbows with other patrons.",
+        "gold_terms": [
+            "Tables"
+        ],
+        "extracted_terms": [
+            "Tables",
+            "bumping elbows",
+            "patrons"
+        ]
+    },
+    {
+        "id": "32894522#1633452#0",
+        "text": "Was her Monday for lunch - was working on a film in the area - and found this rare jewel.",
+        "gold_terms": [
+            "lunch"
+        ],
+        "extracted_terms": [
+            "area",
+            "jewel"
+        ]
+    },
+    {
+        "id": "11359767#969393#1",
+        "text": "Not too much so, but enough that there's a great scene.",
+        "gold_terms": [
+            "scene"
+        ],
+        "extracted_terms": [
+            "scene"
+        ]
+    },
+    {
+        "id": "35668126#536759#4",
+        "text": "Dug the blue bar area too.",
+        "gold_terms": [
+            "blue bar area"
+        ],
+        "extracted_terms": [
+            "bar area"
+        ]
+    },
+    {
+        "id": "35390148#588852#0",
+        "text": "I got the opportunity to dine at your establishment again a few weeks ago, I was in your upstrairs dining area.",
+        "gold_terms": [
+            "upstrairs dining area"
+        ],
+        "extracted_terms": [
+            "opportunity"
+        ]
+    },
+    {
+        "id": "35509422#0#4",
+        "text": "Meat-phobes are in luck with the extraordinary veggie burger, made from a distinctive blend of chickpeas, carrots and other vegetables and spices.",
+        "gold_terms": [
+            "veggie burger",
+            "chickpeas",
+            "carrots",
+            "vegetables",
+            "spices"
+        ],
+        "extracted_terms": [
+            "Meat phobes",
+            "veggie burger",
+            "blend",
+            "chickpeas",
+            "vegetables"
+        ]
+    },
+    {
+        "id": "11351521#768768#1",
+        "text": "At peak times, the restaurant is overcrowded and tables are uncomfortably close.",
+        "gold_terms": [
+            "tables"
+        ],
+        "extracted_terms": [
+            "restaurant",
+            "tables"
+        ]
+    },
+    {
+        "id": "35158410#1207085#3",
+        "text": "The service was on point - what else you would expect from a Ritz?",
+        "gold_terms": [
+            "service"
+        ],
+        "extracted_terms": [
+            "service"
+        ]
+    },
+    {
+        "id": "11351399#0#7",
+        "text": "Menus feature seasonal picks, like sweet corn-foie gras brulee.",
+        "gold_terms": [
+            "Menus",
+            "sweet corn-foie gras brulee"
+        ],
+        "extracted_terms": [
+            "Menus",
+            "picks",
+            "foie gras brulee"
+        ]
+    },
+    {
+        "id": "11351399#0#6",
+        "text": "Innovations are just as assured, from the simple Carinthia cheese ravioli with wild mushrooms to the caviar-topped sturgeon, beautifully matched with a bright green spinach-vodka sauce.",
+        "gold_terms": [
+            "Carinthia cheese ravioli with wild mushrooms",
+            "caviar-topped sturgeon",
+            "green spinach-vodka sauce"
+        ],
+        "extracted_terms": [
+            "Innovations",
+            "Carinthia cheese ravioli",
+            "mushrooms",
+            "sturgeon",
+            "vodka sauce"
+        ]
+    },
+    {
+        "id": "32894522#1633452#3",
+        "text": "And these are not small, wimpy fast food type burgers - these are real, full sized patties.",
+        "gold_terms": [
+            "burgers",
+            "patties"
+        ],
+        "extracted_terms": [
+            "food",
+            "type burgers",
+            "patties"
+        ]
+    },
+    {
+        "id": "32896492#738746#1",
+        "text": "There restaurant is very casual, but perfect for lunch, and their delivery service is always very fast.",
+        "gold_terms": [
+            "lunch",
+            "delivery service"
+        ],
+        "extracted_terms": [
+            "restaurant",
+            "lunch",
+            "delivery service"
+        ]
+    },
+    {
+        "id": "12036269#580745#4",
+        "text": "Chinatown definitely has better quality with cheaper prices.",
+        "gold_terms": [
+            "quality",
+            "prices"
+        ],
+        "extracted_terms": [
+            "Chinatown",
+            "quality",
+            "prices"
+        ]
+    },
+    {
+        "id": "11351328#1638529#4",
+        "text": "I had to flag down a third staff person for a fork... so now it's goodbye Little RUDE Pie Company.",
+        "gold_terms": [
+            "staff person",
+            "fork"
+        ],
+        "extracted_terms": [
+            "RUDE Pie Company"
+        ]
+    },
+    {
+        "id": "33068734#650934#1",
+        "text": "Go with the specials, and stay away from the salmon.",
+        "gold_terms": [
+            "specials",
+            "salmon"
+        ],
+        "extracted_terms": []
+    },
+    {
+        "id": "33068734#650934#2",
+        "text": "The pastas were pretty good.",
+        "gold_terms": [
+            "pastas"
+        ],
+        "extracted_terms": [
+            "pastas"
+        ]
+    },
+    {
+        "id": "33068734#650934#3",
+        "text": "Atmosphere is a bore.",
+        "gold_terms": [
+            "Atmosphere"
+        ],
+        "extracted_terms": [
+            "Atmosphere",
+            "bore"
+        ]
+    },
+    {
+        "id": "33070532#604874#0",
+        "text": "The decor is what initially got me in the door.",
+        "gold_terms": [
+            "decor"
+        ],
+        "extracted_terms": [
+            "decor"
+        ]
+    },
+    {
+        "id": "11351745#499992#0",
+        "text": "The wait staff was very attentive and polite.",
+        "gold_terms": [
+            "wait staff"
+        ],
+        "extracted_terms": [
+            "wait staff"
+        ]
+    },
+    {
+        "id": "35717889#579150#0",
+        "text": "Great restaurant, and even greater food!",
+        "gold_terms": [
+            "food"
+        ],
+        "extracted_terms": [
+            "restaurant",
+            "food"
+        ]
+    },
+    {
+        "id": "35717889#579150#1",
+        "text": "The dishes are remarkably tasty and such a cozy and intimate place!",
+        "gold_terms": [
+            "dishes",
+            "place"
+        ],
+        "extracted_terms": [
+            "dishes",
+            "place"
+        ]
+    },
+    {
+        "id": "35717889#579150#2",
+        "text": "Save room for the desserts! ;-)",
+        "gold_terms": [
+            "desserts"
+        ],
+        "extracted_terms": [
+            "desserts"
+        ]
+    },
+    {
+        "id": "11351682#1496136#0",
+        "text": "I love the simplicity and respect which was given to the food, as well the staff was freindly and knowledgable.",
+        "gold_terms": [
+            "food",
+            "staff"
+        ],
+        "extracted_terms": [
+            "simplicity",
+            "staff"
+        ]
+    },
+    {
+        "id": "11504679#821993#0",
+        "text": "Service was good and so was the atmosphere.",
+        "gold_terms": [
+            "Service",
+            "atmosphere"
+        ],
+        "extracted_terms": [
+            "Service",
+            "atmosphere"
+        ]
+    },
+    {
+        "id": "11504679#821993#1",
+        "text": "MY date and I both ordered the Branzini and both felt the fish was very average.",
+        "gold_terms": [
+            "Branzini",
+            "fish"
+        ],
+        "extracted_terms": [
+            "Branzini",
+            "fish"
+        ]
+    },
+    {
+        "id": "11349760#848056#1",
+        "text": "The food was good, the service prompt, and the price very reasonable.",
+        "gold_terms": [
+            "food",
+            "service",
+            "price"
+        ],
+        "extracted_terms": [
+            "food",
+            "service prompt",
+            "price"
+        ]
+    },
+    {
+        "id": "35704115#614067#0",
+        "text": "Wonderful menu, warm inviting ambiance, great service the FOOD keeps me coming back!",
+        "gold_terms": [
+            "menu",
+            "ambiance",
+            "service",
+            "FOOD"
+        ],
+        "extracted_terms": [
+            "menu",
+            "inviting ambiance",
+            "service",
+            "FOOD"
+        ]
+    },
+    {
+        "id": "33061498#586991#0",
+        "text": "Great food, good wine and an excellent host.",
+        "gold_terms": [
+            "food",
+            "wine",
+            "host"
+        ],
+        "extracted_terms": [
+            "food",
+            "wine",
+            "host"
+        ]
+    },
+    {
+        "id": "11313392#560011#1",
+        "text": "Pizzas were excellent in addition to appetizers and main courses.",
+        "gold_terms": [
+            "Pizzas",
+            "appetizers",
+            "main courses"
+        ],
+        "extracted_terms": [
+            "Pizzas",
+            "appetizers",
+            "courses"
+        ]
+    },
+    {
+        "id": "11313392#560011#2",
+        "text": "Definitely try the calamari, any pasta, or even the Sliced steak entree.",
+        "gold_terms": [
+            "calamari",
+            "pasta",
+            "Sliced steak entree"
+        ],
+        "extracted_terms": [
+            "calamari",
+            "steak"
+        ]
+    },
+    {
+        "id": "11513049#499488#4",
+        "text": "The caeser salad was great.",
+        "gold_terms": [
+            "caeser salad"
+        ],
+        "extracted_terms": [
+            "caeser salad"
+        ]
+    },
+    {
+        "id": "11513049#499488#5",
+        "text": "The fried calamari was even better!",
+        "gold_terms": [
+            "fried calamari"
+        ],
+        "extracted_terms": [
+            "calamari"
+        ]
+    },
+    {
+        "id": "11513049#499488#0",
+        "text": "The food was good overall.",
+        "gold_terms": [
+            "food"
+        ],
+        "extracted_terms": [
+            "food"
+        ]
+    },
+    {
+        "id": "11660480#640405#1",
+        "text": "The food was outstanding and the service was tops.",
+        "gold_terms": [
+            "food",
+            "service"
+        ],
+        "extracted_terms": [
+            "food",
+            "service"
+        ]
+    },
+    {
+        "id": "35682567#1590699#1",
+        "text": "The portions are very large and the service is fantastic!!",
+        "gold_terms": [
+            "portions",
+            "service"
+        ],
+        "extracted_terms": [
+            "portions",
+            "service"
+        ]
+    },
+    {
+        "id": "35682567#1590699#2",
+        "text": "I recomend the chicken milanese.",
+        "gold_terms": [
+            "chicken milanese"
+        ],
+        "extracted_terms": [
+            "chicken milanese"
+        ]
+    },
+    {
+        "id": "35698333#556353#0",
+        "text": "excellent tapas at great prices, romantic, small but not overly crowed, excellent",
+        "gold_terms": [
+            "tapas",
+            "prices"
+        ],
+        "extracted_terms": [
+            "tapas",
+            "prices"
+        ]
+    },
+    {
+        "id": "33072753#1351349#0",
+        "text": "The chocolate raspberry cake is heavenly- not too sweet, but full of flavor.",
+        "gold_terms": [
+            "chocolate raspberry cake",
+            "flavor"
+        ],
+        "extracted_terms": [
+            "chocolate raspberry cake",
+            "flavor"
+        ]
+    },
+    {
+        "id": "11651310#581605#1",
+        "text": "Our waiter was helpful and charming, the food was perfect, and the wine was good, too.",
+        "gold_terms": [
+            "waiter",
+            "food",
+            "wine"
+        ],
+        "extracted_terms": [
+            "waiter",
+            "food",
+            "wine"
+        ]
+    },
+    {
+        "id": "11610050#517598#0",
+        "text": "I HAVE NEVER HAD A BAD MEAL(OR BAD SERVICE )@ PIGALLE.",
+        "gold_terms": [
+            "MEAL",
+            "SERVICE"
+        ],
+        "extracted_terms": [
+            "MEAL(OR BAD SERVICE"
+        ]
+    },
+    {
+        "id": "35739302#844266#0",
+        "text": "Best hot dogs in the tri-state area.",
+        "gold_terms": [
+            "hot dogs"
+        ],
+        "extracted_terms": [
+            "dogs",
+            "area"
+        ]
+    },
+    {
+        "id": "11563005#745685#2",
+        "text": "The service was very attentive and very generous.",
+        "gold_terms": [
+            "service"
+        ],
+        "extracted_terms": [
+            "service"
+        ]
+    },
+    {
+        "id": "11563005#745685#3",
+        "text": "We had tons of great food, wine, and desserts.",
+        "gold_terms": [
+            "food",
+            "wine",
+            "desserts"
+        ],
+        "extracted_terms": [
+            "tons",
+            "food"
+        ]
+    },
+    {
+        "id": "11563005#745685#4",
+        "text": "Really Lovely dining experience in the midst of buzzing midtown area.",
+        "gold_terms": [
+            "dining experience"
+        ],
+        "extracted_terms": [
+            "dining experience",
+            "midst",
+            "area"
+        ]
+    },
+    {
+        "id": "11570675#1355721#1",
+        "text": "The food really isn't very good and the service is terrible.",
+        "gold_terms": [
+            "food",
+            "service"
+        ],
+        "extracted_terms": [
+            "food",
+            "service"
+        ]
+    },
+    {
+        "id": "11463275#424927#1",
+        "text": "Not only do they have the best escargot in town,they always try to accomodate our toddler.",
+        "gold_terms": [
+            "escargot"
+        ],
+        "extracted_terms": [
+            "escargot",
+            "town",
+            "toddler"
+        ]
+    },
+    {
+        "id": "11408946#789662#1",
+        "text": "Between my guest and I, we sampled at least 80% of the menu, and they were all hits.",
+        "gold_terms": [
+            "menu"
+        ],
+        "extracted_terms": [
+            "%",
+            "menu",
+            "hits"
+        ]
+    },
+    {
+        "id": "11408946#789662#3",
+        "text": "The Deco and ambiance was really romantic.",
+        "gold_terms": [
+            "Deco",
+            "ambiance"
+        ],
+        "extracted_terms": [
+            "Deco"
+        ]
+    },
+    {
+        "id": "32444534#501179#2",
+        "text": "Just go in and sample the greatest french food west of Daniel.",
+        "gold_terms": [
+            "french food"
+        ],
+        "extracted_terms": [
+            "food west",
+            "Daniel"
+        ]
+    },
+    {
+        "id": "33068425#562449#1",
+        "text": "For someone who used to hate Indian food, Baluchi's has changed my mid.",
+        "gold_terms": [
+            "Indian food"
+        ],
+        "extracted_terms": [
+            "food",
+            "Baluchi",
+            "mid"
+        ]
+    },
+    {
+        "id": "33068425#562449#3",
+        "text": "Finally a curry that I can eat, enjoy and not suffer from gastritis from 3 hours later.",
+        "gold_terms": [
+            "curry"
+        ],
+        "extracted_terms": [
+            "curry"
+        ]
+    },
+    {
+        "id": "33068425#562449#5",
+        "text": "All are GREAT - poori, naan, paratha all FRESH.",
+        "gold_terms": [
+            "poori",
+            "naan",
+            "paratha"
+        ],
+        "extracted_terms": [
+            "GREAT poori"
+        ]
+    },
+    {
+        "id": "33068425#562449#4 ",
+        "text": "Try the homemade breads.",
+        "gold_terms": [
+            "homemade breads"
+        ],
+        "extracted_terms": [
+            "breads"
+        ]
+    },
+    {
+        "id": "35703223#626682#0",
+        "text": "This place has beautiful sushi, and it's delicious CHEAP.",
+        "gold_terms": [
+            "sushi"
+        ],
+        "extracted_terms": [
+            "place",
+            "sushi"
+        ]
+    },
+    {
+        "id": "35703223#626682#1",
+        "text": "It also has lots of other Korean dishes that are affordable and just as yummy.",
+        "gold_terms": [
+            "Korean dishes"
+        ],
+        "extracted_terms": [
+            "dishes"
+        ]
+    },
+    {
+        "id": "11351741#1733901#0",
+        "text": "I went for restaurant week and ordered off the prix fixe menu",
+        "gold_terms": [
+            "prix fixe menu"
+        ],
+        "extracted_terms": [
+            "prix fixe menu"
+        ]
+    },
+    {
+        "id": "32857960#1320058#5",
+        "text": "Not only was the waiter efficient and courteous, but also extremely helpful.",
+        "gold_terms": [
+            "waiter"
+        ],
+        "extracted_terms": []
+    },
+    {
+        "id": "35701421#583735#2",
+        "text": "This place is classy, chic, the service is warm and hospitable, and the food is outstanding.",
+        "gold_terms": [
+            "place",
+            "service",
+            "food"
+        ],
+        "extracted_terms": [
+            "place",
+            "service",
+            "food"
+        ]
+    },
+    {
+        "id": "32864873#582572#0",
+        "text": "Great burgers, grilled cheeses and french fries.",
+        "gold_terms": [
+            "burgers",
+            "grilled cheeses",
+            "french fries"
+        ],
+        "extracted_terms": [
+            "burgers",
+            "cheeses",
+            "fries"
+        ]
+    },
+    {
+        "id": "11351354#812637#0",
+        "text": "The Yellowfin Tuna and Calf's liver are my favorites!",
+        "gold_terms": [
+            "Yellowfin Tuna",
+            "Calf's liver"
+        ],
+        "extracted_terms": [
+            "Yellowfin Tuna",
+            "favorites"
+        ]
+    },
+    {
+        "id": "11538980#1053497#1",
+        "text": "Sushi so fresh that it crunches in your mouth.",
+        "gold_terms": [
+            "Sushi"
+        ],
+        "extracted_terms": []
+    },
+    {
+        "id": "11538980#1053497#4",
+        "text": "But make sure you have enough room on your credit card as the bill will leave a big dent in your wallet.",
+        "gold_terms": [
+            "bill"
+        ],
+        "extracted_terms": [
+            "room",
+            "credit card",
+            "bill",
+            "dent"
+        ]
+    },
+    {
+        "id": "35158410#1207085#2",
+        "text": "They bring a sauce cart up to your table and offer you up to 7 or 8 choices of sauces for your steak (I tried them ALL).",
+        "gold_terms": [
+            "steak",
+            "choices of sauces",
+            "sauce cart",
+            "table"
+        ],
+        "extracted_terms": [
+            "sauce cart",
+            "choices",
+            "sauces"
+        ]
+    },
+    {
+        "id": "15094232#1295193#2",
+        "text": "Not only was the sushi fresh, they also served other entrees allowed each guest something to choose from and we all left happy (try the duck!",
+        "gold_terms": [
+            "sushi",
+            "duck",
+            "entrees"
+        ],
+        "extracted_terms": [
+            "sushi fresh",
+            "entrees",
+            "duck"
+        ]
+    },
+    {
+        "id": "32894267#698671#5",
+        "text": "good variety but nothing surprising.",
+        "gold_terms": [
+            "variety"
+        ],
+        "extracted_terms": [
+            "variety"
+        ]
+    },
+    {
+        "id": "11351328#1638529#2",
+        "text": "After I paid for my purchase, I noticed they had not given me utensils so I could eat my pie.",
+        "gold_terms": [
+            "utensils",
+            "pie"
+        ],
+        "extracted_terms": [
+            "utensils",
+            "pie"
+        ]
+    },
+    {
+        "id": "11350539#680470#6",
+        "text": "Likewise if you like really thin crust or really big slices then Nick and Joe's may not be your favorite.",
+        "gold_terms": [
+            "thin crust",
+            "slices"
+        ],
+        "extracted_terms": [
+            "crust",
+            "slices",
+            "Nick"
+        ]
+    },
+    {
+        "id": "33071731#1007204#2",
+        "text": "No green beans, no egg, no anchovy dressing, no nicoise olives, no red onion.",
+        "gold_terms": [
+            "green beans",
+            "egg",
+            "anchovy dressing",
+            "nicoise olives",
+            "red onion"
+        ],
+        "extracted_terms": [
+            "beans",
+            "onion"
+        ]
+    },
+    {
+        "id": "32938896#0#2",
+        "text": "Build a meal with side orders like Amazin' Greens salads, Buffalo Chicken Kickers and Cinna Stix.",
+        "gold_terms": [
+            "meal",
+            "Amazin' Greens salads",
+            "Buffalo Chicken Kickers",
+            "Cinna Stix",
+            "side orders"
+        ],
+        "extracted_terms": [
+            "meal",
+            "side orders",
+            "Greens salads"
+        ]
+    },
+    {
+        "id": "33070588#0#2",
+        "text": "Thick fries, meaty chili and stuffed baked potatoes round out a menu that includes a cool, ultra-thick chocolate Frosty.",
+        "gold_terms": [
+            "fries",
+            "meaty chili",
+            "stuffed baked potatoes",
+            "menu",
+            "chocolate Frosty"
+        ],
+        "extracted_terms": [
+            "fries",
+            "potatoes",
+            "menu",
+            "chocolate Frosty"
+        ]
+    },
+    {
+        "id": "11482070#503858#2",
+        "text": "I always find myself asking the waiter to make something bland and different than what is on the menu.",
+        "gold_terms": [
+            "waiter",
+            "menu"
+        ],
+        "extracted_terms": [
+            "waiter"
+        ]
+    },
+    {
+        "id": "32936760#1397861#8",
+        "text": "Good cake BUT: it was not the best cake i've ever had, and definately not worth standing outside on the sidewalk being herded like cattle by indifferent and overworked employees.",
+        "gold_terms": [
+            "cake",
+            "employees"
+        ],
+        "extracted_terms": [
+            "cake",
+            "employees"
+        ]
+    },
+    {
+        "id": "35720486#684689#1",
+        "text": "The closest that I got was the Cherry Marscapone, but they were out of it that day.",
+        "gold_terms": [
+            "Cherry Marscapone"
+        ],
+        "extracted_terms": [
+            "Cherry Marscapone"
+        ]
+    },
+    {
+        "id": "35719198#0#3",
+        "text": "The homage to India is most evident in the delectable roti canai appetizer, a fried pancake served with pungent curry dipping sauce, while the mango chicken offers a surprisingly sophisticated, fresh take on sweet-and-sour.",
+        "gold_terms": [
+            "roti canai appetizer",
+            "mango chicken",
+            "fried pancake served with pungent curry dipping sauce"
+        ],
+        "extracted_terms": [
+            "homage",
+            "India",
+            "roti",
+            "pancake",
+            "curry",
+            "mango chicken",
+            "take"
+        ]
+    },
+    {
+        "id": "33507331#1177339#1",
+        "text": "It doesn't look like much on the outside, but the minute you walk inside, it's a whole other atmosphere.",
+        "gold_terms": [
+            "outside",
+            "atmosphere"
+        ],
+        "extracted_terms": [
+            "outside",
+            "atmosphere"
+        ]
+    },
+    {
+        "id": "32935729#785247#3",
+        "text": "The ground chickpea soup we sampled as a starter tasted somewhat thin.",
+        "gold_terms": [
+            "ground chickpea soup",
+            "starter"
+        ],
+        "extracted_terms": [
+            "ground chickpea soup",
+            "starter"
+        ]
+    },
+    {
+        "id": "35709141#1107179#3",
+        "text": "We requested they re-slice the sushi, and it was returned to us in small cheese-like cubes.",
+        "gold_terms": [
+            "sushi"
+        ],
+        "extracted_terms": [
+            "sushi",
+            "cubes"
+        ]
+    },
+    {
+        "id": "11351354#412616#1",
+        "text": "The service, however, is a peg or two below the quality of food (horrible bartenders), and the clientele, for the most part, are rowdy, loud-mouthed commuters (this could explain the bad attitudes from the staff) getting loaded for an AC/DC concert or a Knicks game.",
+        "gold_terms": [
+            "service",
+            "quality of food",
+            "bartenders",
+            "clientele",
+            "staff"
+        ],
+        "extracted_terms": [
+            "service",
+            "peg",
+            "quality",
+            "food",
+            "bartenders",
+            "clientele",
+            "commuters",
+            "attitudes",
+            "staff"
+        ]
+    },
+    {
+        "id": "11349840#433070#8",
+        "text": "If you're in the neighborhood, definitely stop by for a great meal.",
+        "gold_terms": [
+            "meal"
+        ],
+        "extracted_terms": [
+            "meal"
+        ]
+    },
+    {
+        "id": "11349840#433070#7",
+        "text": "Unfortunately, with our show tickets, we didn't have time to sample any desserts.",
+        "gold_terms": [
+            "desserts"
+        ],
+        "extracted_terms": [
+            "desserts"
+        ]
+    },
+    {
+        "id": "35391416#500259#5",
+        "text": "Make more tables- perhaps a rooftop bar?",
+        "gold_terms": [
+            "tables",
+            "rooftop bar"
+        ],
+        "extracted_terms": [
+            "rooftop bar"
+        ]
+    },
+    {
+        "id": "32944704#492723#1",
+        "text": "The decoration was feeling like we was on the Cairo, actually the street is part of that adventure.",
+        "gold_terms": [
+            "decoration"
+        ],
+        "extracted_terms": [
+            "decoration",
+            "street",
+            "adventure"
+        ]
+    },
+    {
+        "id": "32950007#1320096#2",
+        "text": "Although small, it has beautiful ambience, excellent food (the catfish is delicious - if ya don't mind it a lil salty) and attentive service.",
+        "gold_terms": [
+            "ambience",
+            "food",
+            "catfish",
+            "service"
+        ],
+        "extracted_terms": [
+            "ambience",
+            "food",
+            "catfish",
+            "service"
+        ]
+    },
+    {
+        "id": "11350033#1264371#3",
+        "text": "I didn't go there for food so I can't comment.",
+        "gold_terms": [
+            "food"
+        ],
+        "extracted_terms": []
+    },
+    {
+        "id": "11660930#655010#4",
+        "text": "Stick to the items the place does best, brisket, ribs, wings, cajun shrimp is good, not great.",
+        "gold_terms": [
+            "brisket",
+            "ribs",
+            "wings",
+            "cajun shrimp"
+        ],
+        "extracted_terms": [
+            "items",
+            "place",
+            "brisket",
+            "cajun shrimp"
+        ]
+    },
+    {
+        "id": "35509422#0#0",
+        "text": "Hip boutiques and bars on Ludlow add to the artsy, laid-back atmosphere at this Israeli-style takeout and eat-in burger joint.",
+        "gold_terms": [
+            "atmosphere"
+        ],
+        "extracted_terms": [
+            "Hip boutiques",
+            "Ludlow",
+            "atmosphere",
+            "style"
+        ]
+    },
+    {
+        "id": "35509422#0#1",
+        "text": "Young neighborhood trendies graze at the counter during the day, while chic, art-house drinkers with heavy doses of the munchies pile in late at night.",
+        "gold_terms": [
+            "counter"
+        ],
+        "extracted_terms": [
+            "neighborhood trendies",
+            "house drinkers",
+            "doses",
+            "munchies pile"
+        ]
+    },
+    {
+        "id": "35393632#1591698#0",
+        "text": "Bring your date and a bottle of wine!",
+        "gold_terms": [
+            "bottle of wine"
+        ],
+        "extracted_terms": [
+            "date",
+            "wine"
+        ]
+    },
+    {
+        "id": "35196527#481646#0",
+        "text": "My Chelsea's impressive and creative menu includes modern, Westernized Japanese dishes such as Foie Gras Unagi Napolean, Jap style hamburger steak, spicy cod roe spaghetti, black cod with miso base, and rack of lamb in black truffle sauce, to name a few.",
+        "gold_terms": [
+            "menu",
+            "Japanese dishes",
+            "Foie Gras Unagi Napolean",
+            "Jap style hamburger steak",
+            "spicy cod roe spaghetti",
+            "black cod with miso base",
+            "rack of lamb in black truffle sauce"
+        ],
+        "extracted_terms": [
+            "menu",
+            "dishes",
+            "Foie Gras Unagi Napolean",
+            "cod",
+            "miso base",
+            "lamb",
+            "truffle sauce"
+        ]
+    },
+    {
+        "id": "35816071#637243#2",
+        "text": "His food is excellent (and not expensive by NYC standards- no entrees over $30, most appetizers $12 to 14).",
+        "gold_terms": [
+            "food",
+            "appetizers",
+            "entrees"
+        ],
+        "extracted_terms": [
+            "food",
+            "NYC",
+            "appetizers"
+        ]
+    },
+    {
+        "id": "11359613#884374#0",
+        "text": "The food is consistant and good but how it got name Best Diner In Manhattan is beyond me.",
+        "gold_terms": [
+            "food"
+        ],
+        "extracted_terms": [
+            "food",
+            "name",
+            "Diner"
+        ]
+    },
+    {
+        "id": "11349840#433070#6",
+        "text": "The pasta primavera was outstanding as well, lots of fresh veggies.",
+        "gold_terms": [
+            "pasta primavera",
+            "fresh veggies"
+        ],
+        "extracted_terms": [
+            "pasta primavera",
+            "veggies"
+        ]
+    },
+    {
+        "id": "32894267#698671#4",
+        "text": "don't get me wrong - sushi was good, just not fantastic.",
+        "gold_terms": [
+            "sushi"
+        ],
+        "extracted_terms": [
+            "sushi"
+        ]
+    },
+    {
+        "id": "35693083#822138#1",
+        "text": "Being Puerto Rican I know a thing or two about flan and this place serves one of the best (I hope Mom doesn't read this!).",
+        "gold_terms": [
+            "flan"
+        ],
+        "extracted_terms": [
+            "flan",
+            "place",
+            "Mom"
+        ]
+    },
+    {
+        "id": "32927541#579582#0",
+        "text": "Been to the one in Brooklyn for over 25 years, now I dont have to go over the bridge for the best pizza ....Hanx",
+        "gold_terms": [
+            "pizza"
+        ],
+        "extracted_terms": [
+            "pizza",
+            "Hanx"
+        ]
+    },
+    {
+        "id": "11349536#778388#0",
+        "text": "Had dinner here on a Friday and the food was great.",
+        "gold_terms": [
+            "dinner",
+            "food"
+        ],
+        "extracted_terms": [
+            "dinner",
+            "food"
+        ]
+    },
+    {
+        "id": "35700989#574718#3",
+        "text": "We recently spent New Year's Eve at the restaurant, and had a great experience, from the wine to the dessert menu.",
+        "gold_terms": [
+            "wine",
+            "dessert menu"
+        ],
+        "extracted_terms": [
+            "Eve",
+            "experience",
+            "wine"
+        ]
+    },
+    {
+        "id": "35709275#573688#2",
+        "text": "Highly recommended...  As stated, I haven't dined *in* the restaurant but stopped by there to pick up takeout and it seems a very relaxing place; also, the bar looks nice.",
+        "gold_terms": [
+            "place",
+            "bar",
+            "takeout"
+        ],
+        "extracted_terms": [
+            "restaurant",
+            "takeout",
+            "place",
+            "bar"
+        ]
+    },
+    {
+        "id": "11351587#1488758#1",
+        "text": "The ambiance was fine, a little loud but still nice and romantic.",
+        "gold_terms": [
+            "ambiance"
+        ],
+        "extracted_terms": [
+            "ambiance"
+        ]
+    },
+    {
+        "id": "33069925#747092#3",
+        "text": "but, the filet mignon was not very good at all cocktail hour includes free appetizers (nice non-sushi selection).",
+        "gold_terms": [
+            "cocktail hour",
+            "filet mignon",
+            "non-sushi selection",
+            "appetizers"
+        ],
+        "extracted_terms": [
+            "filet mignon",
+            "appetizers",
+            "selection"
+        ]
+    },
+    {
+        "id": "11351725#582163#3",
+        "text": "It took about 2 1/2 hours to be served our 2 courses.",
+        "gold_terms": [
+            "courses",
+            "served"
+        ],
+        "extracted_terms": [
+            "courses"
+        ]
+    },
+    {
+        "id": "11359764#1373169#1",
+        "text": "Who said go when the place is quiet during the day?",
+        "gold_terms": [
+            "place"
+        ],
+        "extracted_terms": [
+            "place"
+        ]
+    },
+    {
+        "id": "35698351#821341#1",
+        "text": "Can be a bit busy around peak times because of the size.",
+        "gold_terms": [
+            "size"
+        ],
+        "extracted_terms": []
+    },
+    {
+        "id": "11351360#1704700#0",
+        "text": "I was on jury duty, rode my bike up Centre Street on my lunch break and came across this great little place with awesome chicken tacos and Hibiscus lemonade.",
+        "gold_terms": [
+            "chicken tacos",
+            "Hibiscus lemonade",
+            "place"
+        ],
+        "extracted_terms": [
+            "bike",
+            "Centre Street",
+            "place",
+            "chicken tacos"
+        ]
+    },
+    {
+        "id": "32894791#1611374#1",
+        "text": "good place to hang out during the day after shopping or to grab a simple soup or classic french dish over a glass of wine.",
+        "gold_terms": [
+            "place",
+            "soup",
+            "french dish",
+            "glass of wine"
+        ],
+        "extracted_terms": [
+            "place",
+            "shopping",
+            "soup",
+            "dish",
+            "wine"
+        ]
+    },
+    {
+        "id": "36072604#1106889#4",
+        "text": "Very nice touch that very much fits the place.",
+        "gold_terms": [
+            "place"
+        ],
+        "extracted_terms": [
+            "touch",
+            "place"
+        ]
+    },
+    {
+        "id": "11350033#1264371#2",
+        "text": "However, there is just something so great about being outdoors, in great landscaping, enjoying a casual drink that makes going to this place worthwhile.",
+        "gold_terms": [
+            "casual drink",
+            "outdoors",
+            "place"
+        ],
+        "extracted_terms": [
+            "landscaping",
+            "drink"
+        ]
+    },
+    {
+        "id": "11567247#1415594#1",
+        "text": "We were seated promptly in close proximity to the dance floor.",
+        "gold_terms": [
+            "dance floor"
+        ],
+        "extracted_terms": [
+            "proximity",
+            "dance floor"
+        ]
+    },
+    {
+        "id": "11351521#768768#2",
+        "text": "If you are here as a pre-show meal, hop in a cab and take the extra 10 minutes to go to the uptown location.",
+        "gold_terms": [
+            "pre-show meal"
+        ],
+        "extracted_terms": [
+            "meal",
+            "location"
+        ]
+    },
+    {
+        "id": "11651065#413029#1",
+        "text": "The comments about fried foods is correct (below) but the other dishes, including the lamb entree and many of the salads (avocado shrimp) were quite good.",
+        "gold_terms": [
+            "fried foods",
+            "dishes",
+            "lamb entree",
+            "salads (avocado shrimp)"
+        ],
+        "extracted_terms": [
+            "comments",
+            "foods",
+            "dishes",
+            "lamb",
+            "salads",
+            "shrimp"
+        ]
+    },
+    {
+        "id": "11351816#1162694#2",
+        "text": "Slow service, but when you're hanging around with groups of 10 or 20, who really notices?",
+        "gold_terms": [
+            "service"
+        ],
+        "extracted_terms": [
+            "service",
+            "groups"
+        ]
+    },
+    {
+        "id": "32897564#894393#1",
+        "text": "The sauce is excellent (very fresh) with dabs of real mozzarella.",
+        "gold_terms": [
+            "dabs of real mozzarella",
+            "sauce"
+        ],
+        "extracted_terms": [
+            "sauce",
+            "mozzarella"
+        ]
+    },
+    {
+        "id": "11349845#1188496#2",
+        "text": "Don't ever bother - the drinks were awful, but it was the people who work there that really made this the worst experience at dining.",
+        "gold_terms": [
+            "drinks",
+            "people",
+            "dining"
+        ],
+        "extracted_terms": [
+            "drinks",
+            "experience",
+            "dining"
+        ]
+    },
+    {
+        "id": "33070305#1312437#5",
+        "text": "The room is a little plain, but it's difficult to make such a small place exciting and I would not suggest that as a reason not to go.",
+        "gold_terms": [
+            "room",
+            "place"
+        ],
+        "extracted_terms": [
+            "room",
+            "place",
+            "reason"
+        ]
+    },
+    {
+        "id": "11432842#416795#4",
+        "text": "Prices even outside of restaurant week were great.",
+        "gold_terms": [
+            "Prices"
+        ],
+        "extracted_terms": [
+            "Prices"
+        ]
+    },
+    {
+        "id": "35509422#0#2",
+        "text": "A small, outdoor eating area makes for a private, comfortable space to study alone or meet up with friends.",
+        "gold_terms": [
+            "space",
+            "outdoor eating area"
+        ],
+        "extracted_terms": [
+            "area",
+            "space"
+        ]
+    },
+    {
+        "id": "35670845#1650649#3",
+        "text": "And all the [female] servers are cute too, which is always nice.",
+        "gold_terms": [
+            "[female] servers"
+        ],
+        "extracted_terms": [
+            "servers"
+        ]
+    },
+    {
+        "id": "35170181#0#5",
+        "text": "The best dessert, a chocolate and peanut butter tart, isn't particularly Hawaiian, but it's a small world when it comes to sweets.",
+        "gold_terms": [
+            "dessert",
+            "chocolate and peanut butter tart",
+            "sweets"
+        ],
+        "extracted_terms": [
+            "dessert",
+            "world"
+        ]
+    },
+    {
+        "id": "11359619#487952#7",
+        "text": "for an appetizer, their calamari is a winner.",
+        "gold_terms": [
+            "appetizer",
+            "calamari"
+        ],
+        "extracted_terms": [
+            "calamari",
+            "winner"
+        ]
+    },
+    {
+        "id": "32464595#574909#1",
+        "text": "Satay is one of those favorite haunts on Washington where the service and food is always on the money.",
+        "gold_terms": [
+            "service",
+            "food"
+        ],
+        "extracted_terms": [
+            "Satay",
+            "haunts",
+            "Washington",
+            "service"
+        ]
+    },
+    {
+        "id": "11349536#778388#2",
+        "text": "After dinner I heard music playing and discovered that there is a lounge downstairs.",
+        "gold_terms": [
+            "dinner",
+            "music",
+            "lounge"
+        ],
+        "extracted_terms": [
+            "music",
+            "lounge downstairs"
+        ]
+    },
+    {
+        "id": "35816071#637243#3",
+        "text": "The room is a gorgeous, bi-level space and the long bar perfect for a drink.",
+        "gold_terms": [
+            "room",
+            "bi-level space",
+            "long bar",
+            "drink"
+        ],
+        "extracted_terms": [
+            "room",
+            "space",
+            "bar",
+            "drink"
+        ]
+    },
+    {
+        "id": "11350142#1253117#2",
+        "text": "Two complaints- their appetizer selection stinks, it would be nice to get some mozzarella sticks on the menu.",
+        "gold_terms": [
+            "appetizer selection",
+            "mozzarella sticks",
+            "menu"
+        ],
+        "extracted_terms": [
+            "selection",
+            "mozzarella sticks",
+            "menu"
+        ]
+    },
+    {
+        "id": "32950061#1264345#3",
+        "text": "I was especially impressed during the bday party when the waitstaff went above and beyond in helping me decorate and bring out a bday cake as well as offering prompt and friendly service to a 15 person party.",
+        "gold_terms": [
+            "waitstaff",
+            "service"
+        ],
+        "extracted_terms": [
+            "bday party",
+            "waitstaff",
+            "bday cake",
+            "service"
+        ]
+    },
+    {
+        "id": "32935729#785247#4",
+        "text": "The chicken and falafel platters were nondescript combinations with fresh leaf salad.",
+        "gold_terms": [
+            "chicken and falafel platters",
+            "fresh leaf salad"
+        ],
+        "extracted_terms": [
+            "platters",
+            "combinations",
+            "leaf salad"
+        ]
+    },
+    {
+        "id": "33085669#409731#2",
+        "text": "The atmosphere takes you to that place, the place many dream of.",
+        "gold_terms": [
+            "atmosphere"
+        ],
+        "extracted_terms": [
+            "atmosphere",
+            "place",
+            "dream"
+        ]
+    },
+    {
+        "id": "11351628#404492#8",
+        "text": "several times and put up with the waiters' bad manners, knowing that their job isn't easy.",
+        "gold_terms": [
+            "waiters"
+        ],
+        "extracted_terms": [
+            "manners",
+            "job"
+        ]
+    },
+    {
+        "id": "32896473#439063#0",
+        "text": "The service is great (maybe even borderline nagging but at least you get attention), the desserts are excellent and the coffee is so very good...",
+        "gold_terms": [
+            "desserts",
+            "coffee"
+        ],
+        "extracted_terms": [
+            "service",
+            "attention",
+            "desserts",
+            "coffee"
+        ]
+    },
+    {
+        "id": "32899282#556036#1",
+        "text": "They are served on Focacchia bread and are to die for.",
+        "gold_terms": [
+            "served",
+            "Focacchia bread"
+        ],
+        "extracted_terms": []
+    },
+    {
+        "id": "32894966#1727613#3",
+        "text": "While the smoothies are a little big for me, the fresh juices are the best I have ever had!",
+        "gold_terms": [
+            "smoothies",
+            "fresh juices"
+        ],
+        "extracted_terms": [
+            "smoothies",
+            "juices"
+        ]
+    },
+    {
+        "id": "32464601#418474#0",
+        "text": "The food is just OKAY, and it's almost not worth going unless you're getting the pialla, which is the only dish that's really good.",
+        "gold_terms": [
+            "pialla",
+            "dish"
+        ],
+        "extracted_terms": [
+            "food",
+            "pialla",
+            "dish"
+        ]
+    },
+    {
+        "id": "11432442#650772#2",
+        "text": "The guac is fresh, yet lacking flavor, we like to add our fresh salsa into it.",
+        "gold_terms": [
+            "fresh salsa",
+            "flavor"
+        ],
+        "extracted_terms": [
+            "guac",
+            "flavor",
+            "salsa"
+        ]
+    },
+    {
+        "id": "11313290#1139539#1",
+        "text": "The new menu has a few creative items,they were smart enough to keep some of the old favorites (but they raised the prices), the staff is friendly most of the time, but I must agree with the person that wrote about their favorite words: No, can't, sorry..., boy, they won't bend the rules for anyone.",
+        "gold_terms": [
+            "prices",
+            "new menu"
+        ],
+        "extracted_terms": [
+            "menu",
+            "items",
+            "favorites",
+            "prices",
+            "staff",
+            "words",
+            "rules"
+        ]
+    },
+    {
+        "id": "33061445#591371#0",
+        "text": "It' only open for lunch but the food is so good!",
+        "gold_terms": [
+            "lunch",
+            "food"
+        ],
+        "extracted_terms": [
+            "lunch",
+            "food"
+        ]
+    },
+    {
+        "id": "33070383#592089#1",
+        "text": "If you like seafood and/or Greek food you will love this place though it is not limited to just these things.",
+        "gold_terms": [
+            "seafood",
+            "Greek food"
+        ],
+        "extracted_terms": [
+            "seafood",
+            "food",
+            "place"
+        ]
+    },
+    {
+        "id": "35668286#0#2",
+        "text": "\" The menu includes pub fare--burgers, steaks and shepherds pie--and even a portabella lasagna for those black sheep known as \"vegetarians.",
+        "gold_terms": [
+            "menu",
+            "burgers",
+            "steaks",
+            "shepherds pie",
+            "portabella lasagna",
+            "pub fare"
+        ],
+        "extracted_terms": [
+            "menu",
+            "pub fare",
+            "sheep"
+        ]
+    },
+    {
+        "id": "35714274#1076679#1",
+        "text": "How can they survive serving mediocre food at exorbitant prices?!",
+        "gold_terms": [
+            "food",
+            "prices"
+        ],
+        "extracted_terms": [
+            "food",
+            "prices"
+        ]
+    },
+    {
+        "id": "11351725#582163#2",
+        "text": "The food was mediocre and the service was severely slow.",
+        "gold_terms": [
+            "service",
+            "food"
+        ],
+        "extracted_terms": [
+            "food",
+            "service"
+        ]
+    },
+    {
+        "id": "33060905#1138585#4",
+        "text": "i have eaten here on a different occasion - the food is mediocre for the prices.",
+        "gold_terms": [
+            "food",
+            "prices"
+        ],
+        "extracted_terms": [
+            "occasion",
+            "food",
+            "prices"
+        ]
+    },
+    {
+        "id": "35695422#1464305#5",
+        "text": "I'm looking forward to going back soon and eventually trying most everything on the menu!",
+        "gold_terms": [
+            "menu"
+        ],
+        "extracted_terms": []
+    },
+    {
+        "id": "36220672#1714981#0",
+        "text": "I just had my first visit to this place and can't wait to go back and slowly work my way through the menu.",
+        "gold_terms": [
+            "menu"
+        ],
+        "extracted_terms": [
+            "visit",
+            "place"
+        ]
+    },
+    {
+        "id": "33068909#1189415#4",
+        "text": "I asked repeatedly what the status of the meal was and was pretty much grunted at by the unbelievably rude waiter.",
+        "gold_terms": [
+            "waiter",
+            "meal"
+        ],
+        "extracted_terms": [
+            "status",
+            "meal",
+            "waiter"
+        ]
+    },
+    {
+        "id": "33067279#1612676#0",
+        "text": "I stopped by for some brunch today and had the vegan cranberry pancakes and some rice milk.",
+        "gold_terms": [
+            "brunch",
+            "vegan cranberry pancakes",
+            "rice milk"
+        ],
+        "extracted_terms": [
+            "pancakes"
+        ]
+    },
+    {
+        "id": "35709451#1061726#3",
+        "text": "Sweet Irish bartender is always happy and able to bring a smile to my friends a my face.",
+        "gold_terms": [
+            "bartender"
+        ],
+        "extracted_terms": [
+            "bartender",
+            "smile",
+            "face"
+        ]
+    },
+    {
+        "id": "32443281#959917#4",
+        "text": "Its good to go there for drinks if you don't want to get drunk because you'll be lucky if you can get one drink an hour the service is so bad.",
+        "gold_terms": [
+            "service",
+            "drink",
+            "drinks"
+        ],
+        "extracted_terms": [
+            "good",
+            "drink",
+            "service"
+        ]
+    },
+    {
+        "id": "11661949#1709112#8",
+        "text": "Anyway, the owner was fake.",
+        "gold_terms": [
+            "owner"
+        ],
+        "extracted_terms": [
+            "owner"
+        ]
+    },
+    {
+        "id": "35698240#574381#2",
+        "text": "Owner is pleasant and entertaining.",
+        "gold_terms": [
+            "Owner"
+        ],
+        "extracted_terms": [
+            "Owner"
+        ]
+    },
+    {
+        "id": "11350390#802808#3",
+        "text": "I have never in my life sent back food before, but I simply had to, and the waiter argued with me over this.",
+        "gold_terms": [
+            "food",
+            "waiter"
+        ],
+        "extracted_terms": [
+            "food",
+            "waiter"
+        ]
+    },
+    {
+        "id": "11482070#503858#3",
+        "text": "Although the restaurant itself is nice, I prefer not to go for the food.",
+        "gold_terms": [
+            "food"
+        ],
+        "extracted_terms": [
+            "restaurant"
+        ]
+    },
+    {
+        "id": "11351628#404492#3",
+        "text": "Creamy appetizers--taramasalata, eggplant salad, and Greek yogurt (with cuccumber, dill, and garlic) taste excellent when on warm pitas.",
+        "gold_terms": [
+            "Creamy appetizers",
+            "warm pitas",
+            "taramasalata",
+            "eggplant salad",
+            "Greek yogurt (with cuccumber, dill, and garlic)"
+        ],
+        "extracted_terms": [
+            "appetizers",
+            "salad",
+            "yogurt",
+            "cuccumber",
+            "pitas"
+        ]
+    }
+]
