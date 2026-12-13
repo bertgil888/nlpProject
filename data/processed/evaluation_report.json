@@ -1,0 +1,239 @@
+{
+  "baseline": {
+    "extraction": {
+      "precision": 0.4361,
+      "recall": 0.7216,
+      "f1": 0.5437
+    },
+    "end_to_end": {
+      "precision": 0.3323,
+      "recall": 0.5497,
+      "f1": 0.4142
+    },
+    "per_class": {
+      "negative": {
+        "precision": 0.2655,
+        "recall": 0.3929,
+        "f1": 0.3169
+      },
+      "neutral": {
+        "precision": 0.1863,
+        "recall": 0.3061,
+        "f1": 0.2317
+      },
+      "positive": {
+        "precision": 0.3859,
+        "recall": 0.6579,
+        "f1": 0.4865
+      }
+    },
+    "confusion_matrix": {
+      "negative": {
+        "negative": 77,
+        "neutral": 33,
+        "positive": 30
+      },
+      "neutral": {
+        "negative": 27,
+        "neutral": 60,
+        "positive": 48
+      },
+      "positive": {
+        "negative": 11,
+        "neutral": 43,
+        "positive": 477
+      }
+    }
+  },
+  "proposed": {
+    "extraction": {
+      "precision": 0.5491,
+      "recall": 0.6159,
+      "f1": 0.5806
+    },
+    "end_to_end": {
+      "precision": 0.4621,
+      "recall": 0.5184,
+      "f1": 0.4886
+    },
+    "per_class": {
+      "negative": {
+        "precision": 0.398,
+        "recall": 0.6071,
+        "f1": 0.4808
+      },
+      "neutral": {
+        "precision": 0.2911,
+        "recall": 0.1173,
+        "f1": 0.1673
+      },
+      "positive": {
+        "precision": 0.4994,
+        "recall": 0.6028,
+        "f1": 0.5463
+      }
+    },
+    "confusion_matrix": {
+      "negative": {
+        "negative": 119,
+        "neutral": 7,
+        "positive": 9
+      },
+      "neutral": {
+        "negative": 34,
+        "neutral": 23,
+        "positive": 31
+      },
+      "positive": {
+        "negative": 18,
+        "neutral": 10,
+        "positive": 437
+      }
+    }
+  },
+  "qualitative_wins": [
+    {
+      "text": "The food did take a few extra minutes to come, but the cute waiters' jokes and friendliness made up for it.",
+      "gold": [
+        {
+          "term": "waiters",
+          "polarity": "positive",
+          "from": 60,
+          "to": 67
+        },
+        {
+          "term": "food",
+          "polarity": "neutral",
+          "from": 4,
+          "to": 8
+        }
+      ],
+      "baseline_predicted": [
+        {
+          "term": "food",
+          "polarity": "positive"
+        },
+        {
+          "term": "minutes",
+          "polarity": "positive"
+        },
+        {
+          "term": "waiters",
+          "polarity": "positive"
+        },
+        {
+          "term": "jokes",
+          "polarity": "positive"
+        },
+        {
+          "term": "friendliness",
+          "polarity": "positive"
+        }
+      ],
+      "proposed_predicted": [
+        {
+          "term": "food",
+          "polarity": "neutral"
+        },
+        {
+          "term": "waiters",
+          "polarity": "positive"
+        },
+        {
+          "term": "jokes",
+          "polarity": "positive"
+        },
+        {
+          "term": "friendliness",
+          "polarity": "positive"
+        }
+      ]
+    },
+    {
+      "text": "Our waiter was friendly and it is a shame that he didnt have a supportive staff to work with.",
+      "gold": [
+        {
+          "term": "waiter",
+          "polarity": "positive",
+          "from": 4,
+          "to": 10
+        },
+        {
+          "term": "staff",
+          "polarity": "negative",
+          "from": 74,
+          "to": 79
+        }
+      ],
+      "baseline_predicted": [
+        {
+          "term": "waiter",
+          "polarity": "negative"
+        },
+        {
+          "term": "shame",
+          "polarity": "negative"
+        },
+        {
+          "term": "staff",
+          "polarity": "negative"
+        }
+      ],
+      "proposed_predicted": [
+        {
+          "term": "waiter",
+          "polarity": "positive"
+        },
+        {
+          "term": "shame",
+          "polarity": "negative"
+        },
+        {
+          "term": "staff",
+          "polarity": "negative"
+        }
+      ]
+    },
+    {
+      "text": "Had dinner here on a Friday and the food was great.",
+      "gold": [
+        {
+          "term": "dinner",
+          "polarity": "neutral",
+          "from": 4,
+          "to": 10
+        },
+        {
+          "term": "food",
+          "polarity": "positive",
+          "from": 36,
+          "to": 40
+        }
+      ],
+      "baseline_predicted": [
+        {
+          "term": "Had dinner",
+          "polarity": "positive"
+        },
+        {
+          "term": "Friday",
+          "polarity": "positive"
+        },
+        {
+          "term": "food",
+          "polarity": "positive"
+        }
+      ],
+      "proposed_predicted": [
+        {
+          "term": "dinner",
+          "polarity": "neutral"
+        },
+        {
+          "term": "food",
+          "polarity": "positive"
+        }
+      ]
+    }
+  ]
+}
