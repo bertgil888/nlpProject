@@ -1,37 +1,22 @@
 from pathlib import Path
-import spacy
 import torch
 from transformers import AutoTokenizer, AutoModelForSequenceClassification
+from src.extractor import extract_spacy_aspects, load_spacy_model
 
 model_dir = Path("models/deberta_absa")
-id2label = {0: "negative", 1: "neutral", 2: "positive"}
+model_source = str(model_dir) if model_dir.exists() else "yangheng/deberta-v3-base-absa-v1.1"
 
-nlp = spacy.load("en_core_web_sm")
-tokenizer = AutoTokenizer.from_pretrained(model_dir)
-model = AutoModelForSequenceClassification.from_pretrained(model_dir)
+nlp = load_spacy_model()
+tokenizer = AutoTokenizer.from_pretrained(model_source)
+model = AutoModelForSequenceClassification.from_pretrained(model_source)
 model.eval()
-
-def extract_aspects(text: str) -> list[str]:
-    doc = nlp(text)
-    aspects = []
-    seen = set()
-
-    for token in doc:
-        if token.pos_ in {"NOUN", "PROPN"} and token.dep_ in {"nsubj", "dobj", "pobj", "attr", "conj", "ROOT"}:
-            compounds = [child.text for child in token.lefts if child.dep_ == "compound"]
-            phrase = " ".join(compounds + [token.text]).strip()
-            key = phrase.lower()
-            if key not in seen and not token.is_stop:
-                seen.add(key)
-                aspects.append(phrase)
-    return aspects
 
 def analyze_review(text: str)-> dict:
     text = text.strip()
     if not text:
         return {"text": text, "aspects": [], "overall_sentiment": "neutral"}
 
-    aspects = extract_aspects(text)
+    aspects = extract_spacy_aspects(text, nlp)
     if not aspects:
         return {"text": text, "aspects": [], "overall_sentiment": "neutral"}
 
@@ -40,7 +25,7 @@ def analyze_review(text: str)-> dict:
         aspects,
         truncation=True,
         padding=True,
-        max_length=64,
+        max_length=256,
         return_tensors="pt",
     )
 
@@ -53,7 +38,7 @@ def analyze_review(text: str)-> dict:
     for term, pred_id, prob_row in zip(aspects, pred_ids, probs.tolist()):
         results.append({
             "term": term,
-            "polarity": id2label[pred_id],
+            "polarity": model.config.id2label[pred_id].lower(),
             "confidence": round(prob_row[pred_id], 4),
         })
 

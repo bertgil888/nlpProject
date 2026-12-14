@@ -62,6 +62,8 @@ def main() -> None:
 
     train_data, val_data = train_test_split(train_records, test_size=0.15, random_state=42)
 
+    processed_data_path.mkdir(parents=True, exist_ok=True)
+    
     save_json(train_data, processed_data_path / "train.json")
     save_json(val_data, processed_data_path / "val.json")
     save_json(test_records, processed_data_path / "test.json")
