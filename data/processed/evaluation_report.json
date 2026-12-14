@@ -52,46 +52,83 @@
       "f1": 0.5806
     },
     "end_to_end": {
-      "precision": 0.4621,
-      "recall": 0.5184,
-      "f1": 0.4886
+      "precision": 0.4852,
+      "recall": 0.5443,
+      "f1": 0.5131
     },
     "per_class": {
       "negative": {
-        "precision": 0.398,
-        "recall": 0.6071,
-        "f1": 0.4808
+        "precision": 0.5135,
+        "recall": 0.5816,
+        "f1": 0.5455
       },
       "neutral": {
-        "precision": 0.2911,
-        "recall": 0.1173,
-        "f1": 0.1673
+        "precision": 0.1925,
+        "recall": 0.3163,
+        "f1": 0.2394
       },
       "positive": {
-        "precision": 0.4994,
-        "recall": 0.6028,
-        "f1": 0.5463
+        "precision": 0.6093,
+        "recall": 0.5959,
+        "f1": 0.6025
       }
     },
     "confusion_matrix": {
       "negative": {
-        "negative": 119,
-        "neutral": 7,
-        "positive": 9
+        "negative": 114,
+        "neutral": 13,
+        "positive": 8
       },
       "neutral": {
-        "negative": 34,
-        "neutral": 23,
-        "positive": 31
+        "negative": 12,
+        "neutral": 62,
+        "positive": 14
       },
       "positive": {
-        "negative": 18,
-        "neutral": 10,
-        "positive": 437
+        "negative": 3,
+        "neutral": 30,
+        "positive": 432
       }
     }
   },
   "qualitative_wins": [
+    {
+      "text": "Great food but the service was dreadful!",
+      "gold": [
+        {
+          "term": "food",
+          "polarity": "positive",
+          "from": 6,
+          "to": 10
+        },
+        {
+          "term": "service",
+          "polarity": "negative",
+          "from": 19,
+          "to": 26
+        }
+      ],
+      "baseline_predicted": [
+        {
+          "term": "food",
+          "polarity": "negative"
+        },
+        {
+          "term": "service",
+          "polarity": "negative"
+        }
+      ],
+      "proposed_predicted": [
+        {
+          "term": "food",
+          "polarity": "positive"
+        },
+        {
+          "term": "service",
+          "polarity": "negative"
+        }
+      ]
+    },
     {
       "text": "The food did take a few extra minutes to come, but the cute waiters' jokes and friendliness made up for it.",
       "gold": [
@@ -195,43 +232,102 @@
       ]
     },
     {
-      "text": "Had dinner here on a Friday and the food was great.",
+      "text": "The falafal was rather over cooked and dried but the chicken was fine.",
       "gold": [
         {
-          "term": "dinner",
-          "polarity": "neutral",
+          "term": "falafal",
+          "polarity": "negative",
           "from": 4,
-          "to": 10
+          "to": 11
         },
         {
-          "term": "food",
+          "term": "chicken",
           "polarity": "positive",
-          "from": 36,
-          "to": 40
+          "from": 53,
+          "to": 60
         }
       ],
       "baseline_predicted": [
         {
-          "term": "Had dinner",
+          "term": "falafal",
           "polarity": "positive"
         },
         {
-          "term": "Friday",
-          "polarity": "positive"
-        },
-        {
-          "term": "food",
+          "term": "chicken",
           "polarity": "positive"
         }
       ],
       "proposed_predicted": [
         {
-          "term": "dinner",
-          "polarity": "neutral"
+          "term": "falafal",
+          "polarity": "negative"
+        },
+        {
+          "term": "chicken",
+          "polarity": "positive"
+        }
+      ]
+    },
+    {
+      "text": "The absolute worst service I've ever experienced and the food was below average (when they actually gave people the meals they ordered).",
+      "gold": [
+        {
+          "term": "service",
+          "polarity": "negative",
+          "from": 19,
+          "to": 26
         },
         {
           "term": "food",
-          "polarity": "positive"
+          "polarity": "negative",
+          "from": 57,
+          "to": 61
+        },
+        {
+          "term": "meals",
+          "polarity": "neutral",
+          "from": 116,
+          "to": 121
+        }
+      ],
+      "baseline_predicted": [
+        {
+          "term": "absolute",
+          "polarity": "negative"
+        },
+        {
+          "term": "service",
+          "polarity": "negative"
+        },
+        {
+          "term": "food",
+          "polarity": "negative"
+        },
+        {
+          "term": "average",
+          "polarity": "negative"
+        },
+        {
+          "term": "people",
+          "polarity": "negative"
+        },
+        {
+          "term": "meals",
+          "polarity": "negative"
+        }
+      ],
+      "proposed_predicted": [
+        {
+          "term": "service",
+          "polarity": "negative"
+        },
+        {
+          "term": "food",
+          "polarity": "negative"
+        },
+        {
+          "term": "meals",
+          "polarity": "neutral"
         }
       ]
     }
