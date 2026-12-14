@@ -14,10 +14,6 @@
       {
         "term": "bread",
         "polarity": "positive"
-      },
-      {
-        "term": "notch",
-        "polarity": "positive"
       }
     ]
   },
@@ -34,12 +30,8 @@
     ],
     "predicted": [
       {
-        "term": "delivery",
+        "term": "delivery times",
         "polarity": "positive"
-      },
-      {
-        "term": "city",
-        "polarity": "neutral"
       }
     ]
   },
@@ -96,10 +88,6 @@
         "polarity": "negative"
       },
       {
-        "term": "New York",
-        "polarity": "neutral"
-      },
-      {
         "term": "place",
         "polarity": "positive"
       }
@@ -116,7 +104,12 @@
         "to": 18
       }
     ],
-    "predicted": []
+    "predicted": [
+      {
+        "term": "people",
+        "polarity": "positive"
+      }
+    ]
   },
   {
     "id": "32894246#870052#2",
@@ -131,7 +124,7 @@
     ],
     "predicted": [
       {
-        "term": "food",
+        "term": "Japanese food",
         "polarity": "positive"
       }
     ]
@@ -155,7 +148,11 @@
     ],
     "predicted": [
       {
-        "term": "salad",
+        "term": "spicy tuna roll",
+        "polarity": "positive"
+      },
+      {
+        "term": "asian salad",
         "polarity": "positive"
       }
     ]
@@ -181,6 +178,10 @@
       {
         "term": "rose roll",
         "polarity": "positive"
+      },
+      {
+        "term": "menu",
+        "polarity": "neutral"
       }
     ]
   },
@@ -210,6 +211,10 @@
     "predicted": [
       {
         "term": "drinks",
+        "polarity": "positive"
+      },
+      {
+        "term": "esp lychee martini",
         "polarity": "positive"
       },
       {
@@ -267,6 +272,10 @@
       {
         "term": "drinks",
         "polarity": "neutral"
+      },
+      {
+        "term": "dessert pizza",
+        "polarity": "neutral"
       }
     ]
   },
@@ -289,12 +298,12 @@
     ],
     "predicted": [
       {
-        "term": "notch food",
+        "term": "food",
         "polarity": "positive"
       },
       {
-        "term": "entertainment",
-        "polarity": "positive"
+        "term": "live entertainment",
+        "polarity": "neutral"
       }
     ]
   },
@@ -327,7 +336,12 @@
         "to": 11
       }
     ],
-    "predicted": []
+    "predicted": [
+      {
+        "term": "sangria",
+        "polarity": "negative"
+      }
+    ]
   },
   {
     "id": "11359717#1138929#4",
@@ -340,7 +354,12 @@
         "to": 4
       }
     ],
-    "predicted": []
+    "predicted": [
+      {
+        "term": "menu",
+        "polarity": "negative"
+      }
+    ]
   },
   {
     "id": "11313439#692431#0",
@@ -421,12 +440,8 @@
     ],
     "predicted": [
       {
-        "term": "portions",
+        "term": "portions of the food",
         "polarity": "negative"
-      },
-      {
-        "term": "food",
-        "polarity": "neutral"
       }
     ]
   },
@@ -445,6 +460,10 @@
       {
         "term": "waitress",
         "polarity": "negative"
+      },
+      {
+        "term": "lemons",
+        "polarity": "neutral"
       }
     ]
   },
@@ -471,12 +490,8 @@
         "polarity": "positive"
       },
       {
-        "term": "convienent parking",
+        "term": "parking",
         "polarity": "positive"
-      },
-      {
-        "term": "Chelsea Piers",
-        "polarity": "neutral"
       }
     ]
   },
@@ -491,7 +506,12 @@
         "to": 71
       }
     ],
-    "predicted": []
+    "predicted": [
+      {
+        "term": "desserts",
+        "polarity": "positive"
+      }
+    ]
   },
   {
     "id": "35196527#481646#2",
@@ -513,14 +533,6 @@
     "predicted": [
       {
         "term": "Desserts",
-        "polarity": "positive"
-      },
-      {
-        "term": "favorite",
-        "polarity": "neutral"
-      },
-      {
-        "term": "Tart",
         "polarity": "positive"
       }
     ]
@@ -546,6 +558,10 @@
       {
         "term": "food",
         "polarity": "positive"
+      },
+      {
+        "term": "wine",
+        "polarity": "positive"
       }
     ]
   },
@@ -564,14 +580,6 @@
       {
         "term": "LASAGNA",
         "polarity": "positive"
-      },
-      {
-        "term": "PROBABLY",
-        "polarity": "positive"
-      },
-      {
-        "term": "BEST",
-        "polarity": "positive"
       }
     ]
   },
@@ -588,20 +596,12 @@
     ],
     "predicted": [
       {
-        "term": "Harumi Sushi",
-        "polarity": "neutral"
-      },
-      {
-        "term": "array",
+        "term": "array of",
         "polarity": "positive"
       },
       {
         "term": "sushi",
         "polarity": "positive"
-      },
-      {
-        "term": "NYC",
-        "polarity": "neutral"
       }
     ]
   },
@@ -630,7 +630,15 @@
     ],
     "predicted": [
       {
+        "term": "cuisine",
+        "polarity": "positive"
+      },
+      {
         "term": "owners",
+        "polarity": "positive"
+      },
+      {
+        "term": "staff",
         "polarity": "positive"
       }
     ]
@@ -654,15 +662,11 @@
     ],
     "predicted": [
       {
-        "term": "food",
+        "term": "indian food",
         "polarity": "positive"
       },
       {
         "term": "ambiance",
-        "polarity": "positive"
-      },
-      {
-        "term": "choice",
         "polarity": "positive"
       }
     ]
@@ -726,11 +730,19 @@
         "polarity": "positive"
       },
       {
-        "term": "garden adorable",
+        "term": "garden",
+        "polarity": "positive"
+      },
+      {
+        "term": "food",
         "polarity": "positive"
       },
       {
         "term": "appetizers",
+        "polarity": "neutral"
+      },
+      {
+        "term": "entrees",
         "polarity": "neutral"
       }
     ]
@@ -782,11 +794,11 @@
     ],
     "predicted": [
       {
-        "term": "MJ Grill",
-        "polarity": "negative"
+        "term": "lunch",
+        "polarity": "neutral"
       },
       {
-        "term": "power lunch",
+        "term": "dinners",
         "polarity": "neutral"
       }
     ]
@@ -858,16 +870,8 @@
     ],
     "predicted": [
       {
-        "term": "tasting",
+        "term": "latin food",
         "polarity": "positive"
-      },
-      {
-        "term": "food eat",
-        "polarity": "positive"
-      },
-      {
-        "term": "Cabana",
-        "polarity": "neutral"
       }
     ]
   },
@@ -884,7 +888,7 @@
     ],
     "predicted": [
       {
-        "term": "taglierini",
+        "term": "taglierini with truffles",
         "polarity": "positive"
       }
     ]
@@ -962,10 +966,6 @@
     ],
     "predicted": [
       {
-        "term": "experience",
-        "polarity": "positive"
-      },
-      {
         "term": "staff",
         "polarity": "positive"
       },
@@ -974,15 +974,19 @@
         "polarity": "positive"
       },
       {
-        "term": "portion",
+        "term": "portobello/",
         "polarity": "positive"
       },
       {
-        "term": "size",
-        "polarity": "positive"
+        "term": "gorgonzola/",
+        "polarity": "neutral"
       },
       {
         "term": "sausage appetizer",
+        "polarity": "positive"
+      },
+      {
+        "term": "lobster risotto",
         "polarity": "positive"
       }
     ]
@@ -1022,11 +1026,15 @@
         "polarity": "neutral"
       },
       {
-        "term": "classics",
+        "term": "lasagna",
         "polarity": "neutral"
       },
       {
-        "term": "lasagna",
+        "term": "fettuccine Alfredo",
+        "polarity": "neutral"
+      },
+      {
+        "term": "chicken parmigiana",
         "polarity": "neutral"
       }
     ]
@@ -1096,11 +1104,11 @@
     ],
     "predicted": [
       {
-        "term": "Butter Sorbet",
+        "term": "Peanut Butter Sorbet",
         "polarity": "positive"
       },
       {
-        "term": "soy cheese",
+        "term": "pizza with soy cheese",
         "polarity": "neutral"
       }
     ]
@@ -1162,10 +1170,6 @@
         "polarity": "positive"
       },
       {
-        "term": "notch",
-        "polarity": "positive"
-      },
-      {
         "term": "service",
         "polarity": "positive"
       },
@@ -1210,6 +1214,10 @@
         "polarity": "positive"
       },
       {
+        "term": "waitstaff",
+        "polarity": "positive"
+      },
+      {
         "term": "atmosphere",
         "polarity": "positive"
       },
@@ -1244,19 +1252,11 @@
     ],
     "predicted": [
       {
-        "term": "restaurants",
-        "polarity": "positive"
-      },
-      {
-        "term": "area",
-        "polarity": "neutral"
-      },
-      {
         "term": "food",
         "polarity": "positive"
       },
       {
-        "term": "shrimp special",
+        "term": "kimono shrimp special",
         "polarity": "positive"
       },
       {
@@ -1285,6 +1285,10 @@
     "predicted": [
       {
         "term": "menu",
+        "polarity": "positive"
+      },
+      {
+        "term": "priced",
         "polarity": "positive"
       }
     ]
@@ -1376,12 +1380,8 @@
     ],
     "predicted": [
       {
-        "term": "mussels",
+        "term": "spicy mussels",
         "polarity": "positive"
-      },
-      {
-        "term": "highlight",
-        "polarity": "neutral"
       }
     ]
   },
@@ -1415,10 +1415,6 @@
       }
     ],
     "predicted": [
-      {
-        "term": "foodies",
-        "polarity": "neutral"
-      },
       {
         "term": "food",
         "polarity": "negative"
@@ -1480,7 +1476,16 @@
         "to": 51
       }
     ],
-    "predicted": []
+    "predicted": [
+      {
+        "term": "service",
+        "polarity": "negative"
+      },
+      {
+        "term": "food",
+        "polarity": "negative"
+      }
+    ]
   },
   {
     "id": "11359797#469087#6",
@@ -1501,11 +1506,11 @@
     ],
     "predicted": [
       {
-        "term": "intensity",
+        "term": "waiter",
         "polarity": "negative"
       },
       {
-        "term": "rudeness",
+        "term": "manager",
         "polarity": "negative"
       }
     ]
@@ -1551,7 +1556,7 @@
     ],
     "predicted": [
       {
-        "term": "barley soup",
+        "term": "mushroom barley soup",
         "polarity": "positive"
       }
     ]
@@ -1643,11 +1648,7 @@
     ],
     "predicted": [
       {
-        "term": "caveat",
-        "polarity": "negative"
-      },
-      {
-        "term": "casseroles",
+        "term": "curried casseroles",
         "polarity": "negative"
       }
     ]
@@ -1711,19 +1712,11 @@
         "polarity": "positive"
       },
       {
-        "term": "devotion",
-        "polarity": "positive"
-      },
-      {
         "term": "cuisine",
         "polarity": "positive"
       },
       {
-        "term": "choice",
-        "polarity": "neutral"
-      },
-      {
-        "term": "seafood lovers",
+        "term": "seafood",
         "polarity": "positive"
       }
     ]
@@ -1741,11 +1734,7 @@
     ],
     "predicted": [
       {
-        "term": "orange",
-        "polarity": "neutral"
-      },
-      {
-        "term": "shot",
+        "term": "orange donut",
         "polarity": "neutral"
       }
     ]
@@ -1780,10 +1769,6 @@
       }
     ],
     "predicted": [
-      {
-        "term": "location",
-        "polarity": "neutral"
-      },
       {
         "term": "meats",
         "polarity": "negative"
@@ -1875,6 +1860,10 @@
       {
         "term": "mojitos",
         "polarity": "positive"
+      },
+      {
+        "term": "service",
+        "polarity": "positive"
       }
     ]
   },
@@ -1913,11 +1902,15 @@
         "polarity": "positive"
       },
       {
-        "term": "cobb",
+        "term": "burgers",
+        "polarity": "neutral"
+      },
+      {
+        "term": "salads",
         "polarity": "positive"
       },
       {
-        "term": "successes",
+        "term": "lemon-dressed cobb",
         "polarity": "positive"
       }
     ]
@@ -2017,7 +2010,7 @@
         "polarity": "negative"
       },
       {
-        "term": "sauce",
+        "term": "mole sauce",
         "polarity": "negative"
       }
     ]
@@ -2035,7 +2028,7 @@
     ],
     "predicted": [
       {
-        "term": "chickens",
+        "term": "roasted chickens",
         "polarity": "positive"
       }
     ]
@@ -2149,14 +2142,6 @@
       {
         "term": "waiters",
         "polarity": "positive"
-      },
-      {
-        "term": "jokes",
-        "polarity": "positive"
-      },
-      {
-        "term": "friendliness",
-        "polarity": "positive"
       }
     ]
   },
@@ -2171,7 +2156,12 @@
         "to": 41
       }
     ],
-    "predicted": []
+    "predicted": [
+      {
+        "term": "priced",
+        "polarity": "positive"
+      }
+    ]
   },
   {
     "id": "11350660#564640#1",
@@ -2192,15 +2182,7 @@
     ],
     "predicted": [
       {
-        "term": "selection",
-        "polarity": "positive"
-      },
-      {
-        "term": "food",
-        "polarity": "positive"
-      },
-      {
-        "term": "choice",
+        "term": "selection of food",
         "polarity": "positive"
       },
       {
@@ -2228,11 +2210,11 @@
     ],
     "predicted": [
       {
-        "term": "suggestion",
+        "term": "dessert",
         "polarity": "negative"
       },
       {
-        "term": "dessert",
+        "term": "taste",
         "polarity": "negative"
       }
     ]
@@ -2268,7 +2250,7 @@
     ],
     "predicted": [
       {
-        "term": "dog",
+        "term": "hot dog",
         "polarity": "positive"
       }
     ]
@@ -2292,8 +2274,8 @@
     ],
     "predicted": [
       {
-        "term": "quaint bar",
-        "polarity": "neutral"
+        "term": "bar",
+        "polarity": "positive"
       },
       {
         "term": "food",
@@ -2318,8 +2300,8 @@
         "polarity": "negative"
       },
       {
-        "term": "tipping regulars",
-        "polarity": "positive"
+        "term": "regulars",
+        "polarity": "neutral"
       }
     ]
   },
@@ -2338,14 +2320,6 @@
       {
         "term": "atmosphere",
         "polarity": "positive"
-      },
-      {
-        "term": "welcome escape",
-        "polarity": "positive"
-      },
-      {
-        "term": "SI mall",
-        "polarity": "neutral"
       }
     ]
   },
@@ -2402,12 +2376,16 @@
         "polarity": "positive"
       },
       {
-        "term": "tasty",
+        "term": "burgers",
         "polarity": "positive"
       },
       {
-        "term": "money",
-        "polarity": "neutral"
+        "term": "salads",
+        "polarity": "positive"
+      },
+      {
+        "term": "mango margareta",
+        "polarity": "positive"
       }
     ]
   },
@@ -2470,10 +2448,6 @@
         "polarity": "positive"
       },
       {
-        "term": "shame",
-        "polarity": "negative"
-      },
-      {
         "term": "staff",
         "polarity": "negative"
       }
@@ -2528,7 +2502,7 @@
     ],
     "predicted": [
       {
-        "term": "alfredo",
+        "term": "fettucino alfredo",
         "polarity": "positive"
       }
     ]
@@ -2574,7 +2548,7 @@
     ],
     "predicted": [
       {
-        "term": "food",
+        "term": "Indian food",
         "polarity": "negative"
       }
     ]
@@ -2618,6 +2592,22 @@
       {
         "term": "Smoked Trout",
         "polarity": "positive"
+      },
+      {
+        "term": "Lamb Chops",
+        "polarity": "neutral"
+      },
+      {
+        "term": "Veal Chops",
+        "polarity": "neutral"
+      },
+      {
+        "term": "Rabbit",
+        "polarity": "neutral"
+      },
+      {
+        "term": "potato gratin",
+        "polarity": "neutral"
       }
     ]
   },
@@ -2652,6 +2642,10 @@
       {
         "term": "food",
         "polarity": "positive"
+      },
+      {
+        "term": "service",
+        "polarity": "positive"
       }
     ]
   },
@@ -2679,6 +2673,14 @@
       }
     ],
     "predicted": [
+      {
+        "term": "eggs benedict",
+        "polarity": "positive"
+      },
+      {
+        "term": "mussels",
+        "polarity": "positive"
+      },
       {
         "term": "hamburger",
         "polarity": "positive"
@@ -2744,7 +2746,7 @@
     ],
     "predicted": [
       {
-        "term": "marnier shrimp",
+        "term": "grand marnier shrimp",
         "polarity": "positive"
       }
     ]
@@ -2814,6 +2816,10 @@
       {
         "term": "flan",
         "polarity": "neutral"
+      },
+      {
+        "term": "sopaipillas",
+        "polarity": "neutral"
       }
     ]
   },
@@ -2870,7 +2876,16 @@
         "to": 29
       }
     ],
-    "predicted": []
+    "predicted": [
+      {
+        "term": "food",
+        "polarity": "negative"
+      },
+      {
+        "term": "service",
+        "polarity": "negative"
+      }
+    ]
   },
   {
     "id": "35709141#1107179#2",
@@ -2887,14 +2902,6 @@
       {
         "term": "sushi",
         "polarity": "negative"
-      },
-      {
-        "term": "blocks",
-        "polarity": "neutral"
-      },
-      {
-        "term": "cell phone",
-        "polarity": "neutral"
       }
     ]
   },
@@ -2973,16 +2980,16 @@
         "polarity": "positive"
       },
       {
-        "term": "creme",
+        "term": "silken creme brulee",
+        "polarity": "positive"
+      },
+      {
+        "term": "thin",
         "polarity": "positive"
       },
       {
         "term": "apple tart",
         "polarity": "positive"
-      },
-      {
-        "term": "restaurant",
-        "polarity": "neutral"
       }
     ]
   },
@@ -3035,15 +3042,15 @@
     ],
     "predicted": [
       {
+        "term": "chili signed",
+        "polarity": "negative"
+      },
+      {
         "term": "food items",
         "polarity": "negative"
       },
       {
-        "term": "fire department",
-        "polarity": "negative"
-      },
-      {
-        "term": "flames",
+        "term": "fire",
         "polarity": "negative"
       }
     ]
@@ -3063,10 +3070,6 @@
       {
         "term": "decor",
         "polarity": "neutral"
-      },
-      {
-        "term": "style restaurant",
-        "polarity": "positive"
       }
     ]
   },
@@ -3117,8 +3120,12 @@
         "polarity": "positive"
       },
       {
-        "term": "beef",
+        "term": "sizzling beef",
         "polarity": "positive"
+      },
+      {
+        "term": "coconut rice",
+        "polarity": "neutral"
       }
     ]
   },
@@ -3135,12 +3142,8 @@
     ],
     "predicted": [
       {
-        "term": "salad",
+        "term": "avocado salad",
         "polarity": "positive"
-      },
-      {
-        "term": "fave",
-        "polarity": "neutral"
       }
     ]
   },
@@ -3157,7 +3160,7 @@
     ],
     "predicted": [
       {
-        "term": "honey rib tips",
+        "term": "honey BBQ rib tips",
         "polarity": "positive"
       }
     ]
@@ -3175,7 +3178,7 @@
     ],
     "predicted": [
       {
-        "term": "food",
+        "term": "Chinese food",
         "polarity": "positive"
       }
     ]
@@ -3331,10 +3334,6 @@
     ],
     "predicted": [
       {
-        "term": "restaurant",
-        "polarity": "negative"
-      },
-      {
         "term": "service",
         "polarity": "positive"
       }
@@ -3399,6 +3398,10 @@
       {
         "term": "drinks",
         "polarity": "positive"
+      },
+      {
+        "term": "appetizers",
+        "polarity": "positive"
       }
     ]
   },
@@ -3417,10 +3420,6 @@
       {
         "term": "pizza",
         "polarity": "positive"
-      },
-      {
-        "term": "New Jersey",
-        "polarity": "neutral"
       }
     ]
   },
@@ -3475,7 +3474,7 @@
     ],
     "predicted": [
       {
-        "term": "food",
+        "term": "chinese food",
         "polarity": "positive"
       }
     ]
@@ -3495,10 +3494,6 @@
       {
         "term": "waiter",
         "polarity": "negative"
-      },
-      {
-        "term": "restaurant",
-        "polarity": "neutral"
       }
     ]
   },
@@ -3533,8 +3528,20 @@
     ],
     "predicted": [
       {
-        "term": "shell crab",
-        "polarity": "positive"
+        "term": "scallops",
+        "polarity": "neutral"
+      },
+      {
+        "term": "asparagus",
+        "polarity": "neutral"
+      },
+      {
+        "term": "soft shell crab",
+        "polarity": "neutral"
+      },
+      {
+        "term": "cheese plate",
+        "polarity": "neutral"
       }
     ]
   },
@@ -3595,6 +3602,10 @@
       {
         "term": "staff",
         "polarity": "positive"
+      },
+      {
+        "term": "Saag gosht",
+        "polarity": "positive"
       }
     ]
   },
@@ -3611,8 +3622,8 @@
     ],
     "predicted": [
       {
-        "term": "knots",
-        "polarity": "neutral"
+        "term": "garlic knots",
+        "polarity": "positive"
       }
     ]
   },
@@ -3629,7 +3640,7 @@
     ],
     "predicted": [
       {
-        "term": "food",
+        "term": "Indian food",
         "polarity": "positive"
       }
     ]
@@ -3646,10 +3657,6 @@
       }
     ],
     "predicted": [
-      {
-        "term": "place",
-        "polarity": "neutral"
-      },
       {
         "term": "pizza",
         "polarity": "positive"
@@ -3671,10 +3678,6 @@
       {
         "term": "music",
         "polarity": "negative"
-      },
-      {
-        "term": "taste",
-        "polarity": "negative"
       }
     ]
   },
@@ -3693,10 +3696,6 @@
       {
         "term": "service",
         "polarity": "positive"
-      },
-      {
-        "term": "air",
-        "polarity": "neutral"
       }
     ]
   },
@@ -3723,7 +3722,7 @@
         "polarity": "positive"
       },
       {
-        "term": "lengths",
+        "term": "staff",
         "polarity": "positive"
       }
     ]
@@ -3787,6 +3786,10 @@
       {
         "term": "sushi",
         "polarity": "positive"
+      },
+      {
+        "term": "cooked food",
+        "polarity": "positive"
       }
     ]
   },
@@ -3841,7 +3844,7 @@
         "polarity": "positive"
       },
       {
-        "term": "dining atmosphere",
+        "term": "atmosphere",
         "polarity": "positive"
       }
     ]
@@ -3869,7 +3872,7 @@
         "polarity": "neutral"
       },
       {
-        "term": "restaurants",
+        "term": "food",
         "polarity": "neutral"
       }
     ]
@@ -3931,6 +3934,10 @@
       {
         "term": "Tacos Pastor",
         "polarity": "positive"
+      },
+      {
+        "term": "Tostada de Tinga",
+        "polarity": "positive"
       }
     ]
   },
@@ -3963,12 +3970,12 @@
         "polarity": "positive"
       },
       {
-        "term": "decor",
+        "term": "managers",
         "polarity": "positive"
       },
       {
-        "term": "while",
-        "polarity": "neutral"
+        "term": "decor",
+        "polarity": "positive"
       }
     ]
   },
@@ -3991,12 +3998,12 @@
     ],
     "predicted": [
       {
-        "term": "take",
+        "term": "soup",
         "polarity": "positive"
       },
       {
-        "term": "soup",
-        "polarity": "positive"
+        "term": "sandwich meal",
+        "polarity": "neutral"
       }
     ]
   },
@@ -4065,12 +4072,8 @@
     ],
     "predicted": [
       {
-        "term": "peas",
+        "term": "chick peas with shrimp (appetizer",
         "polarity": "positive"
-      },
-      {
-        "term": "shrimp",
-        "polarity": "neutral"
       }
     ]
   },
@@ -4091,7 +4094,11 @@
         "polarity": "negative"
       },
       {
-        "term": "smirks",
+        "term": "smirk",
+        "polarity": "negative"
+      },
+      {
+        "term": "back talk",
         "polarity": "negative"
       }
     ]
@@ -4127,8 +4134,12 @@
     ],
     "predicted": [
       {
-        "term": "fries",
-        "polarity": "neutral"
+        "term": "soft",
+        "polarity": "positive"
+      },
+      {
+        "term": "shell crab sandwich with fries",
+        "polarity": "positive"
       }
     ]
   },
@@ -4145,7 +4156,7 @@
     ],
     "predicted": [
       {
-        "term": "style food",
+        "term": "hong kong-style food",
         "polarity": "positive"
       }
     ]
@@ -4275,7 +4286,7 @@
     ],
     "predicted": [
       {
-        "term": "food",
+        "term": "italian food",
         "polarity": "positive"
       }
     ]
@@ -4309,19 +4320,11 @@
         "polarity": "positive"
       },
       {
-        "term": "good",
-        "polarity": "positive"
-      },
-      {
         "term": "rolls",
         "polarity": "positive"
       },
       {
-        "term": "sashimi",
-        "polarity": "negative"
-      },
-      {
-        "term": "level",
+        "term": "sushi/sashimi",
         "polarity": "negative"
       }
     ]
@@ -4359,10 +4362,6 @@
       {
         "term": "price",
         "polarity": "negative"
-      },
-      {
-        "term": "Chinatown",
-        "polarity": "neutral"
       }
     ]
   },
@@ -4409,12 +4408,8 @@
     ],
     "predicted": [
       {
-        "term": "dogs",
+        "term": "hot dogs",
         "polarity": "positive"
-      },
-      {
-        "term": "DOTP",
-        "polarity": "neutral"
       },
       {
         "term": "breakfast sandwiches",
@@ -4425,16 +4420,12 @@
         "polarity": "neutral"
       },
       {
-        "term": "muffins",
+        "term": "English muffins",
         "polarity": "neutral"
       },
       {
-        "term": "pork product",
+        "term": "-based pork product",
         "polarity": "positive"
-      },
-      {
-        "term": "Jersey girls",
-        "polarity": "neutral"
       },
       {
         "term": "Taylor ham",
@@ -4473,8 +4464,16 @@
     ],
     "predicted": [
       {
+        "term": "manager",
+        "polarity": "negative"
+      },
+      {
         "term": "bartender",
         "polarity": "negative"
+      },
+      {
+        "term": "drinks",
+        "polarity": "neutral"
       }
     ]
   },
@@ -4498,10 +4497,6 @@
     "predicted": [
       {
         "term": "service",
-        "polarity": "positive"
-      },
-      {
-        "term": "conversation",
         "polarity": "positive"
       },
       {
@@ -4537,11 +4532,7 @@
         "polarity": "neutral"
       },
       {
-        "term": "chillis",
-        "polarity": "negative"
-      },
-      {
-        "term": "human",
+        "term": "green chillis",
         "polarity": "negative"
       }
     ]
@@ -4609,7 +4600,15 @@
     ],
     "predicted": [
       {
-        "term": "dine",
+        "term": "lunch",
+        "polarity": "neutral"
+      },
+      {
+        "term": "take-out",
+        "polarity": "neutral"
+      },
+      {
+        "term": "dine-in",
         "polarity": "neutral"
       }
     ]
@@ -4637,7 +4636,7 @@
         "polarity": "neutral"
       },
       {
-        "term": "juice concoctions",
+        "term": "fresh juice concoctions",
         "polarity": "positive"
       }
     ]
@@ -4719,6 +4718,10 @@
       {
         "term": "roast chicken",
         "polarity": "neutral"
+      },
+      {
+        "term": "salad",
+        "polarity": "neutral"
       }
     ]
   },
@@ -4741,12 +4744,8 @@
     ],
     "predicted": [
       {
-        "term": "chicken",
+        "term": "chicken with avocado",
         "polarity": "positive"
-      },
-      {
-        "term": "avocado",
-        "polarity": "neutral"
       },
       {
         "term": "tuna",
@@ -4795,10 +4794,6 @@
         "polarity": "negative"
       },
       {
-        "term": "side",
-        "polarity": "neutral"
-      },
-      {
         "term": "sauce",
         "polarity": "negative"
       }
@@ -4817,7 +4812,7 @@
     ],
     "predicted": [
       {
-        "term": "Milk Ball Gelato",
+        "term": "Malted Milk Ball Gelato",
         "polarity": "positive"
       }
     ]
@@ -4874,10 +4869,6 @@
       }
     ],
     "predicted": [
-      {
-        "term": "con",
-        "polarity": "negative"
-      },
       {
         "term": "bar service",
         "polarity": "negative"
@@ -4939,12 +4930,16 @@
     ],
     "predicted": [
       {
-        "term": "vinegar",
+        "term": "eaten",
         "polarity": "neutral"
       },
       {
-        "term": "ginger",
-        "polarity": "positive"
+        "term": "black vinegar",
+        "polarity": "neutral"
+      },
+      {
+        "term": "shredded ginger",
+        "polarity": "neutral"
       }
     ]
   },
@@ -4987,16 +4982,12 @@
         "polarity": "negative"
       },
       {
-        "term": "duo performing",
+        "term": "disco pop duo",
         "polarity": "negative"
       },
       {
         "term": "escargot",
         "polarity": "negative"
-      },
-      {
-        "term": "plate",
-        "polarity": "neutral"
       }
     ]
   },
@@ -5061,10 +5052,6 @@
       {
         "term": "waiters",
         "polarity": "negative"
-      },
-      {
-        "term": "SEVERE ATTITUE ADJUSTMENTS",
-        "polarity": "negative"
       }
     ]
   },
@@ -5105,10 +5092,6 @@
       {
         "term": "waiter",
         "polarity": "negative"
-      },
-      {
-        "term": "job",
-        "polarity": "neutral"
       }
     ]
   },
@@ -5131,11 +5114,11 @@
     ],
     "predicted": [
       {
-        "term": "Dieters",
+        "term": "salads",
         "polarity": "neutral"
       },
       {
-        "term": "platters",
+        "term": "vegetarian platters",
         "polarity": "positive"
       }
     ]
@@ -5153,12 +5136,12 @@
     ],
     "predicted": [
       {
-        "term": "meal",
-        "polarity": "positive"
+        "term": "filling",
+        "polarity": "neutral"
       },
       {
-        "term": "go",
-        "polarity": "neutral"
+        "term": "meal",
+        "polarity": "positive"
       }
     ]
   },
@@ -5211,7 +5194,7 @@
     ],
     "predicted": [
       {
-        "term": "Bay movie theater",
+        "term": "pizza",
         "polarity": "neutral"
       }
     ]
@@ -5309,6 +5292,14 @@
       {
         "term": "host",
         "polarity": "positive"
+      },
+      {
+        "term": "owner",
+        "polarity": "neutral"
+      },
+      {
+        "term": "servers",
+        "polarity": "positive"
       }
     ]
   },
@@ -5338,6 +5329,10 @@
     "predicted": [
       {
         "term": "food",
+        "polarity": "neutral"
+      },
+      {
+        "term": "atmosphere",
         "polarity": "neutral"
       },
       {
@@ -5385,7 +5380,12 @@
         "to": 49
       }
     ],
-    "predicted": []
+    "predicted": [
+      {
+        "term": "Vietnamese Beef Noodle Soup",
+        "polarity": "neutral"
+      }
+    ]
   },
   {
     "id": "11661949#1709112#5",
@@ -5400,7 +5400,7 @@
     ],
     "predicted": [
       {
-        "term": "dining experience",
+        "term": "dining",
         "polarity": "negative"
       }
     ]
@@ -5418,16 +5418,8 @@
     ],
     "predicted": [
       {
-        "term": "place",
-        "polarity": "neutral"
-      },
-      {
-        "term": "food",
+        "term": "Indian food",
         "polarity": "positive"
-      },
-      {
-        "term": "New York",
-        "polarity": "neutral"
       }
     ]
   },
@@ -5558,10 +5550,6 @@
       {
         "term": "crust",
         "polarity": "positive"
-      },
-      {
-        "term": "crispy",
-        "polarity": "positive"
       }
     ]
   },
@@ -5578,16 +5566,8 @@
     ],
     "predicted": [
       {
-        "term": "place",
-        "polarity": "neutral"
-      },
-      {
         "term": "sushi",
         "polarity": "positive"
-      },
-      {
-        "term": "city",
-        "polarity": "neutral"
       }
     ]
   },
@@ -5610,16 +5590,8 @@
     ],
     "predicted": [
       {
-        "term": "selection",
+        "term": "rolls with crab",
         "polarity": "positive"
-      },
-      {
-        "term": "rolls",
-        "polarity": "positive"
-      },
-      {
-        "term": "crab",
-        "polarity": "neutral"
       }
     ]
   },
@@ -5646,7 +5618,20 @@
         "to": 62
       }
     ],
-    "predicted": []
+    "predicted": [
+      {
+        "term": "host",
+        "polarity": "positive"
+      },
+      {
+        "term": "bartender",
+        "polarity": "neutral"
+      },
+      {
+        "term": "servers",
+        "polarity": "positive"
+      }
+    ]
   },
   {
     "id": "11349871#518230#3",
@@ -5685,11 +5670,11 @@
     ],
     "predicted": [
       {
-        "term": "Favourites",
+        "term": "potato spinach gnocchi",
         "polarity": "positive"
       },
       {
-        "term": "potato spinach gnocchi",
+        "term": "lamb",
         "polarity": "positive"
       }
     ]
@@ -5713,10 +5698,6 @@
       {
         "term": "lunch",
         "polarity": "neutral"
-      },
-      {
-        "term": "walking",
-        "polarity": "negative"
       }
     ]
   },
@@ -5733,16 +5714,8 @@
     ],
     "predicted": [
       {
-        "term": "regulars",
-        "polarity": "neutral"
-      },
-      {
         "term": "sandwiches",
         "polarity": "positive"
-      },
-      {
-        "term": "star",
-        "polarity": "neutral"
       }
     ]
   },
@@ -5765,7 +5738,11 @@
     ],
     "predicted": [
       {
-        "term": "cheese cart",
+        "term": "Portuguese cheese cart",
+        "polarity": "positive"
+      },
+      {
+        "term": "port",
         "polarity": "positive"
       }
     ]
@@ -5979,6 +5956,10 @@
         "polarity": "positive"
       },
       {
+        "term": "wait",
+        "polarity": "positive"
+      },
+      {
         "term": "price",
         "polarity": "neutral"
       }
@@ -6025,10 +6006,6 @@
         "polarity": "neutral"
       },
       {
-        "term": "deal",
-        "polarity": "positive"
-      },
-      {
         "term": "Cosi sandwiches",
         "polarity": "negative"
       }
@@ -6065,19 +6042,11 @@
     ],
     "predicted": [
       {
-        "term": "restaurant",
+        "term": "Japanese",
         "polarity": "negative"
       },
       {
-        "term": "East Village",
-        "polarity": "neutral"
-      },
-      {
         "term": "prices",
-        "polarity": "positive"
-      },
-      {
-        "term": "repeat visits",
         "polarity": "positive"
       }
     ]
@@ -6105,7 +6074,7 @@
         "polarity": "positive"
       },
       {
-        "term": "nightmare",
+        "term": "waiting",
         "polarity": "negative"
       }
     ]
@@ -6145,7 +6114,12 @@
         "to": 45
       }
     ],
-    "predicted": []
+    "predicted": [
+      {
+        "term": "brunch",
+        "polarity": "neutral"
+      }
+    ]
   },
   {
     "id": "35819603#1613701#3",
@@ -6159,10 +6133,6 @@
       }
     ],
     "predicted": [
-      {
-        "term": "plenty",
-        "polarity": "positive"
-      },
       {
         "term": "food",
         "polarity": "positive"
@@ -6236,12 +6206,8 @@
     ],
     "predicted": [
       {
-        "term": "bistro",
-        "polarity": "positive"
-      },
-      {
-        "term": "experience",
-        "polarity": "positive"
+        "term": "dinner",
+        "polarity": "neutral"
       }
     ]
   },
@@ -6259,10 +6225,6 @@
     "predicted": [
       {
         "term": "SERVICE",
-        "polarity": "positive"
-      },
-      {
-        "term": "FRENCH RESTAURANT",
         "polarity": "positive"
       }
     ]
@@ -6328,12 +6290,16 @@
     ],
     "predicted": [
       {
-        "term": "mountain",
+        "term": "chicken",
         "polarity": "neutral"
       },
       {
         "term": "rice",
         "polarity": "positive"
+      },
+      {
+        "term": "beans",
+        "polarity": "neutral"
       }
     ]
   },
@@ -6385,6 +6351,10 @@
     "predicted": [
       {
         "term": "food",
+        "polarity": "positive"
+      },
+      {
+        "term": "value",
         "polarity": "positive"
       }
     ]
@@ -6438,15 +6408,19 @@
     ],
     "predicted": [
       {
-        "term": "Casablanca",
-        "polarity": "neutral"
-      },
-      {
         "term": "falafel",
         "polarity": "positive"
       },
       {
-        "term": "Mediterranean",
+        "term": "tabouleh",
+        "polarity": "positive"
+      },
+      {
+        "term": "humus",
+        "polarity": "positive"
+      },
+      {
+        "term": "Mediterranean delights",
         "polarity": "positive"
       }
     ]
@@ -6468,8 +6442,8 @@
         "polarity": "positive"
       },
       {
-        "term": "crispy",
-        "polarity": "positive"
+        "term": "serve",
+        "polarity": "neutral"
       }
     ]
   },
@@ -6502,7 +6476,12 @@
         "to": 4
       }
     ],
-    "predicted": []
+    "predicted": [
+      {
+        "term": "Chef",
+        "polarity": "positive"
+      }
+    ]
   },
   {
     "id": "33059931#926509#2",
@@ -6523,6 +6502,10 @@
     ],
     "predicted": [
       {
+        "term": "priced",
+        "polarity": "positive"
+      },
+      {
         "term": "sushi",
         "polarity": "positive"
       }
@@ -6539,7 +6522,12 @@
         "to": 33
       }
     ],
-    "predicted": []
+    "predicted": [
+      {
+        "term": "Seafood Paella",
+        "polarity": "positive"
+      }
+    ]
   },
   {
     "id": "35819603#1613701#4",
@@ -6559,6 +6547,10 @@
       }
     ],
     "predicted": [
+      {
+        "term": "apetizers",
+        "polarity": "positive"
+      },
       {
         "term": "Sangria",
         "polarity": "positive"
@@ -6660,6 +6652,10 @@
       {
         "term": "Host",
         "polarity": "negative"
+      },
+      {
+        "term": "Hostess",
+        "polarity": "negative"
       }
     ]
   },
@@ -6688,14 +6684,6 @@
       {
         "term": "meal",
         "polarity": "positive"
-      },
-      {
-        "term": "Leon",
-        "polarity": "neutral"
-      },
-      {
-        "term": "weekend",
-        "polarity": "neutral"
       }
     ]
   },
@@ -6710,7 +6698,12 @@
         "to": 38
       }
     ],
-    "predicted": []
+    "predicted": [
+      {
+        "term": "salmon dishes",
+        "polarity": "positive"
+      }
+    ]
   },
   {
     "id": "11351451#805713#1",
@@ -6725,7 +6718,7 @@
     ],
     "predicted": [
       {
-        "term": "gras",
+        "term": "foie gras",
         "polarity": "positive"
       }
     ]
@@ -6745,10 +6738,6 @@
       {
         "term": "menu",
         "polarity": "neutral"
-      },
-      {
-        "term": "influences",
-        "polarity": "positive"
       }
     ]
   },
@@ -6801,15 +6790,15 @@
     ],
     "predicted": [
       {
-        "term": "jazz singer",
-        "polarity": "positive"
-      },
-      {
-        "term": "voice",
+        "term": "jazz",
         "polarity": "positive"
       },
       {
         "term": "cals",
+        "polarity": "neutral"
+      },
+      {
+        "term": "eat",
         "polarity": "neutral"
       }
     ]
@@ -6873,6 +6862,18 @@
         "polarity": "neutral"
       },
       {
+        "term": "breakfast food",
+        "polarity": "neutral"
+      },
+      {
+        "term": "soups",
+        "polarity": "neutral"
+      },
+      {
+        "term": "salads",
+        "polarity": "neutral"
+      },
+      {
         "term": "sandwiches",
         "polarity": "neutral"
       }
@@ -6890,10 +6891,6 @@
       }
     ],
     "predicted": [
-      {
-        "term": "HIGHLY",
-        "polarity": "negative"
-      },
       {
         "term": "FOOD",
         "polarity": "negative"
@@ -6929,11 +6926,11 @@
         "polarity": "neutral"
       },
       {
-        "term": "OVEN",
-        "polarity": "neutral"
+        "term": "CRABCAKES",
+        "polarity": "negative"
       },
       {
-        "term": "CRABCAKES",
+        "term": "MAC AND CHEESE",
         "polarity": "negative"
       }
     ]
@@ -6963,10 +6960,6 @@
       {
         "term": "prices",
         "polarity": "negative"
-      },
-      {
-        "term": "Brooklyn",
-        "polarity": "neutral"
       }
     ]
   },
@@ -7001,7 +6994,7 @@
     ],
     "predicted": [
       {
-        "term": "spot",
+        "term": "food",
         "polarity": "positive"
       }
     ]
@@ -7053,6 +7046,10 @@
         "polarity": "positive"
       },
       {
+        "term": "price",
+        "polarity": "negative"
+      },
+      {
         "term": "drinks",
         "polarity": "neutral"
       }
@@ -7071,7 +7068,7 @@
     ],
     "predicted": [
       {
-        "term": "lunches",
+        "term": "casual lunches",
         "polarity": "neutral"
       }
     ]
@@ -7089,7 +7086,7 @@
     ],
     "predicted": [
       {
-        "term": "Tequila fan",
+        "term": "Tequila",
         "polarity": "positive"
       }
     ]
@@ -7115,6 +7112,10 @@
       {
         "term": "beer selection",
         "polarity": "positive"
+      },
+      {
+        "term": "beers",
+        "polarity": "neutral"
       }
     ]
   },
@@ -7183,7 +7184,7 @@
     ],
     "predicted": [
       {
-        "term": "pastas",
+        "term": "homemade pastas",
         "polarity": "positive"
       },
       {
@@ -7211,7 +7212,7 @@
     ],
     "predicted": [
       {
-        "term": "risotto",
+        "term": "vegetable risotto",
         "polarity": "negative"
       },
       {
@@ -7233,14 +7234,6 @@
     ],
     "predicted": [
       {
-        "term": "draw",
-        "polarity": "positive"
-      },
-      {
-        "term": "place",
-        "polarity": "neutral"
-      },
-      {
         "term": "price",
         "polarity": "positive"
       }
@@ -7257,7 +7250,12 @@
         "to": 45
       }
     ],
-    "predicted": []
+    "predicted": [
+      {
+        "term": "service",
+        "polarity": "negative"
+      }
+    ]
   },
   {
     "id": "32405935#675215#1",
@@ -7322,7 +7320,15 @@
         "polarity": "positive"
       },
       {
-        "term": "sorbets",
+        "term": "soup",
+        "polarity": "positive"
+      },
+      {
+        "term": "pizza",
+        "polarity": "positive"
+      },
+      {
+        "term": "homemade sorbets",
         "polarity": "positive"
       }
     ]
@@ -7356,6 +7362,10 @@
         "polarity": "neutral"
       },
       {
+        "term": "entree",
+        "polarity": "positive"
+      },
+      {
         "term": "deserts",
         "polarity": "positive"
       }
@@ -7381,6 +7391,10 @@
     "predicted": [
       {
         "term": "sushi",
+        "polarity": "positive"
+      },
+      {
+        "term": "priced",
         "polarity": "positive"
       }
     ]
@@ -7426,7 +7440,20 @@
         "to": 59
       }
     ],
-    "predicted": []
+    "predicted": [
+      {
+        "term": "grill",
+        "polarity": "positive"
+      },
+      {
+        "term": "Churrasco",
+        "polarity": "neutral"
+      },
+      {
+        "term": "Ribs",
+        "polarity": "neutral"
+      }
+    ]
   },
   {
     "id": "35196520#758440#0",
@@ -7453,8 +7480,12 @@
     ],
     "predicted": [
       {
-        "term": "items",
+        "term": "traditional Italian items",
         "polarity": "positive"
+      },
+      {
+        "term": "served",
+        "polarity": "neutral"
       },
       {
         "term": "setting",
@@ -7481,7 +7512,11 @@
     ],
     "predicted": [
       {
-        "term": "mocha",
+        "term": "iced blended mocha",
+        "polarity": "positive"
+      },
+      {
+        "term": "hot white mocha",
         "polarity": "positive"
       }
     ]
@@ -7499,10 +7534,6 @@
     ],
     "predicted": [
       {
-        "term": "Tuesday",
-        "polarity": "neutral"
-      },
-      {
         "term": "lunch",
         "polarity": "neutral"
       }
@@ -7519,7 +7550,12 @@
         "to": 53
       }
     ],
-    "predicted": []
+    "predicted": [
+      {
+        "term": "parmesan cheese",
+        "polarity": "negative"
+      }
+    ]
   },
   {
     "id": "35177381#521555#1",
@@ -7548,6 +7584,10 @@
       {
         "term": "waitress",
         "polarity": "negative"
+      },
+      {
+        "term": "food",
+        "polarity": "neutral"
       },
       {
         "term": "wine",
@@ -7580,10 +7620,6 @@
       {
         "term": "portions",
         "polarity": "negative"
-      },
-      {
-        "term": "place",
-        "polarity": "negative"
       }
     ]
   },
@@ -7612,11 +7648,11 @@
     ],
     "predicted": [
       {
-        "term": "lady",
-        "polarity": "negative"
+        "term": "salad",
+        "polarity": "neutral"
       },
       {
-        "term": "salad",
+        "term": "salad dressing",
         "polarity": "neutral"
       },
       {
@@ -7638,23 +7674,11 @@
     ],
     "predicted": [
       {
-        "term": "El Nidos",
-        "polarity": "neutral"
-      },
-      {
-        "term": "restaurants",
-        "polarity": "positive"
-      },
-      {
-        "term": "New York",
-        "polarity": "neutral"
-      },
-      {
         "term": "variety",
         "polarity": "positive"
       },
       {
-        "term": "tasty",
+        "term": "pizza's",
         "polarity": "positive"
       }
     ]
@@ -7698,14 +7722,6 @@
       {
         "term": "bum",
         "polarity": "negative"
-      },
-      {
-        "term": "customer",
-        "polarity": "neutral"
-      },
-      {
-        "term": "place",
-        "polarity": "neutral"
       }
     ]
   },
@@ -7734,10 +7750,6 @@
       {
         "term": "staff",
         "polarity": "positive"
-      },
-      {
-        "term": "visit",
-        "polarity": "neutral"
       }
     ]
   },
@@ -7752,7 +7764,12 @@
         "to": 38
       }
     ],
-    "predicted": []
+    "predicted": [
+      {
+        "term": "bar",
+        "polarity": "neutral"
+      }
+    ]
   },
   {
     "id": "35816071#637243#1",
@@ -7767,15 +7784,7 @@
     ],
     "predicted": [
       {
-        "term": "Chef Vincenzo",
-        "polarity": "positive"
-      },
-      {
-        "term": "talent",
-        "polarity": "positive"
-      },
-      {
-        "term": "Roman",
+        "term": "Chef",
         "polarity": "positive"
       }
     ]
@@ -7799,15 +7808,11 @@
     ],
     "predicted": [
       {
-        "term": "food",
+        "term": "Indian food",
         "polarity": "positive"
       },
       {
         "term": "service",
-        "polarity": "positive"
-      },
-      {
-        "term": "Curry Leaf",
         "polarity": "positive"
       }
     ]
@@ -7843,20 +7848,20 @@
     ],
     "predicted": [
       {
-        "term": "stew",
-        "polarity": "neutral"
+        "term": "Odessa stew",
+        "polarity": "positive"
+      },
+      {
+        "term": "Rabbit stew",
+        "polarity": "positive"
       },
       {
         "term": "salads",
         "polarity": "positive"
       },
       {
-        "term": "summer",
-        "polarity": "neutral"
-      },
-      {
-        "term": "mom",
-        "polarity": "neutral"
+        "term": "kompot",
+        "polarity": "positive"
       }
     ]
   },
@@ -7872,10 +7877,6 @@
       }
     ],
     "predicted": [
-      {
-        "term": "daughter",
-        "polarity": "neutral"
-      },
       {
         "term": "lunch",
         "polarity": "positive"
@@ -7913,15 +7914,11 @@
     ],
     "predicted": [
       {
-        "term": "quality",
+        "term": "quality of",
         "polarity": "positive"
       },
       {
         "term": "meat",
-        "polarity": "neutral"
-      },
-      {
-        "term": "grocery store",
         "polarity": "neutral"
       }
     ]
@@ -7945,7 +7942,11 @@
     ],
     "predicted": [
       {
-        "term": "juices",
+        "term": "smoothies",
+        "polarity": "neutral"
+      },
+      {
+        "term": "fresh juices",
         "polarity": "positive"
       }
     ]
@@ -7969,7 +7970,7 @@
     ],
     "predicted": [
       {
-        "term": "codfish",
+        "term": "black roasted codfish",
         "polarity": "positive"
       },
       {
@@ -8007,16 +8008,12 @@
         "polarity": "neutral"
       },
       {
+        "term": "menu",
+        "polarity": "neutral"
+      },
+      {
         "term": "waiter",
         "polarity": "negative"
-      },
-      {
-        "term": "resturant",
-        "polarity": "negative"
-      },
-      {
-        "term": "place",
-        "polarity": "neutral"
       }
     ]
   },
@@ -8039,6 +8036,10 @@
     ],
     "predicted": [
       {
+        "term": "dark",
+        "polarity": "negative"
+      },
+      {
         "term": "chicken",
         "polarity": "negative"
       }
@@ -8057,10 +8058,6 @@
     ],
     "predicted": [
       {
-        "term": "hrs",
-        "polarity": "negative"
-      },
-      {
         "term": "reservation",
         "polarity": "neutral"
       }
@@ -8077,7 +8074,12 @@
         "to": 33
       }
     ],
-    "predicted": []
+    "predicted": [
+      {
+        "term": "brunch",
+        "polarity": "neutral"
+      }
+    ]
   },
   {
     "id": "33069925#747092#0",
@@ -8118,6 +8120,10 @@
       {
         "term": "food",
         "polarity": "positive"
+      },
+      {
+        "term": "served",
+        "polarity": "positive"
       }
     ]
   },
@@ -8146,15 +8152,15 @@
     ],
     "predicted": [
       {
-        "term": "dishes",
-        "polarity": "positive"
-      },
-      {
-        "term": "restaurant",
+        "term": "erbazzone emiliana",
         "polarity": "neutral"
       },
       {
-        "term": "care",
+        "term": "mostarda on the cheese plate",
+        "polarity": "neutral"
+      },
+      {
+        "term": "dishes",
         "polarity": "positive"
       }
     ]
@@ -8190,10 +8196,6 @@
       {
         "term": "bar",
         "polarity": "neutral"
-      },
-      {
-        "term": "vibe",
-        "polarity": "positive"
       }
     ]
   },
@@ -8217,6 +8219,10 @@
     "predicted": [
       {
         "term": "candlelight",
+        "polarity": "neutral"
+      },
+      {
+        "term": "music",
         "polarity": "neutral"
       }
     ]
@@ -8252,7 +8258,7 @@
     ],
     "predicted": [
       {
-        "term": "dining experience",
+        "term": "dining",
         "polarity": "positive"
       }
     ]
@@ -8354,7 +8360,7 @@
     ],
     "predicted": [
       {
-        "term": "food",
+        "term": "Japanese food",
         "polarity": "positive"
       }
     ]
@@ -8428,11 +8434,7 @@
         "polarity": "positive"
       },
       {
-        "term": "fact",
-        "polarity": "negative"
-      },
-      {
-        "term": "lobster meat",
+        "term": "artifical lobster meat",
         "polarity": "negative"
       }
     ]
@@ -8456,7 +8458,7 @@
     ],
     "predicted": [
       {
-        "term": "wheat pizza",
+        "term": "wheat crusted pizza made",
         "polarity": "neutral"
       },
       {
@@ -8494,7 +8496,7 @@
         "polarity": "positive"
       },
       {
-        "term": "seafood joint",
+        "term": "seafood",
         "polarity": "neutral"
       },
       {
@@ -8520,11 +8522,11 @@
     ],
     "predicted": [
       {
-        "term": "cake",
+        "term": "icing",
         "polarity": "positive"
       },
       {
-        "term": "light",
+        "term": "cake",
         "polarity": "positive"
       }
     ]
@@ -8570,8 +8572,8 @@
     ],
     "predicted": [
       {
-        "term": "restaurant",
-        "polarity": "neutral"
+        "term": "wait staff",
+        "polarity": "negative"
       }
     ]
   },
@@ -8598,11 +8600,7 @@
         "polarity": "positive"
       },
       {
-        "term": "alot",
-        "polarity": "positive"
-      },
-      {
-        "term": "regions",
+        "term": "priced",
         "polarity": "positive"
       }
     ]
@@ -8636,7 +8634,12 @@
         "to": 59
       }
     ],
-    "predicted": []
+    "predicted": [
+      {
+        "term": "bathroom",
+        "polarity": "positive"
+      }
+    ]
   },
   {
     "id": "32893040#1716582#1",
@@ -8675,10 +8678,6 @@
     ],
     "predicted": [
       {
-        "term": "delivers",
-        "polarity": "positive"
-      },
-      {
         "term": "food",
         "polarity": "positive"
       },
@@ -8688,10 +8687,6 @@
       },
       {
         "term": "service",
-        "polarity": "positive"
-      },
-      {
-        "term": "repast",
         "polarity": "positive"
       }
     ]
@@ -8711,14 +8706,6 @@
       {
         "term": "WAITERS",
         "polarity": "negative"
-      },
-      {
-        "term": "SIDEWALK",
-        "polarity": "neutral"
-      },
-      {
-        "term": "US SUSPICIOUS",
-        "polarity": "negative"
       }
     ]
   },
@@ -8735,7 +8722,7 @@
     ],
     "predicted": [
       {
-        "term": "MEAL",
+        "term": "ITALIAN MEAL",
         "polarity": "positive"
       }
     ]
@@ -8753,12 +8740,12 @@
     ],
     "predicted": [
       {
-        "term": "Parisi",
+        "term": "pizza",
         "polarity": "neutral"
       },
       {
-        "term": "pizza",
-        "polarity": "neutral"
+        "term": "wait",
+        "polarity": "positive"
       }
     ]
   },
@@ -8811,7 +8798,11 @@
     ],
     "predicted": [
       {
-        "term": "burgers",
+        "term": "organic",
+        "polarity": "positive"
+      },
+      {
+        "term": "grilled burgers",
         "polarity": "positive"
       },
       {
@@ -8819,8 +8810,28 @@
         "polarity": "positive"
       },
       {
-        "term": "Jerusalem style falafel wraps",
+        "term": "Jerusalem market-style",
+        "polarity": "neutral"
+      },
+      {
+        "term": "falafel wraps",
         "polarity": "positive"
+      },
+      {
+        "term": "Mediterranean salads",
+        "polarity": "positive"
+      },
+      {
+        "term": "beets",
+        "polarity": "neutral"
+      },
+      {
+        "term": "goat cheese",
+        "polarity": "neutral"
+      },
+      {
+        "term": "walnuts",
+        "polarity": "neutral"
       }
     ]
   },
@@ -8843,12 +8854,8 @@
     ],
     "predicted": [
       {
-        "term": "dining experience",
+        "term": "dining",
         "polarity": "negative"
-      },
-      {
-        "term": "new york",
-        "polarity": "neutral"
       },
       {
         "term": "waiter",
@@ -8875,19 +8882,11 @@
     ],
     "predicted": [
       {
-        "term": "velvet",
-        "polarity": "positive"
+        "term": "red velvet",
+        "polarity": "neutral"
       },
       {
         "term": "texture",
-        "polarity": "positive"
-      },
-      {
-        "term": "velvety",
-        "polarity": "positive"
-      },
-      {
-        "term": "hint",
         "polarity": "positive"
       },
       {
@@ -8909,8 +8908,8 @@
     ],
     "predicted": [
       {
-        "term": "corner table",
-        "polarity": "neutral"
+        "term": "round corner table",
+        "polarity": "positive"
       },
       {
         "term": "window",
@@ -8937,12 +8936,8 @@
     ],
     "predicted": [
       {
-        "term": "twist",
+        "term": "twist on pizza",
         "polarity": "positive"
-      },
-      {
-        "term": "pizza",
-        "polarity": "neutral"
       },
       {
         "term": "flavor",
@@ -8963,23 +8958,7 @@
     ],
     "predicted": [
       {
-        "term": "lack",
-        "polarity": "negative"
-      },
-      {
         "term": "AC",
-        "polarity": "negative"
-      },
-      {
-        "term": "fact",
-        "polarity": "negative"
-      },
-      {
-        "term": "bodies",
-        "polarity": "negative"
-      },
-      {
-        "term": "turn",
         "polarity": "negative"
       }
     ]
@@ -9003,16 +8982,8 @@
     ],
     "predicted": [
       {
-        "term": "Little Pie Company",
-        "polarity": "positive"
-      },
-      {
-        "term": "reviews",
-        "polarity": "neutral"
-      },
-      {
-        "term": "Central location",
-        "polarity": "neutral"
+        "term": "service",
+        "polarity": "negative"
       }
     ]
   },
@@ -9031,10 +9002,6 @@
       {
         "term": "location",
         "polarity": "negative"
-      },
-      {
-        "term": "treasure",
-        "polarity": "neutral"
       }
     ]
   },
@@ -9051,7 +9018,11 @@
     ],
     "predicted": [
       {
-        "term": "effort",
+        "term": "display",
+        "polarity": "negative"
+      },
+      {
+        "term": "quality",
         "polarity": "negative"
       },
       {
@@ -9091,18 +9062,6 @@
     ],
     "predicted": [
       {
-        "term": "Glechik",
-        "polarity": "neutral"
-      },
-      {
-        "term": "restaurant",
-        "polarity": "neutral"
-      },
-      {
-        "term": "standards",
-        "polarity": "negative"
-      },
-      {
         "term": "food",
         "polarity": "positive"
       }
@@ -9131,7 +9090,7 @@
         "polarity": "positive"
       },
       {
-        "term": "cuisine",
+        "term": "Italian cuisine",
         "polarity": "positive"
       }
     ]
@@ -9149,7 +9108,7 @@
     ],
     "predicted": [
       {
-        "term": "jewel",
+        "term": "atmoshere",
         "polarity": "positive"
       }
     ]
@@ -9185,10 +9144,6 @@
     ],
     "predicted": [
       {
-        "term": "date heaven",
-        "polarity": "positive"
-      },
-      {
         "term": "booth",
         "polarity": "neutral"
       },
@@ -9198,6 +9153,10 @@
       },
       {
         "term": "food",
+        "polarity": "positive"
+      },
+      {
+        "term": "service",
         "polarity": "positive"
       }
     ]
@@ -9217,10 +9176,6 @@
       {
         "term": "coffee",
         "polarity": "positive"
-      },
-      {
-        "term": "Starbucks",
-        "polarity": "negative"
       }
     ]
   },
@@ -9277,20 +9232,16 @@
     ],
     "predicted": [
       {
+        "term": "priced",
+        "polarity": "negative"
+      },
+      {
         "term": "food",
         "polarity": "negative"
       },
       {
-        "term": "ghetto scenery",
-        "polarity": "neutral"
-      },
-      {
-        "term": "BX",
-        "polarity": "positive"
-      },
-      {
-        "term": "place",
-        "polarity": "positive"
+        "term": "scenery",
+        "polarity": "negative"
       }
     ]
   },
@@ -9313,15 +9264,11 @@
     ],
     "predicted": [
       {
-        "term": "hamburger",
-        "polarity": "positive"
+        "term": "hamburger with special sauce",
+        "polarity": "neutral"
       },
       {
-        "term": "sauce",
-        "polarity": "positive"
-      },
-      {
-        "term": "mac",
+        "term": "big mac",
         "polarity": "negative"
       }
     ]
@@ -9351,8 +9298,16 @@
     ],
     "predicted": [
       {
-        "term": "dente pasta",
+        "term": "al dente pasta",
         "polarity": "positive"
+      },
+      {
+        "term": "in",
+        "polarity": "positive"
+      },
+      {
+        "term": "sauce",
+        "polarity": "neutral"
       },
       {
         "term": "portions",
@@ -9385,14 +9340,6 @@
       {
         "term": "food",
         "polarity": "positive"
-      },
-      {
-        "term": "restaurants",
-        "polarity": "neutral"
-      },
-      {
-        "term": "area",
-        "polarity": "neutral"
       }
     ]
   },
@@ -9437,12 +9384,8 @@
     ],
     "predicted": [
       {
-        "term": "place",
+        "term": "owners",
         "polarity": "positive"
-      },
-      {
-        "term": "keeper",
-        "polarity": "neutral"
       }
     ]
   },
@@ -9479,10 +9422,6 @@
       {
         "term": "place",
         "polarity": "positive"
-      },
-      {
-        "term": "welcoming",
-        "polarity": "positive"
       }
     ]
   },
@@ -9517,10 +9456,6 @@
     ],
     "predicted": [
       {
-        "term": "warmth",
-        "polarity": "positive"
-      },
-      {
         "term": "place",
         "polarity": "positive"
       },
@@ -9545,14 +9480,6 @@
       {
         "term": "service",
         "polarity": "positive"
-      },
-      {
-        "term": "deal",
-        "polarity": "positive"
-      },
-      {
-        "term": "birthdays",
-        "polarity": "neutral"
       }
     ]
   },
@@ -9603,23 +9530,11 @@
     ],
     "predicted": [
       {
-        "term": "complaint",
-        "polarity": "negative"
-      },
-      {
         "term": "fortune cookies",
         "polarity": "negative"
       },
       {
         "term": "cookie",
-        "polarity": "neutral"
-      },
-      {
-        "term": "luck",
-        "polarity": "negative"
-      },
-      {
-        "term": "Kar",
         "polarity": "neutral"
       }
     ]
@@ -9662,6 +9577,10 @@
     "predicted": [
       {
         "term": "mojito",
+        "polarity": "neutral"
+      },
+      {
+        "term": "back patio",
         "polarity": "neutral"
       }
     ]
@@ -9711,19 +9630,11 @@
     ],
     "predicted": [
       {
-        "term": "Saturday",
-        "polarity": "neutral"
-      },
-      {
         "term": "meal",
         "polarity": "positive"
       },
       {
-        "term": "lamb",
-        "polarity": "neutral"
-      },
-      {
-        "term": "potatoes",
+        "term": "braised lamb shank with mashed potatoes",
         "polarity": "neutral"
       }
     ]
@@ -9785,6 +9696,10 @@
     ],
     "predicted": [
       {
+        "term": "bar",
+        "polarity": "neutral"
+      },
+      {
         "term": "bartender",
         "polarity": "negative"
       }
@@ -9815,11 +9730,15 @@
     ],
     "predicted": [
       {
-        "term": "pork dumplings",
+        "term": "fried pork dumplings",
         "polarity": "positive"
       },
       {
-        "term": "rice",
+        "term": "orange chicken/beef",
+        "polarity": "positive"
+      },
+      {
+        "term": "fried rice",
         "polarity": "positive"
       }
     ]
@@ -9836,6 +9755,10 @@
       }
     ],
     "predicted": [
+      {
+        "term": "choices",
+        "polarity": "positive"
+      },
       {
         "term": "menu",
         "polarity": "neutral"
@@ -9855,7 +9778,7 @@
     ],
     "predicted": [
       {
-        "term": "fries",
+        "term": "french fries",
         "polarity": "positive"
       },
       {
@@ -9895,6 +9818,10 @@
     ],
     "predicted": [
       {
+        "term": "wait",
+        "polarity": "neutral"
+      },
+      {
         "term": "manager",
         "polarity": "negative"
       },
@@ -9921,15 +9848,7 @@
     ],
     "predicted": [
       {
-        "term": "boutique selection",
-        "polarity": "neutral"
-      },
-      {
-        "term": "wines",
-        "polarity": "neutral"
-      },
-      {
-        "term": "variety",
+        "term": "selection of wines",
         "polarity": "positive"
       }
     ]
@@ -9953,12 +9872,12 @@
     ],
     "predicted": [
       {
-        "term": "assortment",
+        "term": "assortment of wraps",
         "polarity": "positive"
       },
       {
-        "term": "wraps",
-        "polarity": "positive"
+        "term": "traditional",
+        "polarity": "neutral"
       },
       {
         "term": "Mediterranean fare",
@@ -10051,16 +9970,56 @@
     ],
     "predicted": [
       {
+        "term": "Fresh",
+        "polarity": "positive"
+      },
+      {
         "term": "veggies",
         "polarity": "positive"
       },
       {
-        "term": "spreads",
+        "term": "middle eastern spreads",
         "polarity": "positive"
       },
       {
-        "term": "fooood",
-        "polarity": "positive"
+        "term": "cheese",
+        "polarity": "neutral"
+      },
+      {
+        "term": "falafel",
+        "polarity": "neutral"
+      },
+      {
+        "term": "soup",
+        "polarity": "neutral"
+      },
+      {
+        "term": "fish",
+        "polarity": "neutral"
+      },
+      {
+        "term": "rice",
+        "polarity": "neutral"
+      },
+      {
+        "term": "root vegetables",
+        "polarity": "neutral"
+      },
+      {
+        "term": "rice medley",
+        "polarity": "neutral"
+      },
+      {
+        "term": "spinach",
+        "polarity": "neutral"
+      },
+      {
+        "term": "lamb kebabs",
+        "polarity": "neutral"
+      },
+      {
+        "term": "cheese baclava",
+        "polarity": "neutral"
       }
     ]
   },
@@ -10085,6 +10044,10 @@
       {
         "term": "Saketini",
         "polarity": "positive"
+      },
+      {
+        "term": "bar menu",
+        "polarity": "neutral"
       }
     ]
   },
@@ -10101,24 +10064,8 @@
     ],
     "predicted": [
       {
-        "term": "Black Sheep",
+        "term": "sports-bar",
         "polarity": "neutral"
-      },
-      {
-        "term": "look",
-        "polarity": "positive"
-      },
-      {
-        "term": "mix",
-        "polarity": "neutral"
-      },
-      {
-        "term": "bar butch",
-        "polarity": "positive"
-      },
-      {
-        "term": "kitsch",
-        "polarity": "positive"
       }
     ]
   },
@@ -10159,10 +10106,6 @@
     ],
     "predicted": [
       {
-        "term": "fuss",
-        "polarity": "negative"
-      },
-      {
         "term": "chairs",
         "polarity": "neutral"
       },
@@ -10197,7 +10140,15 @@
     ],
     "predicted": [
       {
+        "term": "hour",
+        "polarity": "positive"
+      },
+      {
         "term": "service",
+        "polarity": "negative"
+      },
+      {
+        "term": "atmosphere",
         "polarity": "negative"
       }
     ]
@@ -10231,7 +10182,7 @@
         "polarity": "negative"
       },
       {
-        "term": "order",
+        "term": "kitchen",
         "polarity": "neutral"
       }
     ]
@@ -10259,8 +10210,8 @@
         "polarity": "negative"
       },
       {
-        "term": "avenue",
-        "polarity": "neutral"
+        "term": "atmosphere",
+        "polarity": "positive"
       }
     ]
   },
@@ -10289,14 +10240,6 @@
     ],
     "predicted": [
       {
-        "term": "mix",
-        "polarity": "neutral"
-      },
-      {
-        "term": "students",
-        "polarity": "neutral"
-      },
-      {
         "term": "space",
         "polarity": "negative"
       },
@@ -10323,10 +10266,6 @@
     ],
     "predicted": [
       {
-        "term": "try",
-        "polarity": "neutral"
-      },
-      {
         "term": "menu",
         "polarity": "positive"
       }
@@ -10345,16 +10284,8 @@
     ],
     "predicted": [
       {
-        "term": "lunchtime",
-        "polarity": "neutral"
-      },
-      {
         "term": "seats",
         "polarity": "positive"
-      },
-      {
-        "term": "back",
-        "polarity": "neutral"
       }
     ]
   },
@@ -10371,12 +10302,12 @@
     ],
     "predicted": [
       {
-        "term": "spot",
-        "polarity": "positive"
+        "term": "value",
+        "polarity": "neutral"
       },
       {
-        "term": "group",
-        "polarity": "neutral"
+        "term": "spot",
+        "polarity": "positive"
       }
     ]
   },
@@ -10399,27 +10330,11 @@
     ],
     "predicted": [
       {
-        "term": "reviews",
-        "polarity": "negative"
-      },
-      {
-        "term": "city search",
-        "polarity": "neutral"
-      },
-      {
-        "term": "restaurants",
-        "polarity": "negative"
-      },
-      {
-        "term": "attitude",
+        "term": "treat",
         "polarity": "positive"
       },
       {
-        "term": "customers",
-        "polarity": "positive"
-      },
-      {
-        "term": "quality food",
+        "term": "food",
         "polarity": "positive"
       }
     ]
@@ -10437,8 +10352,12 @@
     ],
     "predicted": [
       {
-        "term": "glass",
+        "term": "glass of wine",
         "polarity": "neutral"
+      },
+      {
+        "term": "paying",
+        "polarity": "negative"
       },
       {
         "term": "wine",
@@ -10460,10 +10379,6 @@
     "predicted": [
       {
         "term": "flavors",
-        "polarity": "negative"
-      },
-      {
-        "term": "WOW",
         "polarity": "negative"
       }
     ]
@@ -10523,7 +10438,7 @@
         "polarity": "positive"
       },
       {
-        "term": "restaurant price",
+        "term": "price",
         "polarity": "positive"
       }
     ]
@@ -10559,12 +10474,20 @@
     ],
     "predicted": [
       {
-        "term": "bucks",
+        "term": "burrito",
+        "polarity": "positive"
+      },
+      {
+        "term": "tacos",
         "polarity": "neutral"
       },
       {
-        "term": "burrito",
-        "polarity": "positive"
+        "term": "margarita",
+        "polarity": "neutral"
+      },
+      {
+        "term": "dessert",
+        "polarity": "neutral"
       }
     ]
   },
@@ -10583,10 +10506,6 @@
       {
         "term": "space",
         "polarity": "positive"
-      },
-      {
-        "term": "feel",
-        "polarity": "neutral"
       }
     ]
   },
@@ -10602,14 +10521,6 @@
       }
     ],
     "predicted": [
-      {
-        "term": "restaurant",
-        "polarity": "negative"
-      },
-      {
-        "term": "look",
-        "polarity": "negative"
-      },
       {
         "term": "reservations",
         "polarity": "neutral"
@@ -10657,22 +10568,6 @@
       {
         "term": "owners",
         "polarity": "negative"
-      },
-      {
-        "term": "tag team",
-        "polarity": "negative"
-      },
-      {
-        "term": "unpleasantries",
-        "polarity": "negative"
-      },
-      {
-        "term": "guffaw",
-        "polarity": "positive"
-      },
-      {
-        "term": "dining",
-        "polarity": "neutral"
       }
     ]
   },
@@ -10749,8 +10644,12 @@
         "polarity": "positive"
       },
       {
-        "term": "cakes",
-        "polarity": "positive"
+        "term": "hot cakes",
+        "polarity": "neutral"
+      },
+      {
+        "term": "Egg McMuffin sandwich",
+        "polarity": "neutral"
       },
       {
         "term": "breakfast",
@@ -10779,6 +10678,10 @@
       {
         "term": "service",
         "polarity": "neutral"
+      },
+      {
+        "term": "food",
+        "polarity": "negative"
       }
     ]
   },
@@ -10809,14 +10712,6 @@
       {
         "term": "music",
         "polarity": "positive"
-      },
-      {
-        "term": "room",
-        "polarity": "neutral"
-      },
-      {
-        "term": "conversation",
-        "polarity": "neutral"
       },
       {
         "term": "bartender",
@@ -10857,7 +10752,7 @@
         "polarity": "neutral"
       },
       {
-        "term": "dishes",
+        "term": "noodle dishes",
         "polarity": "neutral"
       },
       {
@@ -10901,11 +10796,7 @@
         "polarity": "negative"
       },
       {
-        "term": "fusion",
-        "polarity": "negative"
-      },
-      {
-        "term": "bill",
+        "term": "asian fusion",
         "polarity": "negative"
       }
     ]
@@ -10945,27 +10836,15 @@
         "polarity": "positive"
       },
       {
-        "term": "crab salad",
+        "term": "king crab salad with passion fruit vinaigrette",
         "polarity": "positive"
       },
       {
-        "term": "passion fruit vinaigrette",
+        "term": "fettuccine with grilled seafood in a rosemary-orange sauce",
         "polarity": "positive"
       },
       {
-        "term": "seafood",
-        "polarity": "neutral"
-      },
-      {
-        "term": "orange sauce",
-        "polarity": "neutral"
-      },
-      {
-        "term": "elements",
-        "polarity": "positive"
-      },
-      {
-        "term": "menu",
+        "term": "bistro menu",
         "polarity": "neutral"
       }
     ]
@@ -11017,7 +10896,7 @@
         "polarity": "neutral"
       },
       {
-        "term": "asterisks",
+        "term": "menu",
         "polarity": "neutral"
       },
       {
@@ -11025,15 +10904,11 @@
         "polarity": "positive"
       },
       {
-        "term": "mahi mahi",
+        "term": "macadamia-crusted mahi mahi",
         "polarity": "positive"
       },
       {
-        "term": "mustard beef",
-        "polarity": "positive"
-      },
-      {
-        "term": "ribs",
+        "term": "sweet honey-mustard beef short ribs",
         "polarity": "positive"
       }
     ]
@@ -11051,12 +10926,8 @@
     ],
     "predicted": [
       {
-        "term": "sesame noodles",
+        "term": "cold sesame noodles",
         "polarity": "positive"
-      },
-      {
-        "term": "freebie",
-        "polarity": "neutral"
       }
     ]
   },
@@ -11093,8 +10964,8 @@
         "polarity": "negative"
       },
       {
-        "term": "restaurant",
-        "polarity": "negative"
+        "term": "served",
+        "polarity": "neutral"
       }
     ]
   },
@@ -11117,15 +10988,11 @@
     ],
     "predicted": [
       {
-        "term": "chorizo appetizer",
+        "term": "argentine chorizo appetizer",
         "polarity": "neutral"
       },
       {
-        "term": "fennel",
-        "polarity": "positive"
-      },
-      {
-        "term": "sausage",
+        "term": "fennel flavored Italian sausage",
         "polarity": "positive"
       }
     ]
@@ -11167,8 +11034,8 @@
     ],
     "predicted": [
       {
-        "term": "Upper East",
-        "polarity": "neutral"
+        "term": "Chinese",
+        "polarity": "positive"
       },
       {
         "term": "delivery",
@@ -11227,7 +11094,7 @@
     ],
     "predicted": [
       {
-        "term": "group",
+        "term": "table",
         "polarity": "neutral"
       },
       {
@@ -11249,16 +11116,8 @@
     ],
     "predicted": [
       {
-        "term": "cab",
-        "polarity": "neutral"
-      },
-      {
         "term": "dinner",
         "polarity": "positive"
-      },
-      {
-        "term": "My Chelsea",
-        "polarity": "neutral"
       }
     ]
   },
@@ -11293,7 +11152,7 @@
     ],
     "predicted": [
       {
-        "term": "food authentic",
+        "term": "food",
         "polarity": "positive"
       },
       {
@@ -11301,8 +11160,8 @@
         "polarity": "positive"
       },
       {
-        "term": "hip",
-        "polarity": "positive"
+        "term": "wine",
+        "polarity": "neutral"
       }
     ]
   },
@@ -11345,12 +11204,12 @@
         "polarity": "positive"
       },
       {
-        "term": "selection",
+        "term": "selection of wines",
         "polarity": "positive"
       },
       {
-        "term": "wines",
-        "polarity": "positive"
+        "term": "Spanish",
+        "polarity": "neutral"
       }
     ]
   },
@@ -11399,8 +11258,16 @@
         "polarity": "positive"
       },
       {
-        "term": "sesame",
+        "term": "cold sesame noodles",
         "polarity": "positive"
+      },
+      {
+        "term": "chicken",
+        "polarity": "positive"
+      },
+      {
+        "term": "shrimp dishs",
+        "polarity": "neutral"
       }
     ]
   },
@@ -11447,12 +11314,12 @@
     ],
     "predicted": [
       {
-        "term": "entrees",
-        "polarity": "neutral"
+        "term": "Waiting",
+        "polarity": "positive"
       },
       {
-        "term": "treat",
-        "polarity": "positive"
+        "term": "entrees",
+        "polarity": "neutral"
       }
     ]
   },
@@ -11493,14 +11360,6 @@
       {
         "term": "duck confitte",
         "polarity": "positive"
-      },
-      {
-        "term": "base",
-        "polarity": "negative"
-      },
-      {
-        "term": "reference",
-        "polarity": "negative"
       }
     ]
   },
@@ -11539,10 +11398,6 @@
       {
         "term": "atmosphere",
         "polarity": "positive"
-      },
-      {
-        "term": "conversation",
-        "polarity": "positive"
       }
     ]
   },
@@ -11569,8 +11424,8 @@
         "polarity": "neutral"
       },
       {
-        "term": "food price",
-        "polarity": "positive"
+        "term": "fast food price",
+        "polarity": "neutral"
       }
     ]
   },
@@ -11667,11 +11522,11 @@
     ],
     "predicted": [
       {
-        "term": "birthday party",
-        "polarity": "neutral"
+        "term": "food",
+        "polarity": "positive"
       },
       {
-        "term": "food",
+        "term": "service",
         "polarity": "positive"
       }
     ]
@@ -11717,11 +11572,11 @@
         "polarity": "neutral"
       },
       {
-        "term": "variety",
+        "term": "entrees",
         "polarity": "positive"
       },
       {
-        "term": "entrees",
+        "term": "fresh",
         "polarity": "positive"
       },
       {
@@ -11733,11 +11588,7 @@
         "polarity": "positive"
       },
       {
-        "term": "couple",
-        "polarity": "neutral"
-      },
-      {
-        "term": "alternatives",
+        "term": "non-meat alternatives",
         "polarity": "neutral"
       }
     ]
@@ -11761,15 +11612,7 @@
     ],
     "predicted": [
       {
-        "term": "place",
-        "polarity": "neutral"
-      },
-      {
         "term": "menu",
-        "polarity": "negative"
-      },
-      {
-        "term": "restaurants",
         "polarity": "negative"
       },
       {
@@ -11827,6 +11670,10 @@
       {
         "term": "food",
         "polarity": "negative"
+      },
+      {
+        "term": "price",
+        "polarity": "negative"
       }
     ]
   },
@@ -11849,20 +11696,12 @@
     ],
     "predicted": [
       {
-        "term": "place",
-        "polarity": "neutral"
-      },
-      {
         "term": "waitress",
         "polarity": "negative"
       },
       {
-        "term": "grandmother",
+        "term": "entree",
         "polarity": "negative"
-      },
-      {
-        "term": "lip",
-        "polarity": "neutral"
       }
     ]
   },
@@ -11903,7 +11742,7 @@
     ],
     "predicted": [
       {
-        "term": "% gratuity",
+        "term": "gratuity",
         "polarity": "neutral"
       }
     ]
@@ -11935,8 +11774,12 @@
         "polarity": "positive"
       },
       {
-        "term": "gras",
+        "term": "foie gras",
         "polarity": "positive"
+      },
+      {
+        "term": "meal",
+        "polarity": "neutral"
       }
     ]
   },
@@ -11983,7 +11826,7 @@
         "polarity": "positive"
       },
       {
-        "term": "afternoon snack",
+        "term": "snack",
         "polarity": "neutral"
       }
     ]
@@ -12007,11 +11850,11 @@
     ],
     "predicted": [
       {
-        "term": "number",
-        "polarity": "neutral"
+        "term": "appetizer",
+        "polarity": "positive"
       },
       {
-        "term": "specials",
+        "term": "pasta specials",
         "polarity": "positive"
       }
     ]
@@ -12053,15 +11896,23 @@
     ],
     "predicted": [
       {
-        "term": "time favorites",
-        "polarity": "positive"
-      },
-      {
         "term": "Big Mac",
         "polarity": "positive"
       },
       {
-        "term": "fries",
+        "term": "Chicken McNuggets",
+        "polarity": "positive"
+      },
+      {
+        "term": "Filet-O-Fish sandwich",
+        "polarity": "positive"
+      },
+      {
+        "term": "McDonald",
+        "polarity": "neutral"
+      },
+      {
+        "term": "french fries",
         "polarity": "positive"
       },
       {
@@ -12069,7 +11920,7 @@
         "polarity": "positive"
       },
       {
-        "term": "salads",
+        "term": "entree-sized salads",
         "polarity": "neutral"
       }
     ]
@@ -12086,10 +11937,6 @@
       }
     ],
     "predicted": [
-      {
-        "term": "pizza joint",
-        "polarity": "neutral"
-      },
       {
         "term": "pizza",
         "polarity": "positive"
@@ -12111,14 +11958,6 @@
       {
         "term": "Tables",
         "polarity": "negative"
-      },
-      {
-        "term": "bumping elbows",
-        "polarity": "negative"
-      },
-      {
-        "term": "patrons",
-        "polarity": "negative"
       }
     ]
   },
@@ -12135,12 +11974,8 @@
     ],
     "predicted": [
       {
-        "term": "area",
+        "term": "lunch",
         "polarity": "neutral"
-      },
-      {
-        "term": "jewel",
-        "polarity": "positive"
       }
     ]
   },
@@ -12175,7 +12010,7 @@
     ],
     "predicted": [
       {
-        "term": "bar area",
+        "term": "blue bar area",
         "polarity": "neutral"
       }
     ]
@@ -12193,7 +12028,11 @@
     ],
     "predicted": [
       {
-        "term": "opportunity",
+        "term": "dine",
+        "polarity": "neutral"
+      },
+      {
+        "term": "area",
         "polarity": "neutral"
       }
     ]
@@ -12235,15 +12074,11 @@
     ],
     "predicted": [
       {
-        "term": "Meat phobes",
-        "polarity": "neutral"
+        "term": "Meat",
+        "polarity": "negative"
       },
       {
         "term": "veggie burger",
-        "polarity": "positive"
-      },
-      {
-        "term": "blend",
         "polarity": "positive"
       },
       {
@@ -12251,7 +12086,15 @@
         "polarity": "positive"
       },
       {
+        "term": "carrots",
+        "polarity": "neutral"
+      },
+      {
         "term": "vegetables",
+        "polarity": "neutral"
+      },
+      {
+        "term": "spices",
         "polarity": "neutral"
       }
     ]
@@ -12268,10 +12111,6 @@
       }
     ],
     "predicted": [
-      {
-        "term": "restaurant",
-        "polarity": "negative"
-      },
       {
         "term": "tables",
         "polarity": "negative"
@@ -12319,11 +12158,11 @@
         "polarity": "neutral"
       },
       {
-        "term": "picks",
+        "term": "seasonal picks",
         "polarity": "positive"
       },
       {
-        "term": "foie gras brulee",
+        "term": "sweet corn-foie gras brulee",
         "polarity": "positive"
       }
     ]
@@ -12353,24 +12192,20 @@
     ],
     "predicted": [
       {
-        "term": "Innovations",
+        "term": "Carinthia cheese ravioli with wild mushrooms",
         "polarity": "positive"
       },
       {
-        "term": "Carinthia cheese ravioli",
-        "polarity": "positive"
-      },
-      {
-        "term": "mushrooms",
-        "polarity": "positive"
-      },
-      {
-        "term": "sturgeon",
-        "polarity": "positive"
-      },
-      {
-        "term": "vodka sauce",
+        "term": "caviar-topped sturgeon",
         "polarity": "neutral"
+      },
+      {
+        "term": "bright green",
+        "polarity": "neutral"
+      },
+      {
+        "term": "spinach-vodka sauce",
+        "polarity": "positive"
       }
     ]
   },
@@ -12393,11 +12228,7 @@
     ],
     "predicted": [
       {
-        "term": "food",
-        "polarity": "negative"
-      },
-      {
-        "term": "type burgers",
+        "term": "fast food type burgers",
         "polarity": "negative"
       },
       {
@@ -12424,10 +12255,6 @@
       }
     ],
     "predicted": [
-      {
-        "term": "restaurant",
-        "polarity": "negative"
-      },
       {
         "term": "lunch",
         "polarity": "positive"
@@ -12457,10 +12284,6 @@
     ],
     "predicted": [
       {
-        "term": "Chinatown",
-        "polarity": "positive"
-      },
-      {
         "term": "quality",
         "polarity": "positive"
       },
@@ -12489,8 +12312,8 @@
     ],
     "predicted": [
       {
-        "term": "RUDE Pie Company",
-        "polarity": "negative"
+        "term": "fork",
+        "polarity": "neutral"
       }
     ]
   },
@@ -12511,7 +12334,16 @@
         "to": 51
       }
     ],
-    "predicted": []
+    "predicted": [
+      {
+        "term": "specials",
+        "polarity": "positive"
+      },
+      {
+        "term": "salmon",
+        "polarity": "negative"
+      }
+    ]
   },
   {
     "id": "33068734#650934#2",
@@ -12545,10 +12377,6 @@
     "predicted": [
       {
         "term": "Atmosphere",
-        "polarity": "negative"
-      },
-      {
-        "term": "bore",
         "polarity": "negative"
       }
     ]
@@ -12601,10 +12429,6 @@
       }
     ],
     "predicted": [
-      {
-        "term": "restaurant",
-        "polarity": "positive"
-      },
       {
         "term": "food",
         "polarity": "positive"
@@ -12676,8 +12500,8 @@
     ],
     "predicted": [
       {
-        "term": "simplicity",
-        "polarity": "positive"
+        "term": "food",
+        "polarity": "neutral"
       },
       {
         "term": "staff",
@@ -12770,7 +12594,7 @@
         "polarity": "positive"
       },
       {
-        "term": "service prompt",
+        "term": "service",
         "polarity": "positive"
       },
       {
@@ -12814,7 +12638,7 @@
         "polarity": "positive"
       },
       {
-        "term": "inviting ambiance",
+        "term": "ambiance",
         "polarity": "positive"
       },
       {
@@ -12898,7 +12722,7 @@
         "polarity": "neutral"
       },
       {
-        "term": "courses",
+        "term": "main courses",
         "polarity": "neutral"
       }
     ]
@@ -12932,8 +12756,12 @@
         "polarity": "positive"
       },
       {
-        "term": "steak",
-        "polarity": "neutral"
+        "term": "pasta",
+        "polarity": "positive"
+      },
+      {
+        "term": "Sliced steak entree",
+        "polarity": "positive"
       }
     ]
   },
@@ -12968,7 +12796,7 @@
     ],
     "predicted": [
       {
-        "term": "calamari",
+        "term": "fried calamari",
         "polarity": "positive"
       }
     ]
@@ -13178,7 +13006,11 @@
     ],
     "predicted": [
       {
-        "term": "MEAL(OR BAD SERVICE",
+        "term": "MEAL",
+        "polarity": "positive"
+      },
+      {
+        "term": "SERVICE",
         "polarity": "positive"
       }
     ]
@@ -13196,12 +13028,8 @@
     ],
     "predicted": [
       {
-        "term": "dogs",
+        "term": "hot dogs",
         "polarity": "positive"
-      },
-      {
-        "term": "area",
-        "polarity": "neutral"
       }
     ]
   },
@@ -13248,11 +13076,15 @@
     ],
     "predicted": [
       {
-        "term": "tons",
+        "term": "food",
         "polarity": "positive"
       },
       {
-        "term": "food",
+        "term": "wine",
+        "polarity": "positive"
+      },
+      {
+        "term": "desserts",
         "polarity": "positive"
       }
     ]
@@ -13272,14 +13104,6 @@
       {
         "term": "dining experience",
         "polarity": "positive"
-      },
-      {
-        "term": "midst",
-        "polarity": "neutral"
-      },
-      {
-        "term": "area",
-        "polarity": "neutral"
       }
     ]
   },
@@ -13328,11 +13152,7 @@
         "polarity": "positive"
       },
       {
-        "term": "town",
-        "polarity": "neutral"
-      },
-      {
-        "term": "toddler",
+        "term": "todd",
         "polarity": "neutral"
       }
     ]
@@ -13350,16 +13170,8 @@
     ],
     "predicted": [
       {
-        "term": "%",
-        "polarity": "positive"
-      },
-      {
         "term": "menu",
         "polarity": "neutral"
-      },
-      {
-        "term": "hits",
-        "polarity": "positive"
       }
     ]
   },
@@ -13384,6 +13196,10 @@
       {
         "term": "Deco",
         "polarity": "positive"
+      },
+      {
+        "term": "ambiance",
+        "polarity": "positive"
       }
     ]
   },
@@ -13400,12 +13216,8 @@
     ],
     "predicted": [
       {
-        "term": "food west",
+        "term": "french food",
         "polarity": "positive"
-      },
-      {
-        "term": "Daniel",
-        "polarity": "neutral"
       }
     ]
   },
@@ -13422,16 +13234,8 @@
     ],
     "predicted": [
       {
-        "term": "food",
-        "polarity": "positive"
-      },
-      {
-        "term": "Baluchi",
-        "polarity": "positive"
-      },
-      {
-        "term": "mid",
-        "polarity": "neutral"
+        "term": "Indian food",
+        "polarity": "negative"
       }
     ]
   },
@@ -13478,7 +13282,11 @@
     ],
     "predicted": [
       {
-        "term": "GREAT poori",
+        "term": "naan",
+        "polarity": "positive"
+      },
+      {
+        "term": "paratha",
         "polarity": "positive"
       }
     ]
@@ -13496,7 +13304,7 @@
     ],
     "predicted": [
       {
-        "term": "breads",
+        "term": "homemade breads",
         "polarity": "positive"
       }
     ]
@@ -13513,10 +13321,6 @@
       }
     ],
     "predicted": [
-      {
-        "term": "place",
-        "polarity": "neutral"
-      },
       {
         "term": "sushi",
         "polarity": "positive"
@@ -13536,7 +13340,7 @@
     ],
     "predicted": [
       {
-        "term": "dishes",
+        "term": "Korean dishes",
         "polarity": "positive"
       }
     ]
@@ -13570,7 +13374,12 @@
         "to": 23
       }
     ],
-    "predicted": []
+    "predicted": [
+      {
+        "term": "waiter",
+        "polarity": "positive"
+      }
+    ]
   },
   {
     "id": "35701421#583735#2",
@@ -13596,10 +13405,6 @@
       }
     ],
     "predicted": [
-      {
-        "term": "place",
-        "polarity": "positive"
-      },
       {
         "term": "service",
         "polarity": "positive"
@@ -13639,11 +13444,11 @@
         "polarity": "positive"
       },
       {
-        "term": "cheeses",
-        "polarity": "neutral"
+        "term": "grilled cheeses",
+        "polarity": "positive"
       },
       {
-        "term": "fries",
+        "term": "french fries",
         "polarity": "positive"
       }
     ]
@@ -13671,7 +13476,7 @@
         "polarity": "positive"
       },
       {
-        "term": "favorites",
+        "term": "Calf's liver",
         "polarity": "positive"
       }
     ]
@@ -13687,7 +13492,12 @@
         "to": 5
       }
     ],
-    "predicted": []
+    "predicted": [
+      {
+        "term": "Sushi",
+        "polarity": "positive"
+      }
+    ]
   },
   {
     "id": "11538980#1053497#4",
@@ -13706,15 +13516,7 @@
         "polarity": "positive"
       },
       {
-        "term": "credit card",
-        "polarity": "neutral"
-      },
-      {
         "term": "bill",
-        "polarity": "negative"
-      },
-      {
-        "term": "dent",
         "polarity": "negative"
       }
     ]
@@ -13760,6 +13562,10 @@
       {
         "term": "sauces",
         "polarity": "positive"
+      },
+      {
+        "term": "steak",
+        "polarity": "neutral"
       }
     ]
   },
@@ -13788,7 +13594,7 @@
     ],
     "predicted": [
       {
-        "term": "sushi fresh",
+        "term": "sushi",
         "polarity": "positive"
       },
       {
@@ -13872,10 +13678,6 @@
       {
         "term": "slices",
         "polarity": "positive"
-      },
-      {
-        "term": "Nick",
-        "polarity": "negative"
       }
     ]
   },
@@ -13916,11 +13718,27 @@
     ],
     "predicted": [
       {
-        "term": "beans",
+        "term": "green beans",
         "polarity": "negative"
       },
       {
-        "term": "onion",
+        "term": "egg",
+        "polarity": "neutral"
+      },
+      {
+        "term": "an",
+        "polarity": "neutral"
+      },
+      {
+        "term": "chovy dressing",
+        "polarity": "neutral"
+      },
+      {
+        "term": "nicoise olives",
+        "polarity": "neutral"
+      },
+      {
+        "term": "red onion",
         "polarity": "negative"
       }
     ]
@@ -13966,12 +13784,20 @@
         "polarity": "neutral"
       },
       {
-        "term": "side orders",
+        "term": "orders",
         "polarity": "neutral"
       },
       {
-        "term": "Greens salads",
-        "polarity": "positive"
+        "term": "Amazin' Greens salads",
+        "polarity": "neutral"
+      },
+      {
+        "term": "Buffalo Chicken Kickers",
+        "polarity": "neutral"
+      },
+      {
+        "term": "Cinna Stix",
+        "polarity": "neutral"
       }
     ]
   },
@@ -14012,12 +13838,16 @@
     ],
     "predicted": [
       {
-        "term": "fries",
-        "polarity": "positive"
+        "term": "Thick fries",
+        "polarity": "neutral"
       },
       {
-        "term": "potatoes",
-        "polarity": "positive"
+        "term": "meaty chili",
+        "polarity": "neutral"
+      },
+      {
+        "term": "stuffed baked potatoes",
+        "polarity": "neutral"
       },
       {
         "term": "menu",
@@ -14050,6 +13880,10 @@
       {
         "term": "waiter",
         "polarity": "negative"
+      },
+      {
+        "term": "menu",
+        "polarity": "neutral"
       }
     ]
   },
@@ -14124,31 +13958,19 @@
     ],
     "predicted": [
       {
-        "term": "homage",
+        "term": "roti canai appetizer",
         "polarity": "positive"
       },
       {
-        "term": "India",
-        "polarity": "positive"
-      },
-      {
-        "term": "roti",
-        "polarity": "positive"
-      },
-      {
-        "term": "pancake",
+        "term": "fried pancake served with",
         "polarity": "neutral"
       },
       {
-        "term": "curry",
+        "term": "gent curry dipping sauce",
         "polarity": "positive"
       },
       {
         "term": "mango chicken",
-        "polarity": "neutral"
-      },
-      {
-        "term": "take",
         "polarity": "neutral"
       }
     ]
@@ -14171,10 +13993,6 @@
       }
     ],
     "predicted": [
-      {
-        "term": "outside",
-        "polarity": "neutral"
-      },
       {
         "term": "atmosphere",
         "polarity": "positive"
@@ -14202,10 +14020,6 @@
       {
         "term": "ground chickpea soup",
         "polarity": "negative"
-      },
-      {
-        "term": "starter",
-        "polarity": "neutral"
       }
     ]
   },
@@ -14226,7 +14040,7 @@
         "polarity": "neutral"
       },
       {
-        "term": "cubes",
+        "term": "cheese-like cubes",
         "polarity": "negative"
       }
     ]
@@ -14272,15 +14086,7 @@
         "polarity": "negative"
       },
       {
-        "term": "peg",
-        "polarity": "neutral"
-      },
-      {
-        "term": "quality",
-        "polarity": "neutral"
-      },
-      {
-        "term": "food",
+        "term": "quality of food",
         "polarity": "neutral"
       },
       {
@@ -14288,20 +14094,16 @@
         "polarity": "negative"
       },
       {
-        "term": "clientele",
-        "polarity": "negative"
-      },
-      {
-        "term": "commuters",
-        "polarity": "negative"
-      },
-      {
-        "term": "attitudes",
-        "polarity": "negative"
+        "term": "ele",
+        "polarity": "neutral"
       },
       {
         "term": "staff",
         "polarity": "negative"
+      },
+      {
+        "term": "AC/",
+        "polarity": "neutral"
       }
     ]
   },
@@ -14336,6 +14138,10 @@
     ],
     "predicted": [
       {
+        "term": "show tickets",
+        "polarity": "neutral"
+      },
+      {
         "term": "desserts",
         "polarity": "neutral"
       }
@@ -14360,6 +14166,10 @@
     ],
     "predicted": [
       {
+        "term": "tables",
+        "polarity": "positive"
+      },
+      {
         "term": "rooftop bar",
         "polarity": "neutral"
       }
@@ -14383,10 +14193,6 @@
       },
       {
         "term": "street",
-        "polarity": "neutral"
-      },
-      {
-        "term": "adventure",
         "polarity": "neutral"
       }
     ]
@@ -14450,7 +14256,12 @@
         "to": 26
       }
     ],
-    "predicted": []
+    "predicted": [
+      {
+        "term": "food",
+        "polarity": "neutral"
+      }
+    ]
   },
   {
     "id": "11660930#655010#4",
@@ -14483,15 +14294,15 @@
     ],
     "predicted": [
       {
-        "term": "items",
-        "polarity": "positive"
-      },
-      {
-        "term": "place",
-        "polarity": "positive"
-      },
-      {
         "term": "brisket",
+        "polarity": "neutral"
+      },
+      {
+        "term": "ribs",
+        "polarity": "neutral"
+      },
+      {
+        "term": "wings",
         "polarity": "neutral"
       },
       {
@@ -14513,11 +14324,7 @@
     ],
     "predicted": [
       {
-        "term": "Hip boutiques",
-        "polarity": "neutral"
-      },
-      {
-        "term": "Ludlow",
+        "term": "bars",
         "polarity": "neutral"
       },
       {
@@ -14525,7 +14332,15 @@
         "polarity": "positive"
       },
       {
-        "term": "style",
+        "term": "takeout",
+        "polarity": "neutral"
+      },
+      {
+        "term": "eat",
+        "polarity": "neutral"
+      },
+      {
+        "term": "burger",
         "polarity": "neutral"
       }
     ]
@@ -14543,19 +14358,23 @@
     ],
     "predicted": [
       {
-        "term": "neighborhood trendies",
+        "term": "counter",
+        "polarity": "neutral"
+      },
+      {
+        "term": "art",
+        "polarity": "neutral"
+      },
+      {
+        "term": "house",
+        "polarity": "neutral"
+      },
+      {
+        "term": "drinkers",
         "polarity": "positive"
       },
       {
-        "term": "house drinkers",
-        "polarity": "positive"
-      },
-      {
-        "term": "doses",
-        "polarity": "positive"
-      },
-      {
-        "term": "munchies pile",
+        "term": "munchies",
         "polarity": "neutral"
       }
     ]
@@ -14573,11 +14392,7 @@
     ],
     "predicted": [
       {
-        "term": "date",
-        "polarity": "neutral"
-      },
-      {
-        "term": "wine",
+        "term": "bottle of wine",
         "polarity": "neutral"
       }
     ]
@@ -14635,7 +14450,7 @@
         "polarity": "positive"
       },
       {
-        "term": "dishes",
+        "term": "Japanese dishes",
         "polarity": "positive"
       },
       {
@@ -14643,19 +14458,19 @@
         "polarity": "neutral"
       },
       {
-        "term": "cod",
-        "polarity": "positive"
-      },
-      {
-        "term": "miso base",
+        "term": "Jap style hamburger steak",
         "polarity": "neutral"
       },
       {
-        "term": "lamb",
+        "term": "spicy cod roe spaghetti",
         "polarity": "neutral"
       },
       {
-        "term": "truffle sauce",
+        "term": "black cod with miso base",
+        "polarity": "neutral"
+      },
+      {
+        "term": "rack of lamb in black truffle sauce",
         "polarity": "neutral"
       }
     ]
@@ -14689,7 +14504,7 @@
         "polarity": "positive"
       },
       {
-        "term": "NYC",
+        "term": "entrees",
         "polarity": "neutral"
       },
       {
@@ -14713,10 +14528,6 @@
       {
         "term": "food",
         "polarity": "positive"
-      },
-      {
-        "term": "name",
-        "polarity": "negative"
       },
       {
         "term": "Diner",
@@ -14747,7 +14558,7 @@
         "polarity": "positive"
       },
       {
-        "term": "veggies",
+        "term": "fresh veggies",
         "polarity": "positive"
       }
     ]
@@ -14781,20 +14592,7 @@
         "to": 51
       }
     ],
-    "predicted": [
-      {
-        "term": "flan",
-        "polarity": "neutral"
-      },
-      {
-        "term": "place",
-        "polarity": "neutral"
-      },
-      {
-        "term": "Mom",
-        "polarity": "negative"
-      }
-    ]
+    "predicted": []
   },
   {
     "id": "32927541#579582#0",
@@ -14811,10 +14609,6 @@
       {
         "term": "pizza",
         "polarity": "positive"
-      },
-      {
-        "term": "Hanx",
-        "polarity": "neutral"
       }
     ]
   },
@@ -14865,15 +14659,11 @@
     ],
     "predicted": [
       {
-        "term": "Eve",
-        "polarity": "neutral"
-      },
-      {
-        "term": "experience",
+        "term": "wine",
         "polarity": "positive"
       },
       {
-        "term": "wine",
+        "term": "dessert menu",
         "polarity": "positive"
       }
     ]
@@ -14902,10 +14692,6 @@
       }
     ],
     "predicted": [
-      {
-        "term": "restaurant",
-        "polarity": "neutral"
-      },
       {
         "term": "takeout",
         "polarity": "neutral"
@@ -14977,7 +14763,11 @@
         "polarity": "positive"
       },
       {
-        "term": "selection",
+        "term": "non-",
+        "polarity": "positive"
+      },
+      {
+        "term": "sushi selection",
         "polarity": "positive"
       }
     ]
@@ -15000,6 +14790,10 @@
       }
     ],
     "predicted": [
+      {
+        "term": "served",
+        "polarity": "neutral"
+      },
       {
         "term": "courses",
         "polarity": "neutral"
@@ -15062,20 +14856,12 @@
     ],
     "predicted": [
       {
-        "term": "bike",
-        "polarity": "neutral"
-      },
-      {
-        "term": "Centre Street",
-        "polarity": "neutral"
-      },
-      {
-        "term": "place",
-        "polarity": "positive"
-      },
-      {
         "term": "chicken tacos",
         "polarity": "positive"
+      },
+      {
+        "term": "Hibiscus lemonade",
+        "polarity": "neutral"
       }
     ]
   },
@@ -15110,23 +14896,19 @@
     ],
     "predicted": [
       {
-        "term": "place",
-        "polarity": "positive"
-      },
-      {
-        "term": "shopping",
-        "polarity": "neutral"
-      },
-      {
         "term": "soup",
         "polarity": "positive"
       },
       {
-        "term": "dish",
+        "term": "classic",
         "polarity": "positive"
       },
       {
-        "term": "wine",
+        "term": "french dish",
+        "polarity": "positive"
+      },
+      {
+        "term": "glass of wine",
         "polarity": "neutral"
       }
     ]
@@ -15200,10 +14982,6 @@
     ],
     "predicted": [
       {
-        "term": "proximity",
-        "polarity": "positive"
-      },
-      {
         "term": "dance floor",
         "polarity": "neutral"
       }
@@ -15222,12 +15000,16 @@
     ],
     "predicted": [
       {
+        "term": "pre",
+        "polarity": "neutral"
+      },
+      {
         "term": "meal",
         "polarity": "neutral"
       },
       {
-        "term": "location",
-        "polarity": "positive"
+        "term": "cab",
+        "polarity": "neutral"
       }
     ]
   },
@@ -15262,11 +15044,7 @@
     ],
     "predicted": [
       {
-        "term": "comments",
-        "polarity": "negative"
-      },
-      {
-        "term": "foods",
+        "term": "fried foods",
         "polarity": "negative"
       },
       {
@@ -15274,15 +15052,11 @@
         "polarity": "positive"
       },
       {
-        "term": "lamb",
+        "term": "lamb entree",
         "polarity": "neutral"
       },
       {
-        "term": "salads",
-        "polarity": "positive"
-      },
-      {
-        "term": "shrimp",
+        "term": "salads (avocado shrimp",
         "polarity": "positive"
       }
     ]
@@ -15302,10 +15076,6 @@
       {
         "term": "service",
         "polarity": "negative"
-      },
-      {
-        "term": "groups",
-        "polarity": "neutral"
       }
     ]
   },
@@ -15366,7 +15136,7 @@
         "polarity": "negative"
       },
       {
-        "term": "experience",
+        "term": "people",
         "polarity": "negative"
       },
       {
@@ -15399,10 +15169,6 @@
       },
       {
         "term": "place",
-        "polarity": "negative"
-      },
-      {
-        "term": "reason",
         "polarity": "negative"
       }
     ]
@@ -15444,8 +15210,8 @@
     ],
     "predicted": [
       {
-        "term": "area",
-        "polarity": "positive"
+        "term": "eating area",
+        "polarity": "neutral"
       },
       {
         "term": "space",
@@ -15500,8 +15266,16 @@
         "polarity": "positive"
       },
       {
-        "term": "world",
-        "polarity": "positive"
+        "term": "chocolate and",
+        "polarity": "neutral"
+      },
+      {
+        "term": "peanut butter tart",
+        "polarity": "neutral"
+      },
+      {
+        "term": "sweets",
+        "polarity": "neutral"
       }
     ]
   },
@@ -15524,12 +15298,12 @@
     ],
     "predicted": [
       {
-        "term": "calamari",
-        "polarity": "positive"
+        "term": "appetizer",
+        "polarity": "neutral"
       },
       {
-        "term": "winner",
-        "polarity": "neutral"
+        "term": "calamari",
+        "polarity": "positive"
       }
     ]
   },
@@ -15552,19 +15326,11 @@
     ],
     "predicted": [
       {
-        "term": "Satay",
-        "polarity": "neutral"
-      },
-      {
-        "term": "haunts",
+        "term": "service",
         "polarity": "positive"
       },
       {
-        "term": "Washington",
-        "polarity": "neutral"
-      },
-      {
-        "term": "service",
+        "term": "food",
         "polarity": "positive"
       }
     ]
@@ -15594,11 +15360,11 @@
     ],
     "predicted": [
       {
-        "term": "music",
+        "term": "dinner",
         "polarity": "neutral"
       },
       {
-        "term": "lounge downstairs",
+        "term": "lounge",
         "polarity": "neutral"
       }
     ]
@@ -15642,6 +15408,10 @@
         "polarity": "positive"
       },
       {
+        "term": "long",
+        "polarity": "neutral"
+      },
+      {
         "term": "bar",
         "polarity": "positive"
       },
@@ -15676,7 +15446,7 @@
     ],
     "predicted": [
       {
-        "term": "selection",
+        "term": "appetizer selection",
         "polarity": "negative"
       },
       {
@@ -15707,10 +15477,6 @@
       }
     ],
     "predicted": [
-      {
-        "term": "bday party",
-        "polarity": "neutral"
-      },
       {
         "term": "waitstaff",
         "polarity": "positive"
@@ -15744,16 +15510,16 @@
     ],
     "predicted": [
       {
-        "term": "platters",
-        "polarity": "negative"
+        "term": "chicken",
+        "polarity": "neutral"
       },
       {
-        "term": "combinations",
-        "polarity": "negative"
+        "term": "falafel platters",
+        "polarity": "neutral"
       },
       {
-        "term": "leaf salad",
-        "polarity": "positive"
+        "term": "fresh leaf salad",
+        "polarity": "neutral"
       }
     ]
   },
@@ -15776,10 +15542,6 @@
       {
         "term": "place",
         "polarity": "neutral"
-      },
-      {
-        "term": "dream",
-        "polarity": "neutral"
       }
     ]
   },
@@ -15796,12 +15558,8 @@
     ],
     "predicted": [
       {
-        "term": "manners",
+        "term": "waiters",
         "polarity": "negative"
-      },
-      {
-        "term": "job",
-        "polarity": "neutral"
       }
     ]
   },
@@ -15825,10 +15583,6 @@
     "predicted": [
       {
         "term": "service",
-        "polarity": "positive"
-      },
-      {
-        "term": "attention",
         "polarity": "positive"
       },
       {
@@ -15858,7 +15612,16 @@
         "to": 34
       }
     ],
-    "predicted": []
+    "predicted": [
+      {
+        "term": "served",
+        "polarity": "neutral"
+      },
+      {
+        "term": "Focacchia bread",
+        "polarity": "positive"
+      }
+    ]
   },
   {
     "id": "32894966#1727613#3",
@@ -15883,7 +15646,7 @@
         "polarity": "negative"
       },
       {
-        "term": "juices",
+        "term": "fresh juices",
         "polarity": "positive"
       }
     ]
@@ -15975,28 +15738,12 @@
         "polarity": "neutral"
       },
       {
-        "term": "items",
-        "polarity": "positive"
-      },
-      {
-        "term": "favorites",
-        "polarity": "positive"
-      },
-      {
         "term": "prices",
         "polarity": "negative"
       },
       {
         "term": "staff",
         "polarity": "positive"
-      },
-      {
-        "term": "words",
-        "polarity": "neutral"
-      },
-      {
-        "term": "rules",
-        "polarity": "negative"
       }
     ]
   },
@@ -16051,11 +15798,7 @@
         "polarity": "positive"
       },
       {
-        "term": "food",
-        "polarity": "positive"
-      },
-      {
-        "term": "place",
+        "term": "Greek food",
         "polarity": "positive"
       }
     ]
@@ -16111,8 +15854,20 @@
         "polarity": "neutral"
       },
       {
-        "term": "sheep",
-        "polarity": "negative"
+        "term": "burgers",
+        "polarity": "neutral"
+      },
+      {
+        "term": "steaks",
+        "polarity": "neutral"
+      },
+      {
+        "term": "shepherds pie",
+        "polarity": "neutral"
+      },
+      {
+        "term": "portabella lasagna",
+        "polarity": "neutral"
       }
     ]
   },
@@ -16134,6 +15889,10 @@
       }
     ],
     "predicted": [
+      {
+        "term": "serving",
+        "polarity": "neutral"
+      },
       {
         "term": "food",
         "polarity": "negative"
@@ -16191,10 +15950,6 @@
     ],
     "predicted": [
       {
-        "term": "occasion",
-        "polarity": "neutral"
-      },
-      {
         "term": "food",
         "polarity": "negative"
       },
@@ -16215,7 +15970,12 @@
         "to": 88
       }
     ],
-    "predicted": []
+    "predicted": [
+      {
+        "term": "menu",
+        "polarity": "neutral"
+      }
+    ]
   },
   {
     "id": "36220672#1714981#0",
@@ -16230,11 +15990,7 @@
     ],
     "predicted": [
       {
-        "term": "visit",
-        "polarity": "neutral"
-      },
-      {
-        "term": "place",
+        "term": "menu",
         "polarity": "neutral"
       }
     ]
@@ -16257,10 +16013,6 @@
       }
     ],
     "predicted": [
-      {
-        "term": "status",
-        "polarity": "neutral"
-      },
       {
         "term": "meal",
         "polarity": "neutral"
@@ -16296,7 +16048,15 @@
     ],
     "predicted": [
       {
-        "term": "pancakes",
+        "term": "brunch",
+        "polarity": "neutral"
+      },
+      {
+        "term": "vegan cranberry pancakes",
+        "polarity": "neutral"
+      },
+      {
+        "term": "rice milk",
         "polarity": "neutral"
       }
     ]
@@ -16316,14 +16076,6 @@
       {
         "term": "bartender",
         "polarity": "positive"
-      },
-      {
-        "term": "smile",
-        "polarity": "neutral"
-      },
-      {
-        "term": "face",
-        "polarity": "neutral"
       }
     ]
   },
@@ -16352,7 +16104,7 @@
     ],
     "predicted": [
       {
-        "term": "good",
+        "term": "drinks",
         "polarity": "positive"
       },
       {
@@ -16442,8 +16194,8 @@
     ],
     "predicted": [
       {
-        "term": "restaurant",
-        "polarity": "positive"
+        "term": "food",
+        "polarity": "negative"
       }
     ]
   },
@@ -16488,16 +16240,28 @@
         "polarity": "positive"
       },
       {
-        "term": "salad",
+        "term": "taramasalata",
         "polarity": "neutral"
       },
       {
-        "term": "yogurt",
+        "term": "eggplant salad",
         "polarity": "neutral"
       },
       {
-        "term": "cuccumber",
+        "term": "Greek yogurt (with cuccumber",
         "polarity": "neutral"
+      },
+      {
+        "term": "dill",
+        "polarity": "neutral"
+      },
+      {
+        "term": "garlic",
+        "polarity": "neutral"
+      },
+      {
+        "term": "warm",
+        "polarity": "positive"
       },
       {
         "term": "pitas",

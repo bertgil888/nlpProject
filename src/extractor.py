@@ -1,6 +1,9 @@
 import json
 from pathlib import Path
 import spacy
+from transformers import AutoTokenizer, AutoModelForTokenClassification
+from src.train_extractor import decode_spans, model_dir as BIO_MODEL_DIR, get_device
+import torch
 
 test_path = Path("data/processed/test.json")
 out_path = Path("data/processed/extracted_aspects.json")
@@ -88,6 +91,101 @@ def extract_spacy_aspects(sentence: str, nlp) -> list[str]:
             unique_aspects.append(phrase)
 
     return unique_aspects
+
+IMPLICIT_CUE_TO_ASPECT = {
+    # Value/Price
+    "expensive": "price", "overpriced": "price", "cheap": "price",
+    "pricey": "price", "affordable": "price", "costly": "price",
+    "inexpensive": "price", "reasonable": "price",
+    # Service
+    "slow": "service", "rude": "service", "attentive": "service",
+    "friendly": "service", "unfriendly": "service", "helpful": "service",
+    "polite": "service", "impolite": "service", "prompt": "service",
+    # Taste
+    "delicious": "taste", "tasty": "taste", "bland": "taste",
+    "yummy": "taste", "salty": "taste", "spicy": "taste",
+    "flavorful": "taste", "tasteless": "taste", "overcooked": "taste",
+    "undercooked": "taste", "burnt": "taste", "stale": "taste",
+    # Cleanliness
+    "dirty": "cleanliness", "filthy": "cleanliness", "clean": "cleanliness",
+    "spotless": "cleanliness", "hygienic": "cleanliness", "sticky": "cleanliness",
+    "greasy": "cleanliness", "messy": "cleanliness",
+    # Atmosphere
+    "cozy": "atmosphere", "noisy": "atmosphere", "loud": "atmosphere",
+    "crowded": "atmosphere", "romantic": "atmosphere", "cramped": "atmosphere",
+    # Portion
+    "filling": "portion", "skimpy": "portion", "generous": "portion",
+}
+
+_bio_tokenizer = None
+_bio_model = None
+_bio_device = None
+
+
+def _load_bio_extractor():
+    global _bio_tokenizer, _bio_model, _bio_device
+    if _bio_model is None and (BIO_MODEL_DIR / "config.json").exists():
+        _bio_device = get_device()
+        _bio_tokenizer = AutoTokenizer.from_pretrained(BIO_MODEL_DIR, use_fast=True)
+        _bio_model = AutoModelForTokenClassification.from_pretrained(BIO_MODEL_DIR).to(_bio_device)
+        _bio_model.eval()
+    return _bio_tokenizer, _bio_model, _bio_device
+
+
+def extract_implicit_aspects(doc, existing_terms: list[str]) -> list[str]:
+    """Detect implicit aspects from standalone adjectives (e.g. 'Too expensive and slow!')."""
+    existing_words = {w for t in existing_terms for w in t.lower().split()}
+    implicit = []
+    seen = {t.lower() for t in existing_terms}
+
+    for token in doc:
+        lemma = token.lemma_.lower()
+        if token.pos_ not in {"ADJ", "ADV", "VERB"} or lemma not in IMPLICIT_CUE_TO_ASPECT:
+            continue
+
+        # Skip if this adjective already modifies an extracted noun
+        head_is_extracted = token.dep_ == "amod" and token.head.text.lower() in existing_words
+        subj_is_extracted = any(
+            c.dep_ in {"nsubj", "nsubjpass"} and c.text.lower() in existing_words
+            for c in token.head.children
+        ) or any(
+            c.dep_ in {"nsubj", "nsubjpass"} and c.text.lower() in existing_words
+            for c in token.children
+        )
+        if head_is_extracted or subj_is_extracted:
+            continue
+
+        aspect = IMPLICIT_CUE_TO_ASPECT[lemma]
+        if aspect not in seen:
+            seen.add(aspect)
+            implicit.append(aspect)
+
+    return implicit
+
+
+def extract_aspects(sentence: str, nlp=None, include_implicit: bool = False) -> list[str]:
+    """Main extractor: uses trained BIO model if available, else spaCy; optionally adds implicit aspects."""
+    tokenizer, model, device = _load_bio_extractor()
+
+    if model is not None:
+        enc = tokenizer(sentence, truncation=True, max_length=128, return_offsets_mapping=True, return_tensors="pt")
+        offsets = enc.pop("offset_mapping")[0].tolist()
+        enc = {k: v.to(device) for k, v in enc.items()}
+        with torch.no_grad():
+            pred_ids = torch.argmax(model(**enc).logits[0], dim=-1).cpu().tolist()
+        terms = decode_spans(sentence, pred_ids, offsets)
+    else:
+        if nlp is None:
+            nlp = load_spacy_model()
+        terms = extract_spacy_aspects(sentence, nlp)
+
+    if include_implicit:
+        if nlp is None:
+            nlp = load_spacy_model()
+        doc = nlp(sentence)
+        terms.extend(extract_implicit_aspects(doc, terms))
+
+    return terms
 
 def compute_f1(tp: int, fp: int, fn: int) -> tuple[float, float, float]:
     precision = tp / (tp + fp) if (tp + fp) > 0 else 0.0

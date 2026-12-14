@@ -1,7 +1,9 @@
 from pathlib import Path
 import torch
 from transformers import AutoTokenizer, AutoModelForSequenceClassification
-from src.extractor import extract_spacy_aspects, load_spacy_model
+from src.extractor import extract_aspects, load_spacy_model
+from src.mapper import map_term_to_category
+from src.normalizer import normalize_review
 
 model_dir = Path("models/deberta_absa")
 model_source = str(model_dir) if model_dir.exists() else "yangheng/deberta-v3-base-absa-v1.1"
@@ -11,23 +13,26 @@ tokenizer = AutoTokenizer.from_pretrained(model_source)
 model = AutoModelForSequenceClassification.from_pretrained(model_source)
 model.eval()
 
-def analyze_review(text: str)-> dict:
-    text = text.strip()
-    if not text:
+def analyze_review(text: str) -> dict:
+    clean_text = normalize_review(text.strip())
+    if not clean_text:
         return {"text": text, "aspects": [], "overall_sentiment": "neutral"}
 
-    aspects = extract_spacy_aspects(text, nlp)
+    aspects = extract_aspects(clean_text, nlp, include_implicit=True)
     if not aspects:
         return {"text": text, "aspects": [], "overall_sentiment": "neutral"}
 
+    doc = nlp(clean_text)
+
     inputs = tokenizer(
-        [text] * len(aspects),
+        [clean_text] * len(aspects),
         aspects,
         truncation=True,
         padding=True,
         max_length=256,
         return_tensors="pt",
     )
+
 
     with torch.no_grad():
         logits = model(**inputs).logits
@@ -38,6 +43,7 @@ def analyze_review(text: str)-> dict:
     for term, pred_id, prob_row in zip(aspects, pred_ids, probs.tolist()):
         results.append({
             "term": term,
+            "category": map_term_to_category(term, doc),
             "polarity": model.config.id2label[pred_id].lower(),
             "confidence": round(prob_row[pred_id], 4),
         })
@@ -72,7 +78,7 @@ def main() -> None:
 
         print(f"Overall Sentiment: {output['overall_sentiment'].upper()}")
         for item in output["aspects"]:
-            print(f"  - {item['term']:<20} -> {item['polarity'].upper():<8} (conf: {item['confidence']:.2f})")
+            print(f"  - {item['term']:<18} [{item['category']:<11}] -> {item['polarity'].upper():<8} (conf: {item['confidence']:.2f})")
 
 
 if __name__ == "__main__":

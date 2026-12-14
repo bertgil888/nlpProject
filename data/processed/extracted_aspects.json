@@ -6,8 +6,7 @@
             "bread"
         ],
         "extracted_terms": [
-            "bread",
-            "notch"
+            "bread"
         ]
     },
     {
@@ -17,8 +16,7 @@
             "delivery times"
         ],
         "extracted_terms": [
-            "delivery",
-            "city"
+            "delivery times"
         ]
     },
     {
@@ -49,7 +47,6 @@
         ],
         "extracted_terms": [
             "sushi",
-            "New York",
             "place"
         ]
     },
@@ -59,7 +56,9 @@
         "gold_terms": [
             "people"
         ],
-        "extracted_terms": []
+        "extracted_terms": [
+            "people"
+        ]
     },
     {
         "id": "32894246#870052#2",
@@ -68,7 +67,7 @@
             "Japanese food"
         ],
         "extracted_terms": [
-            "food"
+            "Japanese food"
         ]
     },
     {
@@ -79,7 +78,8 @@
             "spicy tuna roll"
         ],
         "extracted_terms": [
-            "salad"
+            "spicy tuna roll",
+            "asian salad"
         ]
     },
     {
@@ -90,7 +90,8 @@
             "menu"
         ],
         "extracted_terms": [
-            "rose roll"
+            "rose roll",
+            "menu"
         ]
     },
     {
@@ -103,6 +104,7 @@
         ],
         "extracted_terms": [
             "drinks",
+            "esp lychee martini",
             "food"
         ]
     },
@@ -126,7 +128,8 @@
         ],
         "extracted_terms": [
             "menu",
-            "drinks"
+            "drinks",
+            "dessert pizza"
         ]
     },
     {
@@ -137,8 +140,8 @@
             "live entertainment"
         ],
         "extracted_terms": [
-            "notch food",
-            "entertainment"
+            "food",
+            "live entertainment"
         ]
     },
     {
@@ -157,7 +160,9 @@
         "gold_terms": [
             "sangria"
         ],
-        "extracted_terms": []
+        "extracted_terms": [
+            "sangria"
+        ]
     },
     {
         "id": "11359717#1138929#4",
@@ -165,7 +170,9 @@
         "gold_terms": [
             "menu"
         ],
-        "extracted_terms": []
+        "extracted_terms": [
+            "menu"
+        ]
     },
     {
         "id": "11313439#692431#0",
@@ -200,8 +207,7 @@
             "portions of the food"
         ],
         "extracted_terms": [
-            "portions",
-            "food"
+            "portions of the food"
         ]
     },
     {
@@ -211,7 +217,8 @@
             "waitress's"
         ],
         "extracted_terms": [
-            "waitress"
+            "waitress",
+            "lemons"
         ]
     },
     {
@@ -223,8 +230,7 @@
         ],
         "extracted_terms": [
             "staff memebers",
-            "convienent parking",
-            "Chelsea Piers"
+            "parking"
         ]
     },
     {
@@ -233,7 +239,9 @@
         "gold_terms": [
             "desserts"
         ],
-        "extracted_terms": []
+        "extracted_terms": [
+            "desserts"
+        ]
     },
     {
         "id": "35196527#481646#2",
@@ -243,9 +251,7 @@
             "Tart of the Day"
         ],
         "extracted_terms": [
-            "Desserts",
-            "favorite",
-            "Tart"
+            "Desserts"
         ]
     },
     {
@@ -256,7 +262,8 @@
             "wine"
         ],
         "extracted_terms": [
-            "food"
+            "food",
+            "wine"
         ]
     },
     {
@@ -266,9 +273,7 @@
             "LASAGNA"
         ],
         "extracted_terms": [
-            "LASAGNA",
-            "PROBABLY",
-            "BEST"
+            "LASAGNA"
         ]
     },
     {
@@ -278,10 +283,8 @@
             "array of sushi"
         ],
         "extracted_terms": [
-            "Harumi Sushi",
-            "array",
-            "sushi",
-            "NYC"
+            "array of",
+            "sushi"
         ]
     },
     {
@@ -293,7 +296,9 @@
             "staff"
         ],
         "extracted_terms": [
-            "owners"
+            "cuisine",
+            "owners",
+            "staff"
         ]
     },
     {
@@ -304,9 +309,8 @@
             "ambiance"
         ],
         "extracted_terms": [
-            "food",
-            "ambiance",
-            "choice"
+            "indian food",
+            "ambiance"
         ]
     },
     {
@@ -331,8 +335,10 @@
         ],
         "extracted_terms": [
             "service",
-            "garden adorable",
-            "appetizers"
+            "garden",
+            "food",
+            "appetizers",
+            "entrees"
         ]
     },
     {
@@ -355,8 +361,8 @@
             "dinners"
         ],
         "extracted_terms": [
-            "MJ Grill",
-            "power lunch"
+            "lunch",
+            "dinners"
         ]
     },
     {
@@ -396,9 +402,7 @@
             "latin food"
         ],
         "extracted_terms": [
-            "tasting",
-            "food eat",
-            "Cabana"
+            "latin food"
         ]
     },
     {
@@ -408,7 +412,7 @@
             "taglierini with truffles"
         ],
         "extracted_terms": [
-            "taglierini"
+            "taglierini with truffles"
         ]
     },
     {
@@ -442,12 +446,12 @@
             "lobster risotto"
         ],
         "extracted_terms": [
-            "experience",
             "staff",
             "food",
-            "portion",
-            "size",
-            "sausage appetizer"
+            "portobello/",
+            "gorgonzola/",
+            "sausage appetizer",
+            "lobster risotto"
         ]
     },
     {
@@ -461,8 +465,9 @@
         ],
         "extracted_terms": [
             "Entrees",
-            "classics",
-            "lasagna"
+            "lasagna",
+            "fettuccine Alfredo",
+            "chicken parmigiana"
         ]
     },
     {
@@ -495,8 +500,8 @@
             "pizza with soy cheese"
         ],
         "extracted_terms": [
-            "Butter Sorbet",
-            "soy cheese"
+            "Peanut Butter Sorbet",
+            "pizza with soy cheese"
         ]
     },
     {
@@ -521,7 +526,6 @@
         ],
         "extracted_terms": [
             "food",
-            "notch",
             "service",
             "atmosphere"
         ]
@@ -537,6 +541,7 @@
         ],
         "extracted_terms": [
             "food",
+            "waitstaff",
             "atmosphere",
             "beer"
         ]
@@ -550,10 +555,8 @@
             "atmosphere"
         ],
         "extracted_terms": [
-            "restaurants",
-            "area",
             "food",
-            "shrimp special",
+            "kimono shrimp special",
             "atmosphere"
         ]
     },
@@ -565,7 +568,8 @@
             "priced"
         ],
         "extracted_terms": [
-            "menu"
+            "menu",
+            "priced"
         ]
     },
     {
@@ -609,8 +613,7 @@
             "spicy mussels"
         ],
         "extracted_terms": [
-            "mussels",
-            "highlight"
+            "spicy mussels"
         ]
     },
     {
@@ -630,7 +633,6 @@
             "food"
         ],
         "extracted_terms": [
-            "foodies",
             "food"
         ]
     },
@@ -655,7 +657,10 @@
             "service",
             "food"
         ],
-        "extracted_terms": []
+        "extracted_terms": [
+            "service",
+            "food"
+        ]
     },
     {
         "id": "11359797#469087#6",
@@ -665,8 +670,8 @@
             "manager"
         ],
         "extracted_terms": [
-            "intensity",
-            "rudeness"
+            "waiter",
+            "manager"
         ]
     },
     {
@@ -688,7 +693,7 @@
             "mushroom barley soup"
         ],
         "extracted_terms": [
-            "barley soup"
+            "mushroom barley soup"
         ]
     },
     {
@@ -732,8 +737,7 @@
             "curried casseroles"
         ],
         "extracted_terms": [
-            "caveat",
-            "casseroles"
+            "curried casseroles"
         ]
     },
     {
@@ -765,10 +769,8 @@
         ],
         "extracted_terms": [
             "space",
-            "devotion",
             "cuisine",
-            "choice",
-            "seafood lovers"
+            "seafood"
         ]
     },
     {
@@ -778,8 +780,7 @@
             "orange donut"
         ],
         "extracted_terms": [
-            "orange",
-            "shot"
+            "orange donut"
         ]
     },
     {
@@ -799,7 +800,6 @@
             "meats"
         ],
         "extracted_terms": [
-            "location",
             "meats"
         ]
     },
@@ -843,7 +843,8 @@
             "service"
         ],
         "extracted_terms": [
-            "mojitos"
+            "mojitos",
+            "service"
         ]
     },
     {
@@ -857,8 +858,9 @@
         ],
         "extracted_terms": [
             "Sandwiches",
-            "cobb",
-            "successes"
+            "burgers",
+            "salads",
+            "lemon-dressed cobb"
         ]
     },
     {
@@ -910,7 +912,7 @@
         ],
         "extracted_terms": [
             "fajita",
-            "sauce"
+            "mole sauce"
         ]
     },
     {
@@ -920,7 +922,7 @@
             "roasted chickens"
         ],
         "extracted_terms": [
-            "chickens"
+            "roasted chickens"
         ]
     },
     {
@@ -968,9 +970,7 @@
         ],
         "extracted_terms": [
             "food",
-            "waiters",
-            "jokes",
-            "friendliness"
+            "waiters"
         ]
     },
     {
@@ -979,7 +979,9 @@
         "gold_terms": [
             "priced"
         ],
-        "extracted_terms": []
+        "extracted_terms": [
+            "priced"
+        ]
     },
     {
         "id": "11350660#564640#1",
@@ -989,9 +991,7 @@
             "atmosphere"
         ],
         "extracted_terms": [
-            "selection",
-            "food",
-            "choice",
+            "selection of food",
             "atmosphere"
         ]
     },
@@ -1003,8 +1003,8 @@
             "taste"
         ],
         "extracted_terms": [
-            "suggestion",
-            "dessert"
+            "dessert",
+            "taste"
         ]
     },
     {
@@ -1024,7 +1024,7 @@
             "hot dog"
         ],
         "extracted_terms": [
-            "dog"
+            "hot dog"
         ]
     },
     {
@@ -1035,7 +1035,7 @@
             "food"
         ],
         "extracted_terms": [
-            "quaint bar",
+            "bar",
             "food"
         ]
     },
@@ -1047,7 +1047,7 @@
         ],
         "extracted_terms": [
             "waiters",
-            "tipping regulars"
+            "regulars"
         ]
     },
     {
@@ -1057,9 +1057,7 @@
             "atmosphere"
         ],
         "extracted_terms": [
-            "atmosphere",
-            "welcome escape",
-            "SI mall"
+            "atmosphere"
         ]
     },
     {
@@ -1083,8 +1081,9 @@
         ],
         "extracted_terms": [
             "wraps",
-            "tasty",
-            "money"
+            "burgers",
+            "salads",
+            "mango margareta"
         ]
     },
     {
@@ -1116,7 +1115,6 @@
         ],
         "extracted_terms": [
             "waiter",
-            "shame",
             "staff"
         ]
     },
@@ -1147,7 +1145,7 @@
             "fettucino alfredo"
         ],
         "extracted_terms": [
-            "alfredo"
+            "fettucino alfredo"
         ]
     },
     {
@@ -1169,7 +1167,7 @@
             "Indian food"
         ],
         "extracted_terms": [
-            "food"
+            "Indian food"
         ]
     },
     {
@@ -1183,7 +1181,11 @@
             "potato gratin"
         ],
         "extracted_terms": [
-            "Smoked Trout"
+            "Smoked Trout",
+            "Lamb Chops",
+            "Veal Chops",
+            "Rabbit",
+            "potato gratin"
         ]
     },
     {
@@ -1196,7 +1198,8 @@
         ],
         "extracted_terms": [
             "chef",
-            "food"
+            "food",
+            "service"
         ]
     },
     {
@@ -1208,6 +1211,8 @@
             "hamburger"
         ],
         "extracted_terms": [
+            "eggs benedict",
+            "mussels",
             "hamburger"
         ]
     },
@@ -1240,7 +1245,7 @@
             "grand marnier shrimp"
         ],
         "extracted_terms": [
-            "marnier shrimp"
+            "grand marnier shrimp"
         ]
     },
     {
@@ -1266,7 +1271,8 @@
         ],
         "extracted_terms": [
             "Desserts",
-            "flan"
+            "flan",
+            "sopaipillas"
         ]
     },
     {
@@ -1296,7 +1302,10 @@
             "food",
             "service"
         ],
-        "extracted_terms": []
+        "extracted_terms": [
+            "food",
+            "service"
+        ]
     },
     {
         "id": "35709141#1107179#2",
@@ -1305,9 +1314,7 @@
             "sushi"
         ],
         "extracted_terms": [
-            "sushi",
-            "blocks",
-            "cell phone"
+            "sushi"
         ]
     },
     {
@@ -1342,9 +1349,9 @@
         ],
         "extracted_terms": [
             "desserts",
-            "creme",
-            "apple tart",
-            "restaurant"
+            "silken creme brulee",
+            "thin",
+            "apple tart"
         ]
     },
     {
@@ -1374,9 +1381,9 @@
             "chili signed food items"
         ],
         "extracted_terms": [
+            "chili signed",
             "food items",
-            "fire department",
-            "flames"
+            "fire"
         ]
     },
     {
@@ -1386,8 +1393,7 @@
             "decor"
         ],
         "extracted_terms": [
-            "decor",
-            "style restaurant"
+            "decor"
         ]
     },
     {
@@ -1410,7 +1416,8 @@
         ],
         "extracted_terms": [
             "ribs",
-            "beef"
+            "sizzling beef",
+            "coconut rice"
         ]
     },
     {
@@ -1420,8 +1427,7 @@
             "avocado salad"
         ],
         "extracted_terms": [
-            "salad",
-            "fave"
+            "avocado salad"
         ]
     },
     {
@@ -1431,7 +1437,7 @@
             "honey BBQ rib tips"
         ],
         "extracted_terms": [
-            "honey rib tips"
+            "honey BBQ rib tips"
         ]
     },
     {
@@ -1441,7 +1447,7 @@
             "Chinese food"
         ],
         "extracted_terms": [
-            "food"
+            "Chinese food"
         ]
     },
     {
@@ -1517,7 +1523,6 @@
             "service"
         ],
         "extracted_terms": [
-            "restaurant",
             "service"
         ]
     },
@@ -1543,7 +1548,8 @@
         ],
         "extracted_terms": [
             "atmosphere",
-            "drinks"
+            "drinks",
+            "appetizers"
         ]
     },
     {
@@ -1553,8 +1559,7 @@
             "pizza"
         ],
         "extracted_terms": [
-            "pizza",
-            "New Jersey"
+            "pizza"
         ]
     },
     {
@@ -1578,7 +1583,7 @@
             "chinese food"
         ],
         "extracted_terms": [
-            "food"
+            "chinese food"
         ]
     },
     {
@@ -1588,8 +1593,7 @@
             "waiter"
         ],
         "extracted_terms": [
-            "waiter",
-            "restaurant"
+            "waiter"
         ]
     },
     {
@@ -1602,7 +1606,10 @@
             "cheese plate"
         ],
         "extracted_terms": [
-            "shell crab"
+            "scallops",
+            "asparagus",
+            "soft shell crab",
+            "cheese plate"
         ]
     },
     {
@@ -1633,7 +1640,8 @@
             "Saag gosht"
         ],
         "extracted_terms": [
-            "staff"
+            "staff",
+            "Saag gosht"
         ]
     },
     {
@@ -1643,7 +1651,7 @@
             "garlic knots"
         ],
         "extracted_terms": [
-            "knots"
+            "garlic knots"
         ]
     },
     {
@@ -1653,7 +1661,7 @@
             "Indian food"
         ],
         "extracted_terms": [
-            "food"
+            "Indian food"
         ]
     },
     {
@@ -1663,7 +1671,6 @@
             "pizza"
         ],
         "extracted_terms": [
-            "place",
             "pizza"
         ]
     },
@@ -1674,8 +1681,7 @@
             "music"
         ],
         "extracted_terms": [
-            "music",
-            "taste"
+            "music"
         ]
     },
     {
@@ -1685,8 +1691,7 @@
             "service"
         ],
         "extracted_terms": [
-            "service",
-            "air"
+            "service"
         ]
     },
     {
@@ -1698,7 +1703,7 @@
         ],
         "extracted_terms": [
             "owner",
-            "lengths"
+            "staff"
         ]
     },
     {
@@ -1723,7 +1728,8 @@
         ],
         "extracted_terms": [
             "food",
-            "sushi"
+            "sushi",
+            "cooked food"
         ]
     },
     {
@@ -1747,7 +1753,7 @@
         "extracted_terms": [
             "food",
             "drinks",
-            "dining atmosphere"
+            "atmosphere"
         ]
     },
     {
@@ -1759,7 +1765,7 @@
         ],
         "extracted_terms": [
             "price",
-            "restaurants"
+            "food"
         ]
     },
     {
@@ -1790,7 +1796,8 @@
             "Tostada de Tinga"
         ],
         "extracted_terms": [
-            "Tacos Pastor"
+            "Tacos Pastor",
+            "Tostada de Tinga"
         ]
     },
     {
@@ -1803,8 +1810,8 @@
         ],
         "extracted_terms": [
             "bartenders",
-            "decor",
-            "while"
+            "managers",
+            "decor"
         ]
     },
     {
@@ -1815,8 +1822,8 @@
             "soup and sandwich meal"
         ],
         "extracted_terms": [
-            "take",
-            "soup"
+            "soup",
+            "sandwich meal"
         ]
     },
     {
@@ -1843,8 +1850,7 @@
             "chick peas with shrimp (appetizer)"
         ],
         "extracted_terms": [
-            "peas",
-            "shrimp"
+            "chick peas with shrimp (appetizer"
         ]
     },
     {
@@ -1855,7 +1861,8 @@
         ],
         "extracted_terms": [
             "service",
-            "smirks"
+            "smirk",
+            "back talk"
         ]
     },
     {
@@ -1875,7 +1882,8 @@
             "soft shell crab sandwich with fries"
         ],
         "extracted_terms": [
-            "fries"
+            "soft",
+            "shell crab sandwich with fries"
         ]
     },
     {
@@ -1885,7 +1893,7 @@
             "hong kong-style food"
         ],
         "extracted_terms": [
-            "style food"
+            "hong kong-style food"
         ]
     },
     {
@@ -1943,7 +1951,7 @@
             "italian food"
         ],
         "extracted_terms": [
-            "food"
+            "italian food"
         ]
     },
     {
@@ -1956,10 +1964,8 @@
         ],
         "extracted_terms": [
             "food",
-            "good",
             "rolls",
-            "sashimi",
-            "level"
+            "sushi/sashimi"
         ]
     },
     {
@@ -1979,8 +1985,7 @@
             "price"
         ],
         "extracted_terms": [
-            "price",
-            "Chinatown"
+            "price"
         ]
     },
     {
@@ -1995,13 +2000,11 @@
             "pork product"
         ],
         "extracted_terms": [
-            "dogs",
-            "DOTP",
+            "hot dogs",
             "breakfast sandwiches",
             "tator tots",
-            "muffins",
-            "pork product",
-            "Jersey girls",
+            "English muffins",
+            "-based pork product",
             "Taylor ham"
         ]
     },
@@ -2015,7 +2018,9 @@
             "waiting"
         ],
         "extracted_terms": [
-            "bartender"
+            "manager",
+            "bartender",
+            "drinks"
         ]
     },
     {
@@ -2027,7 +2032,6 @@
         ],
         "extracted_terms": [
             "service",
-            "conversation",
             "table",
             "atmosphere"
         ]
@@ -2041,8 +2045,7 @@
         ],
         "extracted_terms": [
             "dish",
-            "chillis",
-            "human"
+            "green chillis"
         ]
     },
     {
@@ -2068,7 +2071,9 @@
             "dine-in"
         ],
         "extracted_terms": [
-            "dine"
+            "lunch",
+            "take-out",
+            "dine-in"
         ]
     },
     {
@@ -2080,7 +2085,7 @@
         ],
         "extracted_terms": [
             "food",
-            "juice concoctions"
+            "fresh juice concoctions"
         ]
     },
     {
@@ -2115,7 +2120,8 @@
             "salad"
         ],
         "extracted_terms": [
-            "roast chicken"
+            "roast chicken",
+            "salad"
         ]
     },
     {
@@ -2126,8 +2132,7 @@
             "tuna"
         ],
         "extracted_terms": [
-            "chicken",
-            "avocado",
+            "chicken with avocado",
             "tuna"
         ]
     },
@@ -2150,7 +2155,6 @@
         ],
         "extracted_terms": [
             "chicken",
-            "side",
             "sauce"
         ]
     },
@@ -2161,7 +2165,7 @@
             "Malted Milk Ball Gelato"
         ],
         "extracted_terms": [
-            "Milk Ball Gelato"
+            "Malted Milk Ball Gelato"
         ]
     },
     {
@@ -2192,7 +2196,6 @@
             "bar service"
         ],
         "extracted_terms": [
-            "con",
             "bar service"
         ]
     },
@@ -2224,8 +2227,9 @@
             "shredded ginger"
         ],
         "extracted_terms": [
-            "vinegar",
-            "ginger"
+            "eaten",
+            "black vinegar",
+            "shredded ginger"
         ]
     },
     {
@@ -2240,9 +2244,8 @@
         "extracted_terms": [
             "lighting",
             "food",
-            "duo performing",
-            "escargot",
-            "plate"
+            "disco pop duo",
+            "escargot"
         ]
     },
     {
@@ -2274,8 +2277,7 @@
             "waiters"
         ],
         "extracted_terms": [
-            "waiters",
-            "SEVERE ATTITUE ADJUSTMENTS"
+            "waiters"
         ]
     },
     {
@@ -2296,8 +2298,7 @@
         ],
         "extracted_terms": [
             "order",
-            "waiter",
-            "job"
+            "waiter"
         ]
     },
     {
@@ -2308,8 +2309,8 @@
             "vegetarian platters"
         ],
         "extracted_terms": [
-            "Dieters",
-            "platters"
+            "salads",
+            "vegetarian platters"
         ]
     },
     {
@@ -2319,8 +2320,8 @@
             "meal"
         ],
         "extracted_terms": [
-            "meal",
-            "go"
+            "filling",
+            "meal"
         ]
     },
     {
@@ -2350,7 +2351,7 @@
             "pizza"
         ],
         "extracted_terms": [
-            "Bay movie theater"
+            "pizza"
         ]
     },
     {
@@ -2401,7 +2402,9 @@
             "servers"
         ],
         "extracted_terms": [
-            "host"
+            "host",
+            "owner",
+            "servers"
         ]
     },
     {
@@ -2414,6 +2417,7 @@
         ],
         "extracted_terms": [
             "food",
+            "atmosphere",
             "hostess"
         ]
     },
@@ -2435,7 +2439,9 @@
         "gold_terms": [
             "Vietnamese Beef Noodle Soup"
         ],
-        "extracted_terms": []
+        "extracted_terms": [
+            "Vietnamese Beef Noodle Soup"
+        ]
     },
     {
         "id": "11661949#1709112#5",
@@ -2444,7 +2450,7 @@
             "dining experience"
         ],
         "extracted_terms": [
-            "dining experience"
+            "dining"
         ]
     },
     {
@@ -2454,9 +2460,7 @@
             "Indian food"
         ],
         "extracted_terms": [
-            "place",
-            "food",
-            "New York"
+            "Indian food"
         ]
     },
     {
@@ -2514,8 +2518,7 @@
         ],
         "extracted_terms": [
             "sauce",
-            "crust",
-            "crispy"
+            "crust"
         ]
     },
     {
@@ -2525,9 +2528,7 @@
             "sushi"
         ],
         "extracted_terms": [
-            "place",
-            "sushi",
-            "city"
+            "sushi"
         ]
     },
     {
@@ -2538,9 +2539,7 @@
             "rolls with crab"
         ],
         "extracted_terms": [
-            "selection",
-            "rolls",
-            "crab"
+            "rolls with crab"
         ]
     },
     {
@@ -2551,7 +2550,11 @@
             "bartender",
             "servers"
         ],
-        "extracted_terms": []
+        "extracted_terms": [
+            "host",
+            "bartender",
+            "servers"
+        ]
     },
     {
         "id": "11349871#518230#3",
@@ -2571,8 +2574,8 @@
             "lamb"
         ],
         "extracted_terms": [
-            "Favourites",
-            "potato spinach gnocchi"
+            "potato spinach gnocchi",
+            "lamb"
         ]
     },
     {
@@ -2583,8 +2586,7 @@
         ],
         "extracted_terms": [
             "spot",
-            "lunch",
-            "walking"
+            "lunch"
         ]
     },
     {
@@ -2594,9 +2596,7 @@
             "sandwiches"
         ],
         "extracted_terms": [
-            "regulars",
-            "sandwiches",
-            "star"
+            "sandwiches"
         ]
     },
     {
@@ -2607,7 +2607,8 @@
             "Portuguese cheese cart"
         ],
         "extracted_terms": [
-            "cheese cart"
+            "Portuguese cheese cart",
+            "port"
         ]
     },
     {
@@ -2701,6 +2702,7 @@
         ],
         "extracted_terms": [
             "Service",
+            "wait",
             "price"
         ]
     },
@@ -2723,7 +2725,6 @@
         ],
         "extracted_terms": [
             "Coffee",
-            "deal",
             "Cosi sandwiches"
         ]
     },
@@ -2744,10 +2745,8 @@
             "prices"
         ],
         "extracted_terms": [
-            "restaurant",
-            "East Village",
-            "prices",
-            "repeat visits"
+            "Japanese",
+            "prices"
         ]
     },
     {
@@ -2759,7 +2758,7 @@
         ],
         "extracted_terms": [
             "food",
-            "nightmare"
+            "waiting"
         ]
     },
     {
@@ -2779,7 +2778,9 @@
         "gold_terms": [
             "brunch"
         ],
-        "extracted_terms": []
+        "extracted_terms": [
+            "brunch"
+        ]
     },
     {
         "id": "35819603#1613701#3",
@@ -2788,7 +2789,6 @@
             "food"
         ],
         "extracted_terms": [
-            "plenty",
             "food"
         ]
     },
@@ -2829,8 +2829,7 @@
             "dinner"
         ],
         "extracted_terms": [
-            "bistro",
-            "experience"
+            "dinner"
         ]
     },
     {
@@ -2840,8 +2839,7 @@
             "SERVICE"
         ],
         "extracted_terms": [
-            "SERVICE",
-            "FRENCH RESTAURANT"
+            "SERVICE"
         ]
     },
     {
@@ -2873,8 +2871,9 @@
             "chicken"
         ],
         "extracted_terms": [
-            "mountain",
-            "rice"
+            "chicken",
+            "rice",
+            "beans"
         ]
     },
     {
@@ -2897,7 +2896,8 @@
             "value"
         ],
         "extracted_terms": [
-            "food"
+            "food",
+            "value"
         ]
     },
     {
@@ -2920,9 +2920,10 @@
             "Mediterranean delights"
         ],
         "extracted_terms": [
-            "Casablanca",
             "falafel",
-            "Mediterranean"
+            "tabouleh",
+            "humus",
+            "Mediterranean delights"
         ]
     },
     {
@@ -2933,7 +2934,7 @@
         ],
         "extracted_terms": [
             "pizza",
-            "crispy"
+            "serve"
         ]
     },
     {
@@ -2952,7 +2953,9 @@
         "gold_terms": [
             "Chef"
         ],
-        "extracted_terms": []
+        "extracted_terms": [
+            "Chef"
+        ]
     },
     {
         "id": "33059931#926509#2",
@@ -2962,6 +2965,7 @@
             "priced"
         ],
         "extracted_terms": [
+            "priced",
             "sushi"
         ]
     },
@@ -2971,7 +2975,9 @@
         "gold_terms": [
             "Seafood Paella for two"
         ],
-        "extracted_terms": []
+        "extracted_terms": [
+            "Seafood Paella"
+        ]
     },
     {
         "id": "35819603#1613701#4",
@@ -2981,6 +2987,7 @@
             "Sangria"
         ],
         "extracted_terms": [
+            "apetizers",
             "Sangria"
         ]
     },
@@ -3026,7 +3033,8 @@
             "Hostess"
         ],
         "extracted_terms": [
-            "Host"
+            "Host",
+            "Hostess"
         ]
     },
     {
@@ -3038,9 +3046,7 @@
         ],
         "extracted_terms": [
             "wait staff",
-            "meal",
-            "Leon",
-            "weekend"
+            "meal"
         ]
     },
     {
@@ -3049,7 +3055,9 @@
         "gold_terms": [
             "salmon dishes"
         ],
-        "extracted_terms": []
+        "extracted_terms": [
+            "salmon dishes"
+        ]
     },
     {
         "id": "11351451#805713#1",
@@ -3058,7 +3066,7 @@
             "foie gras"
         ],
         "extracted_terms": [
-            "gras"
+            "foie gras"
         ]
     },
     {
@@ -3068,8 +3076,7 @@
             "menu"
         ],
         "extracted_terms": [
-            "menu",
-            "influences"
+            "menu"
         ]
     },
     {
@@ -3099,9 +3106,9 @@
             "jazz singer"
         ],
         "extracted_terms": [
-            "jazz singer",
-            "voice",
-            "cals"
+            "jazz",
+            "cals",
+            "eat"
         ]
     },
     {
@@ -3126,6 +3133,9 @@
         ],
         "extracted_terms": [
             "food",
+            "breakfast food",
+            "soups",
+            "salads",
             "sandwiches"
         ]
     },
@@ -3136,7 +3146,6 @@
             "FOOD"
         ],
         "extracted_terms": [
-            "HIGHLY",
             "FOOD"
         ]
     },
@@ -3150,8 +3159,8 @@
         ],
         "extracted_terms": [
             "BANANA PUDDING",
-            "OVEN",
-            "CRABCAKES"
+            "CRABCAKES",
+            "MAC AND CHEESE"
         ]
     },
     {
@@ -3163,8 +3172,7 @@
         ],
         "extracted_terms": [
             "staff",
-            "prices",
-            "Brooklyn"
+            "prices"
         ]
     },
     {
@@ -3184,7 +3192,7 @@
             "food"
         ],
         "extracted_terms": [
-            "spot"
+            "food"
         ]
     },
     {
@@ -3207,6 +3215,7 @@
         ],
         "extracted_terms": [
             "food",
+            "price",
             "drinks"
         ]
     },
@@ -3217,7 +3226,7 @@
             "casual lunches"
         ],
         "extracted_terms": [
-            "lunches"
+            "casual lunches"
         ]
     },
     {
@@ -3227,7 +3236,7 @@
             "Tequila"
         ],
         "extracted_terms": [
-            "Tequila fan"
+            "Tequila"
         ]
     },
     {
@@ -3238,7 +3247,8 @@
             "beers"
         ],
         "extracted_terms": [
-            "beer selection"
+            "beer selection",
+            "beers"
         ]
     },
     {
@@ -3271,7 +3281,7 @@
             "gnocchi"
         ],
         "extracted_terms": [
-            "pastas",
+            "homemade pastas",
             "gnocchi"
         ]
     },
@@ -3283,7 +3293,7 @@
             "flavor"
         ],
         "extracted_terms": [
-            "risotto",
+            "vegetable risotto",
             "flavor"
         ]
     },
@@ -3294,8 +3304,6 @@
             "price"
         ],
         "extracted_terms": [
-            "draw",
-            "place",
             "price"
         ]
     },
@@ -3305,7 +3313,9 @@
         "gold_terms": [
             "service"
         ],
-        "extracted_terms": []
+        "extracted_terms": [
+            "service"
+        ]
     },
     {
         "id": "32405935#675215#1",
@@ -3330,7 +3340,9 @@
         ],
         "extracted_terms": [
             "sandwiches",
-            "sorbets"
+            "soup",
+            "pizza",
+            "homemade sorbets"
         ]
     },
     {
@@ -3343,6 +3355,7 @@
         ],
         "extracted_terms": [
             "Guacamole",
+            "entree",
             "deserts"
         ]
     },
@@ -3354,7 +3367,8 @@
             "priced"
         ],
         "extracted_terms": [
-            "sushi"
+            "sushi",
+            "priced"
         ]
     },
     {
@@ -3375,7 +3389,11 @@
             "Churrasco",
             "Ribs"
         ],
-        "extracted_terms": []
+        "extracted_terms": [
+            "grill",
+            "Churrasco",
+            "Ribs"
+        ]
     },
     {
         "id": "35196520#758440#0",
@@ -3386,7 +3404,8 @@
             "served"
         ],
         "extracted_terms": [
-            "items",
+            "traditional Italian items",
+            "served",
             "setting"
         ]
     },
@@ -3398,7 +3417,8 @@
             "hot white mocha"
         ],
         "extracted_terms": [
-            "mocha"
+            "iced blended mocha",
+            "hot white mocha"
         ]
     },
     {
@@ -3408,7 +3428,6 @@
             "late lunch"
         ],
         "extracted_terms": [
-            "Tuesday",
             "lunch"
         ]
     },
@@ -3418,7 +3437,9 @@
         "gold_terms": [
             "parmesan cheese"
         ],
-        "extracted_terms": []
+        "extracted_terms": [
+            "parmesan cheese"
+        ]
     },
     {
         "id": "35177381#521555#1",
@@ -3430,6 +3451,7 @@
         ],
         "extracted_terms": [
             "waitress",
+            "food",
             "wine"
         ]
     },
@@ -3442,8 +3464,7 @@
         ],
         "extracted_terms": [
             "service",
-            "portions",
-            "place"
+            "portions"
         ]
     },
     {
@@ -3455,8 +3476,8 @@
             "quesedilla"
         ],
         "extracted_terms": [
-            "lady",
             "salad",
+            "salad dressing",
             "quesedilla"
         ]
     },
@@ -3467,11 +3488,8 @@
             "pizza's"
         ],
         "extracted_terms": [
-            "El Nidos",
-            "restaurants",
-            "New York",
             "variety",
-            "tasty"
+            "pizza's"
         ]
     },
     {
@@ -3486,9 +3504,7 @@
             "service",
             "food",
             "cost",
-            "bum",
-            "customer",
-            "place"
+            "bum"
         ]
     },
     {
@@ -3500,8 +3516,7 @@
         ],
         "extracted_terms": [
             "food",
-            "staff",
-            "visit"
+            "staff"
         ]
     },
     {
@@ -3510,7 +3525,9 @@
         "gold_terms": [
             "bar"
         ],
-        "extracted_terms": []
+        "extracted_terms": [
+            "bar"
+        ]
     },
     {
         "id": "35816071#637243#1",
@@ -3519,9 +3536,7 @@
             "Chef"
         ],
         "extracted_terms": [
-            "Chef Vincenzo",
-            "talent",
-            "Roman"
+            "Chef"
         ]
     },
     {
@@ -3532,9 +3547,8 @@
             "service"
         ],
         "extracted_terms": [
-            "food",
-            "service",
-            "Curry Leaf"
+            "Indian food",
+            "service"
         ]
     },
     {
@@ -3547,10 +3561,10 @@
             "kompot"
         ],
         "extracted_terms": [
-            "stew",
+            "Odessa stew",
+            "Rabbit stew",
             "salads",
-            "summer",
-            "mom"
+            "kompot"
         ]
     },
     {
@@ -3560,7 +3574,6 @@
             "lunch"
         ],
         "extracted_terms": [
-            "daughter",
             "lunch"
         ]
     },
@@ -3581,9 +3594,8 @@
             "quality of the meat"
         ],
         "extracted_terms": [
-            "quality",
-            "meat",
-            "grocery store"
+            "quality of",
+            "meat"
         ]
     },
     {
@@ -3594,7 +3606,8 @@
             "fresh juices"
         ],
         "extracted_terms": [
-            "juices"
+            "smoothies",
+            "fresh juices"
         ]
     },
     {
@@ -3605,7 +3618,7 @@
             "dish"
         ],
         "extracted_terms": [
-            "codfish",
+            "black roasted codfish",
             "dish"
         ]
     },
@@ -3619,9 +3632,8 @@
         ],
         "extracted_terms": [
             "manager",
-            "waiter",
-            "resturant",
-            "place"
+            "menu",
+            "waiter"
         ]
     },
     {
@@ -3632,6 +3644,7 @@
             "chicken"
         ],
         "extracted_terms": [
+            "dark",
             "chicken"
         ]
     },
@@ -3642,7 +3655,6 @@
             "reservation"
         ],
         "extracted_terms": [
-            "hrs",
             "reservation"
         ]
     },
@@ -3652,7 +3664,9 @@
         "gold_terms": [
             "brunch"
         ],
-        "extracted_terms": []
+        "extracted_terms": [
+            "brunch"
+        ]
     },
     {
         "id": "33069925#747092#0",
@@ -3672,7 +3686,8 @@
             "served"
         ],
         "extracted_terms": [
-            "food"
+            "food",
+            "served"
         ]
     },
     {
@@ -3684,9 +3699,9 @@
             "dishes"
         ],
         "extracted_terms": [
-            "dishes",
-            "restaurant",
-            "care"
+            "erbazzone emiliana",
+            "mostarda on the cheese plate",
+            "dishes"
         ]
     },
     {
@@ -3699,8 +3714,7 @@
         ],
         "extracted_terms": [
             "food",
-            "bar",
-            "vibe"
+            "bar"
         ]
     },
     {
@@ -3711,7 +3725,8 @@
             "music"
         ],
         "extracted_terms": [
-            "candlelight"
+            "candlelight",
+            "music"
         ]
     },
     {
@@ -3731,7 +3746,7 @@
             "dining experience"
         ],
         "extracted_terms": [
-            "dining experience"
+            "dining"
         ]
     },
     {
@@ -3777,7 +3792,7 @@
             "Japanese food"
         ],
         "extracted_terms": [
-            "food"
+            "Japanese food"
         ]
     },
     {
@@ -3811,8 +3826,7 @@
         ],
         "extracted_terms": [
             "Sashimi portion",
-            "fact",
-            "lobster meat"
+            "artifical lobster meat"
         ]
     },
     {
@@ -3823,7 +3837,7 @@
             "ingredients"
         ],
         "extracted_terms": [
-            "wheat pizza",
+            "wheat crusted pizza made",
             "ingredients"
         ]
     },
@@ -3837,7 +3851,7 @@
         ],
         "extracted_terms": [
             "dinner",
-            "seafood joint",
+            "seafood",
             "food",
             "service"
         ]
@@ -3849,8 +3863,8 @@
             "cake"
         ],
         "extracted_terms": [
-            "cake",
-            "light"
+            "icing",
+            "cake"
         ]
     },
     {
@@ -3872,7 +3886,7 @@
             "wait staff"
         ],
         "extracted_terms": [
-            "restaurant"
+            "wait staff"
         ]
     },
     {
@@ -3884,8 +3898,7 @@
         ],
         "extracted_terms": [
             "wine list",
-            "alot",
-            "regions"
+            "priced"
         ]
     },
     {
@@ -3904,7 +3917,9 @@
         "gold_terms": [
             "bathroom"
         ],
-        "extracted_terms": []
+        "extracted_terms": [
+            "bathroom"
+        ]
     },
     {
         "id": "32893040#1716582#1",
@@ -3917,11 +3932,9 @@
             "repast"
         ],
         "extracted_terms": [
-            "delivers",
             "food",
             "prices",
-            "service",
-            "repast"
+            "service"
         ]
     },
     {
@@ -3931,9 +3944,7 @@
             "WAITERS"
         ],
         "extracted_terms": [
-            "WAITERS",
-            "SIDEWALK",
-            "US SUSPICIOUS"
+            "WAITERS"
         ]
     },
     {
@@ -3943,7 +3954,7 @@
             "ITALIAN MEAL"
         ],
         "extracted_terms": [
-            "MEAL"
+            "ITALIAN MEAL"
         ]
     },
     {
@@ -3953,8 +3964,8 @@
             "pizza"
         ],
         "extracted_terms": [
-            "Parisi",
-            "pizza"
+            "pizza",
+            "wait"
         ]
     },
     {
@@ -3977,9 +3988,15 @@
             "Mediterranean salads--layered with beets, goat cheese and walnuts"
         ],
         "extracted_terms": [
-            "burgers",
+            "organic",
+            "grilled burgers",
             "dish",
-            "Jerusalem style falafel wraps"
+            "Jerusalem market-style",
+            "falafel wraps",
+            "Mediterranean salads",
+            "beets",
+            "goat cheese",
+            "walnuts"
         ]
     },
     {
@@ -3990,8 +4007,7 @@
             "waiter"
         ],
         "extracted_terms": [
-            "dining experience",
-            "new york",
+            "dining",
             "waiter"
         ]
     },
@@ -4003,10 +4019,8 @@
             "hint of cocoa"
         ],
         "extracted_terms": [
-            "velvet",
+            "red velvet",
             "texture",
-            "velvety",
-            "hint",
             "cocoa"
         ]
     },
@@ -4017,7 +4031,7 @@
             "round corner table next to the large window"
         ],
         "extracted_terms": [
-            "corner table",
+            "round corner table",
             "window"
         ]
     },
@@ -4029,8 +4043,7 @@
             "twist on pizza"
         ],
         "extracted_terms": [
-            "twist",
-            "pizza",
+            "twist on pizza",
             "flavor"
         ]
     },
@@ -4041,11 +4054,7 @@
             "AC"
         ],
         "extracted_terms": [
-            "lack",
-            "AC",
-            "fact",
-            "bodies",
-            "turn"
+            "AC"
         ]
     },
     {
@@ -4056,9 +4065,7 @@
             "sales people"
         ],
         "extracted_terms": [
-            "Little Pie Company",
-            "reviews",
-            "Central location"
+            "service"
         ]
     },
     {
@@ -4068,8 +4075,7 @@
             "location"
         ],
         "extracted_terms": [
-            "location",
-            "treasure"
+            "location"
         ]
     },
     {
@@ -4079,7 +4085,8 @@
             "display and quality of the food"
         ],
         "extracted_terms": [
-            "effort",
+            "display",
+            "quality",
             "food"
         ]
     },
@@ -4100,9 +4107,6 @@
             "food"
         ],
         "extracted_terms": [
-            "Glechik",
-            "restaurant",
-            "standards",
             "food"
         ]
     },
@@ -4115,7 +4119,7 @@
         ],
         "extracted_terms": [
             "food",
-            "cuisine"
+            "Italian cuisine"
         ]
     },
     {
@@ -4125,7 +4129,7 @@
             "atmoshere"
         ],
         "extracted_terms": [
-            "jewel"
+            "atmoshere"
         ]
     },
     {
@@ -4138,10 +4142,10 @@
             "service"
         ],
         "extracted_terms": [
-            "date heaven",
             "booth",
             "place",
-            "food"
+            "food",
+            "service"
         ]
     },
     {
@@ -4151,8 +4155,7 @@
             "coffee"
         ],
         "extracted_terms": [
-            "coffee",
-            "Starbucks"
+            "coffee"
         ]
     },
     {
@@ -4176,10 +4179,9 @@
             "scenery"
         ],
         "extracted_terms": [
+            "priced",
             "food",
-            "ghetto scenery",
-            "BX",
-            "place"
+            "scenery"
         ]
     },
     {
@@ -4190,9 +4192,8 @@
             "big mac"
         ],
         "extracted_terms": [
-            "hamburger",
-            "sauce",
-            "mac"
+            "hamburger with special sauce",
+            "big mac"
         ]
     },
     {
@@ -4204,7 +4205,9 @@
             "portions"
         ],
         "extracted_terms": [
-            "dente pasta",
+            "al dente pasta",
+            "in",
+            "sauce",
             "portions"
         ]
     },
@@ -4217,9 +4220,7 @@
         ],
         "extracted_terms": [
             "prices",
-            "food",
-            "restaurants",
-            "area"
+            "food"
         ]
     },
     {
@@ -4241,8 +4242,7 @@
             "owners"
         ],
         "extracted_terms": [
-            "place",
-            "keeper"
+            "owners"
         ]
     },
     {
@@ -4262,8 +4262,7 @@
             "place"
         ],
         "extracted_terms": [
-            "place",
-            "welcoming"
+            "place"
         ]
     },
     {
@@ -4283,7 +4282,6 @@
             "place"
         ],
         "extracted_terms": [
-            "warmth",
             "place",
             "sporting events"
         ]
@@ -4295,9 +4293,7 @@
             "service"
         ],
         "extracted_terms": [
-            "service",
-            "deal",
-            "birthdays"
+            "service"
         ]
     },
     {
@@ -4320,11 +4316,8 @@
             "cookie"
         ],
         "extracted_terms": [
-            "complaint",
             "fortune cookies",
-            "cookie",
-            "luck",
-            "Kar"
+            "cookie"
         ]
     },
     {
@@ -4345,7 +4338,8 @@
             "back patio"
         ],
         "extracted_terms": [
-            "mojito"
+            "mojito",
+            "back patio"
         ]
     },
     {
@@ -4368,10 +4362,8 @@
             "braised lamb shank with mashed potatoes"
         ],
         "extracted_terms": [
-            "Saturday",
             "meal",
-            "lamb",
-            "potatoes"
+            "braised lamb shank with mashed potatoes"
         ]
     },
     {
@@ -4396,6 +4388,7 @@
             "bartender"
         ],
         "extracted_terms": [
+            "bar",
             "bartender"
         ]
     },
@@ -4408,8 +4401,9 @@
             "fried rice"
         ],
         "extracted_terms": [
-            "pork dumplings",
-            "rice"
+            "fried pork dumplings",
+            "orange chicken/beef",
+            "fried rice"
         ]
     },
     {
@@ -4419,6 +4413,7 @@
             "menu"
         ],
         "extracted_terms": [
+            "choices",
             "menu"
         ]
     },
@@ -4429,7 +4424,7 @@
             "french fries -- with the kalmata dip"
         ],
         "extracted_terms": [
-            "fries",
+            "french fries",
             "kalmata dip"
         ]
     },
@@ -4443,6 +4438,7 @@
             "drinks"
         ],
         "extracted_terms": [
+            "wait",
             "manager",
             "bartender",
             "drinks"
@@ -4455,9 +4451,7 @@
             "boutique selection of wines"
         ],
         "extracted_terms": [
-            "boutique selection",
-            "wines",
-            "variety"
+            "selection of wines"
         ]
     },
     {
@@ -4468,8 +4462,8 @@
             "traditional Mediterranean fare"
         ],
         "extracted_terms": [
-            "assortment",
-            "wraps",
+            "assortment of wraps",
+            "traditional",
             "Mediterranean fare"
         ]
     },
@@ -4492,9 +4486,19 @@
             "fooood"
         ],
         "extracted_terms": [
+            "Fresh",
             "veggies",
-            "spreads",
-            "fooood"
+            "middle eastern spreads",
+            "cheese",
+            "falafel",
+            "soup",
+            "fish",
+            "rice",
+            "root vegetables",
+            "rice medley",
+            "spinach",
+            "lamb kebabs",
+            "cheese baclava"
         ]
     },
     {
@@ -4505,7 +4509,8 @@
             "bar menu"
         ],
         "extracted_terms": [
-            "Saketini"
+            "Saketini",
+            "bar menu"
         ]
     },
     {
@@ -4515,11 +4520,7 @@
             "look"
         ],
         "extracted_terms": [
-            "Black Sheep",
-            "look",
-            "mix",
-            "bar butch",
-            "kitsch"
+            "sports-bar"
         ]
     },
     {
@@ -4540,7 +4541,6 @@
             "table"
         ],
         "extracted_terms": [
-            "fuss",
             "chairs",
             "table"
         ]
@@ -4554,7 +4554,9 @@
             "atmosphere"
         ],
         "extracted_terms": [
-            "service"
+            "hour",
+            "service",
+            "atmosphere"
         ]
     },
     {
@@ -4567,7 +4569,7 @@
         ],
         "extracted_terms": [
             "waiter",
-            "order"
+            "kitchen"
         ]
     },
     {
@@ -4579,7 +4581,7 @@
         ],
         "extracted_terms": [
             "places",
-            "avenue"
+            "atmosphere"
         ]
     },
     {
@@ -4591,8 +4593,6 @@
             "treats"
         ],
         "extracted_terms": [
-            "mix",
-            "students",
             "space",
             "treats",
             "prices"
@@ -4605,7 +4605,6 @@
             "menu"
         ],
         "extracted_terms": [
-            "try",
             "menu"
         ]
     },
@@ -4616,9 +4615,7 @@
             "seats"
         ],
         "extracted_terms": [
-            "lunchtime",
-            "seats",
-            "back"
+            "seats"
         ]
     },
     {
@@ -4628,8 +4625,8 @@
             "value"
         ],
         "extracted_terms": [
-            "spot",
-            "group"
+            "value",
+            "spot"
         ]
     },
     {
@@ -4640,12 +4637,8 @@
             "attitude"
         ],
         "extracted_terms": [
-            "reviews",
-            "city search",
-            "restaurants",
-            "attitude",
-            "customers",
-            "quality food"
+            "treat",
+            "food"
         ]
     },
     {
@@ -4655,7 +4648,8 @@
             "glass of wine"
         ],
         "extracted_terms": [
-            "glass",
+            "glass of wine",
+            "paying",
             "wine"
         ]
     },
@@ -4666,8 +4660,7 @@
             "flavors"
         ],
         "extracted_terms": [
-            "flavors",
-            "WOW"
+            "flavors"
         ]
     },
     {
@@ -4692,7 +4685,7 @@
         "extracted_terms": [
             "Food",
             "quality",
-            "restaurant price"
+            "price"
         ]
     },
     {
@@ -4705,8 +4698,10 @@
             "dessert"
         ],
         "extracted_terms": [
-            "bucks",
-            "burrito"
+            "burrito",
+            "tacos",
+            "margarita",
+            "dessert"
         ]
     },
     {
@@ -4716,8 +4711,7 @@
             "space"
         ],
         "extracted_terms": [
-            "space",
-            "feel"
+            "space"
         ]
     },
     {
@@ -4727,8 +4721,6 @@
             "reservations"
         ],
         "extracted_terms": [
-            "restaurant",
-            "look",
             "reservations"
         ]
     },
@@ -4744,11 +4736,7 @@
         "extracted_terms": [
             "food",
             "interior",
-            "owners",
-            "tag team",
-            "unpleasantries",
-            "guffaw",
-            "dining"
+            "owners"
         ]
     },
     {
@@ -4776,7 +4764,8 @@
         ],
         "extracted_terms": [
             "Offerings",
-            "cakes",
+            "hot cakes",
+            "Egg McMuffin sandwich",
             "breakfast"
         ]
     },
@@ -4788,7 +4777,8 @@
             "food"
         ],
         "extracted_terms": [
-            "service"
+            "service",
+            "food"
         ]
     },
     {
@@ -4801,8 +4791,6 @@
         ],
         "extracted_terms": [
             "music",
-            "room",
-            "conversation",
             "bartender",
             "drinks"
         ]
@@ -4817,7 +4805,7 @@
         ],
         "extracted_terms": [
             "rice dishes",
-            "dishes",
+            "noodle dishes",
             "ice drink"
         ]
     },
@@ -4832,8 +4820,7 @@
         ],
         "extracted_terms": [
             "Cuisine",
-            "fusion",
-            "bill"
+            "asian fusion"
         ]
     },
     {
@@ -4847,12 +4834,9 @@
         ],
         "extracted_terms": [
             "dishes",
-            "crab salad",
-            "passion fruit vinaigrette",
-            "seafood",
-            "orange sauce",
-            "elements",
-            "menu"
+            "king crab salad with passion fruit vinaigrette",
+            "fettuccine with grilled seafood in a rosemary-orange sauce",
+            "bistro menu"
         ]
     },
     {
@@ -4868,11 +4852,10 @@
         ],
         "extracted_terms": [
             "Dishes",
-            "asterisks",
+            "menu",
             "recipes",
-            "mahi mahi",
-            "mustard beef",
-            "ribs"
+            "macadamia-crusted mahi mahi",
+            "sweet honey-mustard beef short ribs"
         ]
     },
     {
@@ -4882,8 +4865,7 @@
             "cold sesame noodles"
         ],
         "extracted_terms": [
-            "sesame noodles",
-            "freebie"
+            "cold sesame noodles"
         ]
     },
     {
@@ -4897,7 +4879,7 @@
         "extracted_terms": [
             "meal",
             "food",
-            "restaurant"
+            "served"
         ]
     },
     {
@@ -4908,9 +4890,8 @@
             "fennel flavored Italian sausage"
         ],
         "extracted_terms": [
-            "chorizo appetizer",
-            "fennel",
-            "sausage"
+            "argentine chorizo appetizer",
+            "fennel flavored Italian sausage"
         ]
     },
     {
@@ -4931,7 +4912,7 @@
             "value"
         ],
         "extracted_terms": [
-            "Upper East",
+            "Chinese",
             "delivery",
             "value"
         ]
@@ -4956,7 +4937,7 @@
             "table"
         ],
         "extracted_terms": [
-            "group",
+            "table",
             "hostess"
         ]
     },
@@ -4967,9 +4948,7 @@
             "dinner"
         ],
         "extracted_terms": [
-            "cab",
-            "dinner",
-            "My Chelsea"
+            "dinner"
         ]
     },
     {
@@ -4982,9 +4961,9 @@
             "wine"
         ],
         "extracted_terms": [
-            "food authentic",
+            "food",
             "staff",
-            "hip"
+            "wine"
         ]
     },
     {
@@ -4999,8 +4978,8 @@
         "extracted_terms": [
             "music",
             "tapas",
-            "selection",
-            "wines"
+            "selection of wines",
+            "Spanish"
         ]
     },
     {
@@ -5016,7 +4995,9 @@
         "extracted_terms": [
             "food",
             "dumplings",
-            "sesame"
+            "cold sesame noodles",
+            "chicken",
+            "shrimp dishs"
         ]
     },
     {
@@ -5038,8 +5019,8 @@
             "Waiting"
         ],
         "extracted_terms": [
-            "entrees",
-            "treat"
+            "Waiting",
+            "entrees"
         ]
     },
     {
@@ -5060,9 +5041,7 @@
             "duck confitte"
         ],
         "extracted_terms": [
-            "duck confitte",
-            "base",
-            "reference"
+            "duck confitte"
         ]
     },
     {
@@ -5076,8 +5055,7 @@
         "extracted_terms": [
             "wine list",
             "tapas",
-            "atmosphere",
-            "conversation"
+            "atmosphere"
         ]
     },
     {
@@ -5089,7 +5067,7 @@
         ],
         "extracted_terms": [
             "gourmet food",
-            "food price"
+            "fast food price"
         ]
     },
     {
@@ -5134,8 +5112,8 @@
             "service"
         ],
         "extracted_terms": [
-            "birthday party",
-            "food"
+            "food",
+            "service"
         ]
     },
     {
@@ -5150,12 +5128,11 @@
         ],
         "extracted_terms": [
             "dinner menu",
-            "variety",
             "entrees",
+            "fresh",
             "seafood",
             "steaks",
-            "couple",
-            "alternatives"
+            "non-meat alternatives"
         ]
     },
     {
@@ -5166,9 +5143,7 @@
             "food"
         ],
         "extracted_terms": [
-            "place",
             "menu",
-            "restaurants",
             "food"
         ]
     },
@@ -5192,7 +5167,8 @@
             "price"
         ],
         "extracted_terms": [
-            "food"
+            "food",
+            "price"
         ]
     },
     {
@@ -5203,10 +5179,8 @@
             "entree"
         ],
         "extracted_terms": [
-            "place",
             "waitress",
-            "grandmother",
-            "lip"
+            "entree"
         ]
     },
     {
@@ -5227,7 +5201,7 @@
             "gratuity"
         ],
         "extracted_terms": [
-            "% gratuity"
+            "gratuity"
         ]
     },
     {
@@ -5240,7 +5214,8 @@
         "extracted_terms": [
             "halibut cheek appetizer",
             "portion",
-            "gras"
+            "foie gras",
+            "meal"
         ]
     },
     {
@@ -5256,7 +5231,7 @@
             "Food",
             "empenadas",
             "plaintains",
-            "afternoon snack"
+            "snack"
         ]
     },
     {
@@ -5267,8 +5242,8 @@
             "appetizer"
         ],
         "extracted_terms": [
-            "number",
-            "specials"
+            "appetizer",
+            "pasta specials"
         ]
     },
     {
@@ -5282,11 +5257,13 @@
             "entree-sized salads"
         ],
         "extracted_terms": [
-            "time favorites",
             "Big Mac",
-            "fries",
+            "Chicken McNuggets",
+            "Filet-O-Fish sandwich",
+            "McDonald",
+            "french fries",
             "options",
-            "salads"
+            "entree-sized salads"
         ]
     },
     {
@@ -5296,7 +5273,6 @@
             "pizza"
         ],
         "extracted_terms": [
-            "pizza joint",
             "pizza"
         ]
     },
@@ -5307,9 +5283,7 @@
             "Tables"
         ],
         "extracted_terms": [
-            "Tables",
-            "bumping elbows",
-            "patrons"
+            "Tables"
         ]
     },
     {
@@ -5319,8 +5293,7 @@
             "lunch"
         ],
         "extracted_terms": [
-            "area",
-            "jewel"
+            "lunch"
         ]
     },
     {
@@ -5340,7 +5313,7 @@
             "blue bar area"
         ],
         "extracted_terms": [
-            "bar area"
+            "blue bar area"
         ]
     },
     {
@@ -5350,7 +5323,8 @@
             "upstrairs dining area"
         ],
         "extracted_terms": [
-            "opportunity"
+            "dine",
+            "area"
         ]
     },
     {
@@ -5364,11 +5338,12 @@
             "spices"
         ],
         "extracted_terms": [
-            "Meat phobes",
+            "Meat",
             "veggie burger",
-            "blend",
             "chickpeas",
-            "vegetables"
+            "carrots",
+            "vegetables",
+            "spices"
         ]
     },
     {
@@ -5378,7 +5353,6 @@
             "tables"
         ],
         "extracted_terms": [
-            "restaurant",
             "tables"
         ]
     },
@@ -5401,8 +5375,8 @@
         ],
         "extracted_terms": [
             "Menus",
-            "picks",
-            "foie gras brulee"
+            "seasonal picks",
+            "sweet corn-foie gras brulee"
         ]
     },
     {
@@ -5414,11 +5388,10 @@
             "green spinach-vodka sauce"
         ],
         "extracted_terms": [
-            "Innovations",
-            "Carinthia cheese ravioli",
-            "mushrooms",
-            "sturgeon",
-            "vodka sauce"
+            "Carinthia cheese ravioli with wild mushrooms",
+            "caviar-topped sturgeon",
+            "bright green",
+            "spinach-vodka sauce"
         ]
     },
     {
@@ -5429,8 +5402,7 @@
             "patties"
         ],
         "extracted_terms": [
-            "food",
-            "type burgers",
+            "fast food type burgers",
             "patties"
         ]
     },
@@ -5442,7 +5414,6 @@
             "delivery service"
         ],
         "extracted_terms": [
-            "restaurant",
             "lunch",
             "delivery service"
         ]
@@ -5455,7 +5426,6 @@
             "prices"
         ],
         "extracted_terms": [
-            "Chinatown",
             "quality",
             "prices"
         ]
@@ -5468,7 +5438,7 @@
             "fork"
         ],
         "extracted_terms": [
-            "RUDE Pie Company"
+            "fork"
         ]
     },
     {
@@ -5478,7 +5448,10 @@
             "specials",
             "salmon"
         ],
-        "extracted_terms": []
+        "extracted_terms": [
+            "specials",
+            "salmon"
+        ]
     },
     {
         "id": "33068734#650934#2",
@@ -5497,8 +5470,7 @@
             "Atmosphere"
         ],
         "extracted_terms": [
-            "Atmosphere",
-            "bore"
+            "Atmosphere"
         ]
     },
     {
@@ -5528,7 +5500,6 @@
             "food"
         ],
         "extracted_terms": [
-            "restaurant",
             "food"
         ]
     },
@@ -5562,7 +5533,7 @@
             "staff"
         ],
         "extracted_terms": [
-            "simplicity",
+            "food",
             "staff"
         ]
     },
@@ -5600,7 +5571,7 @@
         ],
         "extracted_terms": [
             "food",
-            "service prompt",
+            "service",
             "price"
         ]
     },
@@ -5615,7 +5586,7 @@
         ],
         "extracted_terms": [
             "menu",
-            "inviting ambiance",
+            "ambiance",
             "service",
             "FOOD"
         ]
@@ -5645,7 +5616,7 @@
         "extracted_terms": [
             "Pizzas",
             "appetizers",
-            "courses"
+            "main courses"
         ]
     },
     {
@@ -5658,7 +5629,8 @@
         ],
         "extracted_terms": [
             "calamari",
-            "steak"
+            "pasta",
+            "Sliced steak entree"
         ]
     },
     {
@@ -5678,7 +5650,7 @@
             "fried calamari"
         ],
         "extracted_terms": [
-            "calamari"
+            "fried calamari"
         ]
     },
     {
@@ -5771,7 +5743,8 @@
             "SERVICE"
         ],
         "extracted_terms": [
-            "MEAL(OR BAD SERVICE"
+            "MEAL",
+            "SERVICE"
         ]
     },
     {
@@ -5781,8 +5754,7 @@
             "hot dogs"
         ],
         "extracted_terms": [
-            "dogs",
-            "area"
+            "hot dogs"
         ]
     },
     {
@@ -5804,8 +5776,9 @@
             "desserts"
         ],
         "extracted_terms": [
-            "tons",
-            "food"
+            "food",
+            "wine",
+            "desserts"
         ]
     },
     {
@@ -5815,9 +5788,7 @@
             "dining experience"
         ],
         "extracted_terms": [
-            "dining experience",
-            "midst",
-            "area"
+            "dining experience"
         ]
     },
     {
@@ -5840,8 +5811,7 @@
         ],
         "extracted_terms": [
             "escargot",
-            "town",
-            "toddler"
+            "todd"
         ]
     },
     {
@@ -5851,9 +5821,7 @@
             "menu"
         ],
         "extracted_terms": [
-            "%",
-            "menu",
-            "hits"
+            "menu"
         ]
     },
     {
@@ -5864,7 +5832,8 @@
             "ambiance"
         ],
         "extracted_terms": [
-            "Deco"
+            "Deco",
+            "ambiance"
         ]
     },
     {
@@ -5874,8 +5843,7 @@
             "french food"
         ],
         "extracted_terms": [
-            "food west",
-            "Daniel"
+            "french food"
         ]
     },
     {
@@ -5885,9 +5853,7 @@
             "Indian food"
         ],
         "extracted_terms": [
-            "food",
-            "Baluchi",
-            "mid"
+            "Indian food"
         ]
     },
     {
@@ -5909,7 +5875,8 @@
             "paratha"
         ],
         "extracted_terms": [
-            "GREAT poori"
+            "naan",
+            "paratha"
         ]
     },
     {
@@ -5919,7 +5886,7 @@
             "homemade breads"
         ],
         "extracted_terms": [
-            "breads"
+            "homemade breads"
         ]
     },
     {
@@ -5929,7 +5896,6 @@
             "sushi"
         ],
         "extracted_terms": [
-            "place",
             "sushi"
         ]
     },
@@ -5940,7 +5906,7 @@
             "Korean dishes"
         ],
         "extracted_terms": [
-            "dishes"
+            "Korean dishes"
         ]
     },
     {
@@ -5959,7 +5925,9 @@
         "gold_terms": [
             "waiter"
         ],
-        "extracted_terms": []
+        "extracted_terms": [
+            "waiter"
+        ]
     },
     {
         "id": "35701421#583735#2",
@@ -5970,7 +5938,6 @@
             "food"
         ],
         "extracted_terms": [
-            "place",
             "service",
             "food"
         ]
@@ -5985,8 +5952,8 @@
         ],
         "extracted_terms": [
             "burgers",
-            "cheeses",
-            "fries"
+            "grilled cheeses",
+            "french fries"
         ]
     },
     {
@@ -5998,7 +5965,7 @@
         ],
         "extracted_terms": [
             "Yellowfin Tuna",
-            "favorites"
+            "Calf's liver"
         ]
     },
     {
@@ -6007,7 +5974,9 @@
         "gold_terms": [
             "Sushi"
         ],
-        "extracted_terms": []
+        "extracted_terms": [
+            "Sushi"
+        ]
     },
     {
         "id": "11538980#1053497#4",
@@ -6017,9 +5986,7 @@
         ],
         "extracted_terms": [
             "room",
-            "credit card",
-            "bill",
-            "dent"
+            "bill"
         ]
     },
     {
@@ -6034,7 +6001,8 @@
         "extracted_terms": [
             "sauce cart",
             "choices",
-            "sauces"
+            "sauces",
+            "steak"
         ]
     },
     {
@@ -6046,7 +6014,7 @@
             "entrees"
         ],
         "extracted_terms": [
-            "sushi fresh",
+            "sushi",
             "entrees",
             "duck"
         ]
@@ -6082,8 +6050,7 @@
         ],
         "extracted_terms": [
             "crust",
-            "slices",
-            "Nick"
+            "slices"
         ]
     },
     {
@@ -6097,8 +6064,12 @@
             "red onion"
         ],
         "extracted_terms": [
-            "beans",
-            "onion"
+            "green beans",
+            "egg",
+            "an",
+            "chovy dressing",
+            "nicoise olives",
+            "red onion"
         ]
     },
     {
@@ -6113,8 +6084,10 @@
         ],
         "extracted_terms": [
             "meal",
-            "side orders",
-            "Greens salads"
+            "orders",
+            "Amazin' Greens salads",
+            "Buffalo Chicken Kickers",
+            "Cinna Stix"
         ]
     },
     {
@@ -6128,8 +6101,9 @@
             "chocolate Frosty"
         ],
         "extracted_terms": [
-            "fries",
-            "potatoes",
+            "Thick fries",
+            "meaty chili",
+            "stuffed baked potatoes",
             "menu",
             "chocolate Frosty"
         ]
@@ -6142,7 +6116,8 @@
             "menu"
         ],
         "extracted_terms": [
-            "waiter"
+            "waiter",
+            "menu"
         ]
     },
     {
@@ -6176,13 +6151,10 @@
             "fried pancake served with pungent curry dipping sauce"
         ],
         "extracted_terms": [
-            "homage",
-            "India",
-            "roti",
-            "pancake",
-            "curry",
-            "mango chicken",
-            "take"
+            "roti canai appetizer",
+            "fried pancake served with",
+            "gent curry dipping sauce",
+            "mango chicken"
         ]
     },
     {
@@ -6193,7 +6165,6 @@
             "atmosphere"
         ],
         "extracted_terms": [
-            "outside",
             "atmosphere"
         ]
     },
@@ -6205,8 +6176,7 @@
             "starter"
         ],
         "extracted_terms": [
-            "ground chickpea soup",
-            "starter"
+            "ground chickpea soup"
         ]
     },
     {
@@ -6217,7 +6187,7 @@
         ],
         "extracted_terms": [
             "sushi",
-            "cubes"
+            "cheese-like cubes"
         ]
     },
     {
@@ -6232,14 +6202,11 @@
         ],
         "extracted_terms": [
             "service",
-            "peg",
-            "quality",
-            "food",
+            "quality of food",
             "bartenders",
-            "clientele",
-            "commuters",
-            "attitudes",
-            "staff"
+            "ele",
+            "staff",
+            "AC/"
         ]
     },
     {
@@ -6259,6 +6226,7 @@
             "desserts"
         ],
         "extracted_terms": [
+            "show tickets",
             "desserts"
         ]
     },
@@ -6270,6 +6238,7 @@
             "rooftop bar"
         ],
         "extracted_terms": [
+            "tables",
             "rooftop bar"
         ]
     },
@@ -6281,8 +6250,7 @@
         ],
         "extracted_terms": [
             "decoration",
-            "street",
-            "adventure"
+            "street"
         ]
     },
     {
@@ -6307,7 +6275,9 @@
         "gold_terms": [
             "food"
         ],
-        "extracted_terms": []
+        "extracted_terms": [
+            "food"
+        ]
     },
     {
         "id": "11660930#655010#4",
@@ -6319,9 +6289,9 @@
             "cajun shrimp"
         ],
         "extracted_terms": [
-            "items",
-            "place",
             "brisket",
+            "ribs",
+            "wings",
             "cajun shrimp"
         ]
     },
@@ -6332,10 +6302,11 @@
             "atmosphere"
         ],
         "extracted_terms": [
-            "Hip boutiques",
-            "Ludlow",
+            "bars",
             "atmosphere",
-            "style"
+            "takeout",
+            "eat",
+            "burger"
         ]
     },
     {
@@ -6345,10 +6316,11 @@
             "counter"
         ],
         "extracted_terms": [
-            "neighborhood trendies",
-            "house drinkers",
-            "doses",
-            "munchies pile"
+            "counter",
+            "art",
+            "house",
+            "drinkers",
+            "munchies"
         ]
     },
     {
@@ -6358,8 +6330,7 @@
             "bottle of wine"
         ],
         "extracted_terms": [
-            "date",
-            "wine"
+            "bottle of wine"
         ]
     },
     {
@@ -6376,12 +6347,12 @@
         ],
         "extracted_terms": [
             "menu",
-            "dishes",
+            "Japanese dishes",
             "Foie Gras Unagi Napolean",
-            "cod",
-            "miso base",
-            "lamb",
-            "truffle sauce"
+            "Jap style hamburger steak",
+            "spicy cod roe spaghetti",
+            "black cod with miso base",
+            "rack of lamb in black truffle sauce"
         ]
     },
     {
@@ -6394,7 +6365,7 @@
         ],
         "extracted_terms": [
             "food",
-            "NYC",
+            "entrees",
             "appetizers"
         ]
     },
@@ -6406,7 +6377,6 @@
         ],
         "extracted_terms": [
             "food",
-            "name",
             "Diner"
         ]
     },
@@ -6419,7 +6389,7 @@
         ],
         "extracted_terms": [
             "pasta primavera",
-            "veggies"
+            "fresh veggies"
         ]
     },
     {
@@ -6438,11 +6408,7 @@
         "gold_terms": [
             "flan"
         ],
-        "extracted_terms": [
-            "flan",
-            "place",
-            "Mom"
-        ]
+        "extracted_terms": []
     },
     {
         "id": "32927541#579582#0",
@@ -6451,8 +6417,7 @@
             "pizza"
         ],
         "extracted_terms": [
-            "pizza",
-            "Hanx"
+            "pizza"
         ]
     },
     {
@@ -6475,9 +6440,8 @@
             "dessert menu"
         ],
         "extracted_terms": [
-            "Eve",
-            "experience",
-            "wine"
+            "wine",
+            "dessert menu"
         ]
     },
     {
@@ -6489,7 +6453,6 @@
             "takeout"
         ],
         "extracted_terms": [
-            "restaurant",
             "takeout",
             "place",
             "bar"
@@ -6517,7 +6480,8 @@
         "extracted_terms": [
             "filet mignon",
             "appetizers",
-            "selection"
+            "non-",
+            "sushi selection"
         ]
     },
     {
@@ -6528,6 +6492,7 @@
             "served"
         ],
         "extracted_terms": [
+            "served",
             "courses"
         ]
     },
@@ -6558,10 +6523,8 @@
             "place"
         ],
         "extracted_terms": [
-            "bike",
-            "Centre Street",
-            "place",
-            "chicken tacos"
+            "chicken tacos",
+            "Hibiscus lemonade"
         ]
     },
     {
@@ -6574,11 +6537,10 @@
             "glass of wine"
         ],
         "extracted_terms": [
-            "place",
-            "shopping",
             "soup",
-            "dish",
-            "wine"
+            "classic",
+            "french dish",
+            "glass of wine"
         ]
     },
     {
@@ -6612,7 +6574,6 @@
             "dance floor"
         ],
         "extracted_terms": [
-            "proximity",
             "dance floor"
         ]
     },
@@ -6623,8 +6584,9 @@
             "pre-show meal"
         ],
         "extracted_terms": [
+            "pre",
             "meal",
-            "location"
+            "cab"
         ]
     },
     {
@@ -6637,12 +6599,10 @@
             "salads (avocado shrimp)"
         ],
         "extracted_terms": [
-            "comments",
-            "foods",
+            "fried foods",
             "dishes",
-            "lamb",
-            "salads",
-            "shrimp"
+            "lamb entree",
+            "salads (avocado shrimp"
         ]
     },
     {
@@ -6652,8 +6612,7 @@
             "service"
         ],
         "extracted_terms": [
-            "service",
-            "groups"
+            "service"
         ]
     },
     {
@@ -6678,7 +6637,7 @@
         ],
         "extracted_terms": [
             "drinks",
-            "experience",
+            "people",
             "dining"
         ]
     },
@@ -6691,8 +6650,7 @@
         ],
         "extracted_terms": [
             "room",
-            "place",
-            "reason"
+            "place"
         ]
     },
     {
@@ -6713,7 +6671,7 @@
             "outdoor eating area"
         ],
         "extracted_terms": [
-            "area",
+            "eating area",
             "space"
         ]
     },
@@ -6737,7 +6695,9 @@
         ],
         "extracted_terms": [
             "dessert",
-            "world"
+            "chocolate and",
+            "peanut butter tart",
+            "sweets"
         ]
     },
     {
@@ -6748,8 +6708,8 @@
             "calamari"
         ],
         "extracted_terms": [
-            "calamari",
-            "winner"
+            "appetizer",
+            "calamari"
         ]
     },
     {
@@ -6760,10 +6720,8 @@
             "food"
         ],
         "extracted_terms": [
-            "Satay",
-            "haunts",
-            "Washington",
-            "service"
+            "service",
+            "food"
         ]
     },
     {
@@ -6775,8 +6733,8 @@
             "lounge"
         ],
         "extracted_terms": [
-            "music",
-            "lounge downstairs"
+            "dinner",
+            "lounge"
         ]
     },
     {
@@ -6791,6 +6749,7 @@
         "extracted_terms": [
             "room",
             "space",
+            "long",
             "bar",
             "drink"
         ]
@@ -6804,7 +6763,7 @@
             "menu"
         ],
         "extracted_terms": [
-            "selection",
+            "appetizer selection",
             "mozzarella sticks",
             "menu"
         ]
@@ -6817,7 +6776,6 @@
             "service"
         ],
         "extracted_terms": [
-            "bday party",
             "waitstaff",
             "bday cake",
             "service"
@@ -6831,9 +6789,9 @@
             "fresh leaf salad"
         ],
         "extracted_terms": [
-            "platters",
-            "combinations",
-            "leaf salad"
+            "chicken",
+            "falafel platters",
+            "fresh leaf salad"
         ]
     },
     {
@@ -6844,8 +6802,7 @@
         ],
         "extracted_terms": [
             "atmosphere",
-            "place",
-            "dream"
+            "place"
         ]
     },
     {
@@ -6855,8 +6812,7 @@
             "waiters"
         ],
         "extracted_terms": [
-            "manners",
-            "job"
+            "waiters"
         ]
     },
     {
@@ -6868,7 +6824,6 @@
         ],
         "extracted_terms": [
             "service",
-            "attention",
             "desserts",
             "coffee"
         ]
@@ -6880,7 +6835,10 @@
             "served",
             "Focacchia bread"
         ],
-        "extracted_terms": []
+        "extracted_terms": [
+            "served",
+            "Focacchia bread"
+        ]
     },
     {
         "id": "32894966#1727613#3",
@@ -6891,7 +6849,7 @@
         ],
         "extracted_terms": [
             "smoothies",
-            "juices"
+            "fresh juices"
         ]
     },
     {
@@ -6929,12 +6887,8 @@
         ],
         "extracted_terms": [
             "menu",
-            "items",
-            "favorites",
             "prices",
-            "staff",
-            "words",
-            "rules"
+            "staff"
         ]
     },
     {
@@ -6958,8 +6912,7 @@
         ],
         "extracted_terms": [
             "seafood",
-            "food",
-            "place"
+            "Greek food"
         ]
     },
     {
@@ -6976,7 +6929,10 @@
         "extracted_terms": [
             "menu",
             "pub fare",
-            "sheep"
+            "burgers",
+            "steaks",
+            "shepherds pie",
+            "portabella lasagna"
         ]
     },
     {
@@ -6987,6 +6943,7 @@
             "prices"
         ],
         "extracted_terms": [
+            "serving",
             "food",
             "prices"
         ]
@@ -7011,7 +6968,6 @@
             "prices"
         ],
         "extracted_terms": [
-            "occasion",
             "food",
             "prices"
         ]
@@ -7022,7 +6978,9 @@
         "gold_terms": [
             "menu"
         ],
-        "extracted_terms": []
+        "extracted_terms": [
+            "menu"
+        ]
     },
     {
         "id": "36220672#1714981#0",
@@ -7031,8 +6989,7 @@
             "menu"
         ],
         "extracted_terms": [
-            "visit",
-            "place"
+            "menu"
         ]
     },
     {
@@ -7043,7 +7000,6 @@
             "meal"
         ],
         "extracted_terms": [
-            "status",
             "meal",
             "waiter"
         ]
@@ -7057,7 +7013,9 @@
             "rice milk"
         ],
         "extracted_terms": [
-            "pancakes"
+            "brunch",
+            "vegan cranberry pancakes",
+            "rice milk"
         ]
     },
     {
@@ -7067,9 +7025,7 @@
             "bartender"
         ],
         "extracted_terms": [
-            "bartender",
-            "smile",
-            "face"
+            "bartender"
         ]
     },
     {
@@ -7081,7 +7037,7 @@
             "drinks"
         ],
         "extracted_terms": [
-            "good",
+            "drinks",
             "drink",
             "service"
         ]
@@ -7125,7 +7081,7 @@
             "food"
         ],
         "extracted_terms": [
-            "restaurant"
+            "food"
         ]
     },
     {
@@ -7140,9 +7096,12 @@
         ],
         "extracted_terms": [
             "appetizers",
-            "salad",
-            "yogurt",
-            "cuccumber",
+            "taramasalata",
+            "eggplant salad",
+            "Greek yogurt (with cuccumber",
+            "dill",
+            "garlic",
+            "warm",
             "pitas"
         ]
     }

@@ -47,51 +47,143 @@
   },
   "proposed": {
     "extraction": {
-      "precision": 0.5491,
-      "recall": 0.6159,
-      "f1": 0.5806
+      "precision": 0.8502,
+      "recall": 0.9042,
+      "f1": 0.8764
     },
     "end_to_end": {
-      "precision": 0.4852,
-      "recall": 0.5443,
-      "f1": 0.5131
+      "precision": 0.7197,
+      "recall": 0.7654,
+      "f1": 0.7419
     },
     "per_class": {
       "negative": {
-        "precision": 0.5135,
-        "recall": 0.5816,
-        "f1": 0.5455
+        "precision": 0.7592,
+        "recall": 0.7398,
+        "f1": 0.7494
       },
       "neutral": {
-        "precision": 0.1925,
-        "recall": 0.3163,
-        "f1": 0.2394
+        "precision": 0.4455,
+        "recall": 0.7092,
+        "f1": 0.5472
       },
       "positive": {
-        "precision": 0.6093,
-        "recall": 0.5959,
-        "f1": 0.6025
+        "precision": 0.8336,
+        "recall": 0.7876,
+        "f1": 0.8099
       }
     },
     "confusion_matrix": {
       "negative": {
-        "negative": 114,
-        "neutral": 13,
-        "positive": 8
+        "negative": 145,
+        "neutral": 20,
+        "positive": 13
       },
       "neutral": {
-        "negative": 12,
-        "neutral": 62,
-        "positive": 14
+        "negative": 19,
+        "neutral": 139,
+        "positive": 20
       },
       "positive": {
-        "negative": 3,
-        "neutral": 30,
-        "positive": 432
+        "negative": 5,
+        "neutral": 78,
+        "positive": 571
       }
     }
   },
   "qualitative_wins": [
+    {
+      "text": "Try the rose roll (not on menu).",
+      "gold": [
+        {
+          "term": "rose roll",
+          "polarity": "positive",
+          "from": 8,
+          "to": 17
+        },
+        {
+          "term": "menu",
+          "polarity": "neutral",
+          "from": 26,
+          "to": 30
+        }
+      ],
+      "baseline_predicted": [
+        {
+          "term": "roll",
+          "polarity": "neutral"
+        },
+        {
+          "term": "menu",
+          "polarity": "neutral"
+        }
+      ],
+      "proposed_predicted": [
+        {
+          "term": "rose roll",
+          "polarity": "positive"
+        },
+        {
+          "term": "menu",
+          "polarity": "neutral"
+        }
+      ]
+    },
+    {
+      "text": "While there's a decent menu, it shouldn't take ten minutes to get your drinks and 45 for a dessert pizza.",
+      "gold": [
+        {
+          "term": "menu",
+          "polarity": "positive",
+          "from": 23,
+          "to": 27
+        },
+        {
+          "term": "drinks",
+          "polarity": "neutral",
+          "from": 71,
+          "to": 77
+        },
+        {
+          "term": "dessert pizza",
+          "polarity": "neutral",
+          "from": 91,
+          "to": 104
+        }
+      ],
+      "baseline_predicted": [
+        {
+          "term": "menu",
+          "polarity": "neutral"
+        },
+        {
+          "term": "minutes",
+          "polarity": "neutral"
+        },
+        {
+          "term": "drinks",
+          "polarity": "neutral"
+        },
+        {
+          "term": "pizza",
+          "polarity": "neutral"
+        }
+      ],
+      "proposed_predicted": [
+        {
+          "term": "menu",
+          "polarity": "positive"
+        },
+        {
+          "term": "drinks",
+          "polarity": "neutral"
+        },
+        {
+          "term": "dessert pizza",
+          "polarity": "neutral"
+        }
+      ]
+    },
     {
       "text": "Great food but the service was dreadful!",
       "gold": [
@@ -175,14 +267,6 @@
         {
           "term": "waiters",
           "polarity": "positive"
-        },
-        {
-          "term": "jokes",
-          "polarity": "positive"
-        },
-        {
-          "term": "friendliness",
-          "polarity": "positive"
         }
       ]
     },
@@ -222,112 +306,8 @@
           "polarity": "positive"
         },
         {
-          "term": "shame",
-          "polarity": "negative"
-        },
-        {
           "term": "staff",
           "polarity": "negative"
-        }
-      ]
-    },
-    {
-      "text": "The falafal was rather over cooked and dried but the chicken was fine.",
-      "gold": [
-        {
-          "term": "falafal",
-          "polarity": "negative",
-          "from": 4,
-          "to": 11
-        },
-        {
-          "term": "chicken",
-          "polarity": "positive",
-          "from": 53,
-          "to": 60
-        }
-      ],
-      "baseline_predicted": [
-        {
-          "term": "falafal",
-          "polarity": "positive"
-        },
-        {
-          "term": "chicken",
-          "polarity": "positive"
-        }
-      ],
-      "proposed_predicted": [
-        {
-          "term": "falafal",
-          "polarity": "negative"
-        },
-        {
-          "term": "chicken",
-          "polarity": "positive"
-        }
-      ]
-    },
-    {
-      "text": "The absolute worst service I've ever experienced and the food was below average (when they actually gave people the meals they ordered).",
-      "gold": [
-        {
-          "term": "service",
-          "polarity": "negative",
-          "from": 19,
-          "to": 26
-        },
-        {
-          "term": "food",
-          "polarity": "negative",
-          "from": 57,
-          "to": 61
-        },
-        {
-          "term": "meals",
-          "polarity": "neutral",
-          "from": 116,
-          "to": 121
-        }
-      ],
-      "baseline_predicted": [
-        {
-          "term": "absolute",
-          "polarity": "negative"
-        },
-        {
-          "term": "service",
-          "polarity": "negative"
-        },
-        {
-          "term": "food",
-          "polarity": "negative"
-        },
-        {
-          "term": "average",
-          "polarity": "negative"
-        },
-        {
-          "term": "people",
-          "polarity": "negative"
-        },
-        {
-          "term": "meals",
-          "polarity": "negative"
-        }
-      ],
-      "proposed_predicted": [
-        {
-          "term": "service",
-          "polarity": "negative"
-        },
-        {
-          "term": "food",
-          "polarity": "negative"
-        },
-        {
-          "term": "meals",
-          "polarity": "neutral"
         }
       ]
     }
