@@ -3,8 +3,9 @@ from pathlib import Path
 import nltk
 from nltk.sentiment import SentimentIntensityAnalyzer
 
-test_path = Path("data/processed/test.json")
-predictions_path = Path("data/processed/baseline_predictions.json")
+ROOT_DIR = Path(__file__).resolve().parent.parent
+test_path = ROOT_DIR / "data/processed/test.json"
+predictions_path = ROOT_DIR / "data/processed/baseline_predictions.json"
 noun_tags = {"NN", "NNS", "NNP", "NNPS"}
 
 def extract_noun_aspects(sentence: str) -> list[str]:

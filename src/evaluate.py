@@ -2,9 +2,10 @@ import json
 from pathlib import Path
 from collections import Counter
 
-baseline_predictions_path = Path("data/processed/baseline_predictions.json")
-proposed_predictions_path = Path("data/processed/proposed_predictions.json")
-report_output_path = Path("data/processed/evaluation_report.json")
+ROOT_DIR = Path(__file__).resolve().parent.parent
+baseline_predictions_path = ROOT_DIR / "data/processed/baseline_predictions.json"
+proposed_predictions_path = ROOT_DIR / "data/processed/proposed_predictions.json"
+report_output_path = ROOT_DIR / "data/processed/evaluation_report.json"
 
 labels = ["negative", "neutral", "positive"]
 

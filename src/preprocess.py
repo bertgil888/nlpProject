@@ -3,8 +3,9 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 from sklearn.model_selection import train_test_split    
 
-raw_data_path = Path("data/raw")
-processed_data_path = Path("data/processed")
+ROOT_DIR = Path(__file__).resolve().parent.parent
+raw_data_path = ROOT_DIR / "data/raw"
+processed_data_path = ROOT_DIR / "data/processed"
 valid_polarities = {"positive", "negative", "neutral"}
 
 def parse_semeval_xml(xml_path: Path) -> list[dict]:

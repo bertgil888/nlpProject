@@ -4,9 +4,10 @@ import torch
 from transformers import AutoTokenizer, AutoModelForSequenceClassification
 from sklearn.metrics import accuracy_score, f1_score
 
-test_path = Path("data/processed/test.json")
-extracted_path = Path("data/processed/extracted_aspects.json")
-out_predictions_path = Path("data/processed/proposed_predictions.json")
+ROOT_DIR = Path(__file__).resolve().parent.parent
+test_path = ROOT_DIR / "data/processed/test.json"
+extracted_path = ROOT_DIR / "data/processed/extracted_aspects.json"
+out_predictions_path = ROOT_DIR / "data/processed/proposed_predictions.json"
 
 MODEL_NAME = "yangheng/deberta-v3-base-absa-v1.1"
 

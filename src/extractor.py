@@ -5,8 +5,9 @@ from transformers import AutoTokenizer, AutoModelForTokenClassification
 from src.train_extractor import decode_spans, model_dir as BIO_MODEL_DIR, get_device
 import torch
 
-test_path = Path("data/processed/test.json")
-out_path = Path("data/processed/extracted_aspects.json")
+ROOT_DIR = Path(__file__).resolve().parent.parent
+test_path = ROOT_DIR / "data/processed/test.json"
+out_path = ROOT_DIR / "data/processed/extracted_aspects.json"
 
 generic_stop_nouns = {
     "time", "times", "day", "days", "night", "nights", "evening", "morning",

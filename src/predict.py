@@ -4,14 +4,18 @@ from transformers import AutoTokenizer, AutoModelForSequenceClassification
 from src.extractor import extract_aspects, load_spacy_model
 from src.mapper import map_term_to_category
 from src.normalizer import normalize_review
+from src.train_extractor import get_device
 
-model_dir = Path("models/deberta_absa")
-model_source = str(model_dir) if model_dir.exists() else "yangheng/deberta-v3-base-absa-v1.1"
+ROOT_DIR = Path(__file__).resolve().parent.parent
+model_dir = ROOT_DIR / "models/deberta_absa"
+model_source = str(model_dir) if (model_dir / "config.json").exists() else "yangheng/deberta-v3-base-absa-v1.1"
 
+device = get_device()
 nlp = load_spacy_model()
 tokenizer = AutoTokenizer.from_pretrained(model_source)
-model = AutoModelForSequenceClassification.from_pretrained(model_source)
+model = AutoModelForSequenceClassification.from_pretrained(model_source).to(device)
 model.eval()
+
 
 def analyze_review(text: str) -> dict:
     clean_text = normalize_review(text.strip())
@@ -32,11 +36,11 @@ def analyze_review(text: str) -> dict:
         max_length=256,
         return_tensors="pt",
     )
-
+    inputs = {k: v.to(device) for k, v in inputs.items()}
 
     with torch.no_grad():
         logits = model(**inputs).logits
-        probs = torch.softmax(logits, dim=-1)
+        probs = torch.softmax(logits, dim=-1).cpu()
         pred_ids = torch.argmax(probs, dim=-1).tolist()
 
     results = []
@@ -64,6 +68,7 @@ def analyze_review(text: str) -> dict:
         "overall_sentiment": overall,
     }
 
+
 def main() -> None:
     print("ABSA Interactive CLI Demo (type 'quit' to exit)")
     print("-" * 55)
@@ -83,4 +88,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-

@@ -4,11 +4,12 @@ import torch
 from torch.utils.data import Dataset, DataLoader
 from transformers import AutoTokenizer, AutoModelForTokenClassification
 
-train_path = Path("data/processed/train.json")
-val_path = Path("data/processed/val.json")
-test_path = Path("data/processed/test.json")
-out_path = Path("data/processed/extracted_aspects.json")
-model_dir = Path("models/aspect_extractor")
+ROOT_DIR = Path(__file__).resolve().parent.parent
+train_path = ROOT_DIR / "data/processed/train.json"
+val_path = ROOT_DIR / "data/processed/val.json"
+test_path = ROOT_DIR / "data/processed/test.json"
+out_path = ROOT_DIR / "data/processed/extracted_aspects.json"
+model_dir = ROOT_DIR / "models/aspect_extractor"
 
 MODEL_NAME = "bert-base-uncased"
 LABEL2ID = {"O": 0, "B-ASP": 1, "I-ASP": 2}
