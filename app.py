@@ -360,7 +360,7 @@ header[data-testid="stHeader"] {
     border: 1px solid #3D3634;
     border-radius: 8px;
     margin: 0.4rem 0 1.3rem 0;
-    overflow: hidden;
+    overflow: visible;
 }
 .kpi-cell {
     padding: 1.1rem 1.3rem;
@@ -368,9 +368,74 @@ header[data-testid="stHeader"] {
 }
 .kpi-cell:last-child { border-right: none; }
 .kpi-lbl {
+    display: flex;
+    align-items: center;
+    gap: 0.42rem;
     font-size: 0.9rem;
     color: #B8AFA9;
     margin-bottom: 0.35rem;
+}
+
+/* Subtle inline ? tooltip */
+.info-tip {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    border: 1px solid #5C5350;
+    color: #B8AFA9;
+    font-size: 0.68rem;
+    font-weight: 600;
+    line-height: 1;
+    cursor: help;
+    flex-shrink: 0;
+    transition: border-color 0.15s ease, color 0.15s ease;
+}
+.info-tip:hover {
+    border-color: #A5BCD6;
+    color: #F5EFC6;
+}
+.info-tip .tip-box {
+    visibility: hidden;
+    opacity: 0;
+    pointer-events: none;
+    position: absolute;
+    bottom: calc(100% + 8px);
+    left: 50%;
+    transform: translateX(-50%);
+    width: 240px;
+    padding: 0.55rem 0.7rem;
+    background: #191615;
+    border: 1px solid #4A423F;
+    border-radius: 6px;
+    color: #F5EFC6;
+    font-size: 0.8rem;
+    font-weight: 400;
+    line-height: 1.42;
+    text-align: left;
+    white-space: normal;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+    z-index: 999;
+    transition: opacity 0.15s ease;
+}
+.info-tip.tip-left .tip-box {
+    left: 0;
+    transform: none;
+}
+.info-tip.tip-right .tip-box {
+    left: auto;
+    right: 0;
+    transform: none;
+}
+.info-tip.tip-wide .tip-box {
+    width: 300px;
+}
+.info-tip:hover .tip-box {
+    visibility: visible;
+    opacity: 1;
 }
 .kpi-val {
     font-size: 1.95rem;
@@ -1134,7 +1199,7 @@ with tab_analyzer:
         if single_res["baseline"] is not None:
             c1, c2 = st.columns(2, gap="medium")
             with c1:
-                render_analysis_result(single_res["result"], title="Proposed (BIO + DeBERTa-v3)")
+                render_analysis_result(single_res["result"], title="BERT BIO + DeBERTa-v3")
             with c2:
                 render_analysis_result(single_res["baseline"], title="Baseline (NLTK + VADER)")
         else:
@@ -1229,22 +1294,34 @@ with tab_benchmark:
             f"""
             <div class="kpi-row">
                 <div class="kpi-cell">
-                    <div class="kpi-lbl">Extraction F1</div>
+                    <div class="kpi-lbl">
+                        Extraction F1
+                        <span class="info-tip tip-left">?<span class="tip-box">Balances precision and recall for finding the right aspect words in a review.</span></span>
+                    </div>
                     <div class="kpi-val">{p["extraction"]["f1"]:.4f}</div>
                     <div class="kpi-sub">+{ext_gain:.1f} pts vs baseline</div>
                 </div>
                 <div class="kpi-cell">
-                    <div class="kpi-lbl">End-to-end ABSA F1</div>
+                    <div class="kpi-lbl">
+                        End-to-end ABSA F1
+                        <span class="info-tip">?<span class="tip-box">Scores how often the model finds the right aspect and gets its sentiment right together.</span></span>
+                    </div>
                     <div class="kpi-val">{p["end_to_end"]["f1"]:.4f}</div>
                     <div class="kpi-sub">+{e2e_gain:.1f} pts vs baseline</div>
                 </div>
                 <div class="kpi-cell">
-                    <div class="kpi-lbl">Negative F1</div>
+                    <div class="kpi-lbl">
+                        Negative F1
+                        <span class="info-tip">?<span class="tip-box">How well the full pipeline catches negative aspects without too many misses or false alarms.</span></span>
+                    </div>
                     <div class="kpi-val">{p["per_class"]["negative"]["f1"]:.4f}</div>
                     <div class="kpi-sub">Baseline {b["per_class"]["negative"]["f1"]:.4f}</div>
                 </div>
                 <div class="kpi-cell">
-                    <div class="kpi-lbl">Positive F1</div>
+                    <div class="kpi-lbl">
+                        Positive F1
+                        <span class="info-tip tip-right">?<span class="tip-box">How well the full pipeline catches positive aspects without too many misses or false alarms.</span></span>
+                    </div>
                     <div class="kpi-val">{p["per_class"]["positive"]["f1"]:.4f}</div>
                     <div class="kpi-sub">Baseline {b["per_class"]["positive"]["f1"]:.4f}</div>
                 </div>
@@ -1253,20 +1330,65 @@ with tab_benchmark:
             unsafe_allow_html=True,
         )
 
+        proposed_name = "BERT BIO + DeBERTa-v3"
+        baseline_name = "NLTK + VADER"
         rows = [
-            {"Metric": "Ext. Precision", "Baseline": b["extraction"]["precision"], "Proposed": p["extraction"]["precision"]},
-            {"Metric": "Ext. Recall", "Baseline": b["extraction"]["recall"], "Proposed": p["extraction"]["recall"]},
-            {"Metric": "Ext. F1", "Baseline": b["extraction"]["f1"], "Proposed": p["extraction"]["f1"]},
-            {"Metric": "ABSA Precision", "Baseline": b["end_to_end"]["precision"], "Proposed": p["end_to_end"]["precision"]},
-            {"Metric": "ABSA Recall", "Baseline": b["end_to_end"]["recall"], "Proposed": p["end_to_end"]["recall"]},
-            {"Metric": "ABSA F1", "Baseline": b["end_to_end"]["f1"], "Proposed": p["end_to_end"]["f1"]},
+            {
+                "Metric": "Ext. Precision",
+                "Description": "Share of extracted words that are real review aspects.",
+                baseline_name: b["extraction"]["precision"],
+                proposed_name: p["extraction"]["precision"],
+            },
+            {
+                "Metric": "Ext. Recall",
+                "Description": "Share of all real review aspects that the model found.",
+                baseline_name: b["extraction"]["recall"],
+                proposed_name: p["extraction"]["recall"],
+            },
+            {
+                "Metric": "Ext. F1",
+                "Description": "Balance between extraction precision and recall.",
+                baseline_name: b["extraction"]["f1"],
+                proposed_name: p["extraction"]["f1"],
+            },
+            {
+                "Metric": "ABSA Precision",
+                "Description": "Share of predicted aspect and sentiment pairs that are right.",
+                baseline_name: b["end_to_end"]["precision"],
+                proposed_name: p["end_to_end"]["precision"],
+            },
+            {
+                "Metric": "ABSA Recall",
+                "Description": "Share of all true aspect and sentiment pairs that the model got right.",
+                baseline_name: b["end_to_end"]["recall"],
+                proposed_name: p["end_to_end"]["recall"],
+            },
+            {
+                "Metric": "ABSA F1",
+                "Description": "Overall score for getting both the aspect and its sentiment right.",
+                baseline_name: b["end_to_end"]["f1"],
+                proposed_name: p["end_to_end"]["f1"],
+            },
         ]
         bench_df = pd.DataFrame(rows)
-        melted = bench_df.melt(id_vars="Metric", value_vars=["Baseline", "Proposed"], var_name="Model", value_name="Score")
+        melted = bench_df.melt(
+            id_vars=["Metric", "Description"],
+            value_vars=[baseline_name, proposed_name],
+            var_name="Model",
+            value_name="Score",
+        )
 
         col_b1, col_b2 = st.columns([1.45, 1], gap="large")
         with col_b1:
-            st.markdown('<div class="sec-title">Baseline vs. proposed</div>', unsafe_allow_html=True)
+            st.markdown(
+                f"""
+                <div class="sec-title" style="display:flex;align-items:center;gap:0.45rem;">
+                    <span>{baseline_name}  vs.  {proposed_name}</span>
+                    <span class="info-tip tip-wide">?<span class="tip-box">Ext. scores only find the aspect, meanwhile ABSA scores find the aspect and its sentiment together.</span></span>
+                </div>
+                """,
+                unsafe_allow_html=True,
+            )
             fig_bench = px.bar(
                 melted,
                 x="Metric",
@@ -1274,15 +1396,19 @@ with tab_benchmark:
                 color="Model",
                 barmode="group",
                 range_y=[0, 1],
-                color_discrete_map={"Baseline": COLORS["border"], "Proposed": COLORS["blue"]},
+                custom_data=["Description"],
+                color_discrete_map={baseline_name: COLORS["border"], proposed_name: COLORS["blue"]},
                 labels={"Metric": "", "Score": "Score", "Model": ""},
+            )
+            fig_bench.update_traces(
+                hovertemplate="<b>%{x}</b> (%{fullData.name})<br>Score: %{y:.4f}<br>%{customdata[0]}<extra></extra>"
             )
             fig_bench.update_xaxes(showgrid=False, tickfont=dict(color=COLORS["ink"]))
             fig_bench.update_yaxes(gridcolor=COLORS["border"], zeroline=False, tickfont=dict(color=COLORS["muted"]))
             st.plotly_chart(style_plotly(fig_bench, height=360), width="stretch")
 
         with col_b2:
-            st.markdown('<div class="sec-title">Confusion matrix (matched terms)</div>', unsafe_allow_html=True)
+            st.markdown('<div class="sec-title">Confusion matrix</div>', unsafe_allow_html=True)
             st.plotly_chart(build_confusion_heatmap(p["confusion_matrix"]), width="stretch")
 
         st.markdown('<div class="sec-title" style="margin-top:0.9rem;">Mixed-sentiment examples</div>', unsafe_allow_html=True)
@@ -1295,9 +1421,9 @@ with tab_benchmark:
                 <div class="case-box">
                     <div class="case-text">{html.escape(w['text'])}</div>
                     <div class="case-cols">
-                        <div><div class="case-lbl">Gold</div>{html.escape(gold_str)}</div>
-                        <div><div class="case-lbl">Baseline</div>{html.escape(base_str)}</div>
-                        <div><div class="case-lbl">Proposed</div><span style="color:#A5BCD6;font-weight:500;">{html.escape(prop_str)}</span></div>
+                        <div><div class="case-lbl">Gold (human-labeled answer)</div>{html.escape(gold_str)}</div>
+                        <div><div class="case-lbl">Baseline (NLTK + VADER)</div>{html.escape(base_str)}</div>
+                        <div><div class="case-lbl">Proposed (BERT BIO + DeBERTa-v3)</div><span style="color:#A5BCD6;font-weight:500;">{html.escape(prop_str)}</span></div>
                     </div>
                 </div>
                 """,
