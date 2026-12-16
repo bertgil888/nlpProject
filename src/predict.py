@@ -8,7 +8,7 @@ from src.train_extractor import get_device
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 model_dir = ROOT_DIR / "models/deberta_absa"
-model_source = str(model_dir) if (model_dir / "config.json").exists() else "yangheng/deberta-v3-base-absa-v1.1"
+model_source = str(model_dir) if (model_dir / "config.json").exists() else "bertgil/absa-restaurant-model"
 
 device = get_device()
 nlp = load_spacy_model()
