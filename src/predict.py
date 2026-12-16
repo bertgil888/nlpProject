@@ -1,3 +1,4 @@
+import gc
 from pathlib import Path
 import torch
 from transformers import AutoTokenizer, AutoModelForSequenceClassification
@@ -8,13 +9,17 @@ from src.train_extractor import get_device
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 model_dir = ROOT_DIR / "models/deberta_absa"
-model_source = str(model_dir) if (model_dir / "config.json").exists() else "bertgil/absa-restaurant-model"
+model_source = str(model_dir) if (model_dir / "config.json").exists() else "yangheng/deberta-v3-base-absa-v1.1"
 
 device = get_device()
 nlp = load_spacy_model()
 tokenizer = AutoTokenizer.from_pretrained(model_source)
-model = AutoModelForSequenceClassification.from_pretrained(model_source).to(device)
+model = AutoModelForSequenceClassification.from_pretrained(
+    model_source,
+    low_cpu_mem_usage=True,
+).to(device)
 model.eval()
+gc.collect()
 
 
 def analyze_review(text: str) -> dict:

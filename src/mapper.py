@@ -141,7 +141,7 @@ def _load_embedder() -> None:
     global _embed_tokenizer, _embed_model, _category_embeddings
     if _embed_model is None:
         _embed_tokenizer = AutoTokenizer.from_pretrained(EMBED_MODEL_NAME)
-        _embed_model = AutoModel.from_pretrained(EMBED_MODEL_NAME)
+        _embed_model = AutoModel.from_pretrained(EMBED_MODEL_NAME, low_cpu_mem_usage=True)
         _embed_model.eval()
         _category_embeddings = _encode([CATEGORY_DESCRIPTIONS[c] for c in CATEGORIES])
 

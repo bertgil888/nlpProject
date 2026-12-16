@@ -17,7 +17,7 @@ Input review:
 Review analyzer tab:
 - Single review analysis with inline aspect highlights, per-aspect confidence bars, category tags, and an optional side-by-side check against the NLTK + VADER baseline.
 - Batch CSV upload inside a centered pop-up dialog, with a downloadable sample file (`data/sample_reviews.csv`), column selector, merged results table grouped by review, and CSV export.
-- Local SQLite history (`data/dinealyze.db`) managed with SQLAlchemy so analyzed reviews stay saved between runs.
+- Local SQLite history (`data/dinealyze.db`) managed with SQLAlchemy so analyzed reviews stay saved between runs, with an automatic fallback to the system temp directory on read-only cloud hosts.
 
 Analytics tab:
 - Summary KPI cards showing total reviews, total aspects, positive share, and the strongest and weakest categories.
@@ -31,8 +31,8 @@ Benchmark tab:
 
 1. Text cleanup (`src/normalizer.py`) collapses stretched letters such as `foooood` into `food` and expands common review slang, shorthand, and Indonesian dining words (`w8er`, `ambynce`, `delish`, `enak`, `mahal`, `pelayanan`).
 2. Aspect extraction (`src/train_extractor.py`, `src/extractor.py`) runs a fine-tuned `bert-base-uncased` BIO token classifier (`O`, `B-ASP`, `I-ASP`) trained on SemEval-2014 spans. If no local trained weights exist in `models/aspect_extractor/`, it falls back to spaCy dependency parsing (`en_core_web_sm`). For reviews without explicit nouns (such as `"Too expensive and slow"`), spaCy rules infer implicit aspects like `price` and `service`.
-3. Sentiment classification (`src/classifier.py`, `src/predict.py`) passes each `(review, aspect)` pair into `yangheng/deberta-v3-base-absa-v1.1` to get a polarity label and confidence score per aspect.
-4. Category mapping (`src/mapper.py`) maps each aspect into one of the seven categories using keyword dictionaries, spaCy modifier and verb context (for example, `table` with `dirty` maps to `Cleanliness`, and `pasta` with `salty` maps to `Taste`), fuzzy typo matching via `difflib`, and `sentence-transformers/all-MiniLM-L6-v2` embeddings for unseen dishes.
+3. Sentiment classification (`src/classifier.py`, `src/predict.py`) passes each `(review, aspect)` pair into `yangheng/deberta-v3-base-absa-v1.1` to get a polarity label and confidence score per aspect. At runtime, `src/predict.py` loads the weights with `low_cpu_mem_usage=True` to limit memory spikes during startup.
+4. Category mapping (`src/mapper.py`) maps each aspect into one of the seven categories using keyword dictionaries, spaCy modifier and verb context (for example, `table` with `dirty` maps to `Cleanliness`, and `pasta` with `salty` maps to `Taste`), fuzzy typo matching via `difflib`, and `sentence-transformers/all-MiniLM-L6-v2` embeddings for unseen dishes. The MiniLM model loads lazily with `low_cpu_mem_usage=True` only when the rule-based steps find no match.
 5. Baseline (`src/baseline.py`) extracts noun chunks with NLTK POS tagging and applies a single VADER sentence score to every extracted term.
 
 ## Tech stack
@@ -104,11 +104,10 @@ source .venv/bin/activate
 
 On Windows PowerShell, activate the environment with `.venv\Scripts\Activate.ps1`.
 
-2. Install Python packages and the spaCy English model:
+2. Install Python packages (this also installs the spaCy `en_core_web_sm` model wheel):
 
 ```bash
 pip install -r requirements.txt
-python -m spacy download en_core_web_sm
 ```
 
 3. Train the local BERT BIO aspect extractor (optional, recommended):
