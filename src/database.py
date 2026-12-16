@@ -1,14 +1,35 @@
 from datetime import datetime, timezone
+import os
 from pathlib import Path
+import tempfile
 import pandas as pd
 from sqlalchemy import Column, DateTime, Float, ForeignKey, Integer, String, Text, create_engine
 from sqlalchemy.orm import declarative_base, relationship, sessionmaker
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
-DB_PATH = ROOT_DIR / "data/dinealyze.db"
-DB_PATH.parent.mkdir(parents=True, exist_ok=True)
 
-engine = create_engine(f"sqlite:///{DB_PATH}", future=True)
+
+def _resolve_db_path() -> Path:
+    preferred = ROOT_DIR / "data" / "dinealyze.db"
+    try:
+        preferred.parent.mkdir(parents=True, exist_ok=True)
+        probe = preferred.parent / ".db_write_test"
+        probe.touch(exist_ok=True)
+        probe.unlink(missing_ok=True)
+        if preferred.exists() and not os.access(preferred, os.W_OK):
+            raise PermissionError("Database file is read-only")
+        return preferred
+    except OSError:
+        return Path(tempfile.gettempdir()) / "dinealyze.db"
+
+
+DB_PATH = _resolve_db_path()
+
+engine = create_engine(
+    f"sqlite:///{DB_PATH}",
+    future=True,
+    connect_args={"check_same_thread": False},
+)
 SessionLocal = sessionmaker(bind=engine, autoflush=False, autocommit=False)
 Base = declarative_base()
 
